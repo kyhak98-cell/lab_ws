@@ -1,0 +1,62 @@
+[0.010s] Invoking command in '/home/rokey/Documents/Codex/lab_ws/build/carter_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/rokey/Documents/Codex/lab_ws/src/nova_carter/carter_navigation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rokey/Documents/Codex/lab_ws/install/carter_navigation
+[0.116s] -- The C compiler identification is GNU 13.3.0
+[0.116s] -- The CXX compiler identification is GNU 13.3.0
+[0.116s] -- Detecting C compiler ABI info
+[0.224s] -- Detecting C compiler ABI info - done
+[0.224s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.224s] -- Detecting C compile features
+[0.224s] -- Detecting C compile features - done
+[0.224s] -- Detecting CXX compiler ABI info
+[0.224s] -- Detecting CXX compiler ABI info - done
+[0.226s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.226s] -- Detecting CXX compile features
+[0.226s] -- Detecting CXX compile features - done
+[0.229s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.327s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.374s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.458s] -- Configuring done (0.4s)
+[0.460s] -- Generating done (0.0s)
+[0.461s] -- Build files have been written to: /home/rokey/Documents/Codex/lab_ws/build/carter_navigation
+[0.464s] Invoked command in '/home/rokey/Documents/Codex/lab_ws/build/carter_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/rokey/Documents/Codex/lab_ws/src/nova_carter/carter_navigation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rokey/Documents/Codex/lab_ws/install/carter_navigation
+[0.464s] Invoking command in '/home/rokey/Documents/Codex/lab_ws/build/carter_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/rokey/Documents/Codex/lab_ws/build/carter_navigation -- -j24 -l24
+[0.493s] Invoked command in '/home/rokey/Documents/Codex/lab_ws/build/carter_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/rokey/Documents/Codex/lab_ws/build/carter_navigation -- -j24 -l24
+[0.500s] Invoking command in '/home/rokey/Documents/Codex/lab_ws/build/carter_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/rokey/Documents/Codex/lab_ws/build/carter_navigation
+[0.506s] -- Install configuration: ""
+[0.506s] -- Execute custom install script
+[0.506s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/launch/carter_navigation.launch.py
+[0.513s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/launch/carter_navigation_individual.launch.py
+[0.519s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/launch/carter_navigation_isaacsim.launch.py
+[0.525s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/launch/multiple_robot_carter_navigation_hospital.launch.py
+[0.531s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/launch/multiple_robot_carter_navigation_office.launch.py
+[0.537s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/launch/nova_carter_description_isaac_sim.launch.py
+[0.543s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/params/carter_navigation_params.yaml
+[0.549s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/params/hospital/multi_robot_carter_navigation_params_1.yaml
+[0.555s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/params/hospital/multi_robot_carter_navigation_params_2.yaml
+[0.561s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/params/hospital/multi_robot_carter_navigation_params_3.yaml
+[0.566s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/params/office/multi_robot_carter_navigation_params_1.yaml
+[0.572s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/params/office/multi_robot_carter_navigation_params_2.yaml
+[0.577s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/params/office/multi_robot_carter_navigation_params_3.yaml
+[0.583s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/maps/carter_hospital_navigation.png
+[0.588s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/maps/carter_hospital_navigation.yaml
+[0.594s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/maps/carter_office_navigation.png
+[0.600s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/maps/carter_office_navigation.yaml
+[0.606s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/maps/carter_warehouse_navigation.png
+[0.611s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/maps/carter_warehouse_navigation.yaml
+[0.618s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/rviz2/carter_navigation.rviz
+[0.623s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/rviz2/carter_navigation_namespaced.rviz
+[0.629s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/ament_index/resource_index/package_run_dependencies/carter_navigation
+[0.636s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/ament_index/resource_index/parent_prefix_path/carter_navigation
+[0.643s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/environment/ament_prefix_path.sh
+[0.650s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/environment/ament_prefix_path.dsv
+[0.657s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/environment/path.sh
+[0.664s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/environment/path.dsv
+[0.670s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/local_setup.bash
+[0.677s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/local_setup.sh
+[0.683s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/local_setup.zsh
+[0.688s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/local_setup.dsv
+[0.693s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/package.dsv
+[0.699s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/ament_index/resource_index/packages/carter_navigation
+[0.705s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/cmake/carter_navigationConfig.cmake
+[0.711s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/cmake/carter_navigationConfig-version.cmake
+[0.716s] -- Symlinking: /home/rokey/Documents/Codex/lab_ws/install/carter_navigation/share/carter_navigation/package.xml
+[0.723s] Invoked command in '/home/rokey/Documents/Codex/lab_ws/build/carter_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/rokey/Documents/Codex/lab_ws/build/carter_navigation

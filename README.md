@@ -56,4 +56,4 @@ ros2 run nav_to_goal nav_through_pose
 
 ## GitHub 공유
 
-빌드 결과물인 `build/`, `install/`, `log/`는 각 PC에서 다시 생성합니다. 실행 중 촬영한 사진과 원본 ZIP도 Git 추적에서 제외합니다.
+이 저장소에는 공유 당시 PC의 `build/`, `install/`, `log/` 파일도 포함되어 있습니다. 설치 파일과 심볼릭 링크에 원본 PC의 절대 경로가 들어 있으므로 다른 PC에서는 빌드를 새로 수행하세요.

@@ -1,0 +1,20 @@
+running develop
+running egg_info
+creating m0609.egg-info
+writing m0609.egg-info/PKG-INFO
+writing dependency_links to m0609.egg-info/dependency_links.txt
+writing requirements to m0609.egg-info/requires.txt
+writing top-level names to m0609.egg-info/top_level.txt
+writing manifest file 'm0609.egg-info/SOURCES.txt'
+reading manifest file 'm0609.egg-info/SOURCES.txt'
+writing manifest file 'm0609.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/rokey/Documents/Codex/lab_ws/install/m0609/lib/python3.12/site-packages/m0609.egg-link (link to .)
+
+Installed /home/rokey/Documents/Codex/lab_ws/build/m0609
+running symlink_data
+creating /home/rokey/Documents/Codex/lab_ws/install/m0609/share/ament_index
+creating /home/rokey/Documents/Codex/lab_ws/install/m0609/share/ament_index/resource_index
+creating /home/rokey/Documents/Codex/lab_ws/install/m0609/share/ament_index/resource_index/packages
+symbolically linking /home/rokey/Documents/Codex/lab_ws/build/m0609/resource/m0609 -> /home/rokey/Documents/Codex/lab_ws/install/m0609/share/ament_index/resource_index/packages
+symbolically linking /home/rokey/Documents/Codex/lab_ws/build/m0609/package.xml -> /home/rokey/Documents/Codex/lab_ws/install/m0609/share/m0609

@@ -1,0 +1,25 @@
+[0.655s] Invoking command in '/home/rokey/Documents/Codex/lab_ws/build/nav_to_goal': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/rokey/Documents/Codex/lab_ws/build/nav_to_goal/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rokey/Documents/Codex/lab_ws/install/nav_to_goal/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rokey/Documents/Codex/lab_ws/build/nav_to_goal/build --no-deps symlink_data
+[0.809s] running develop
+[0.892s] running egg_info
+[0.892s] creating nav_to_goal.egg-info
+[0.900s] writing nav_to_goal.egg-info/PKG-INFO
+[0.900s] writing dependency_links to nav_to_goal.egg-info/dependency_links.txt
+[0.900s] writing entry points to nav_to_goal.egg-info/entry_points.txt
+[0.900s] writing requirements to nav_to_goal.egg-info/requires.txt
+[0.900s] writing top-level names to nav_to_goal.egg-info/top_level.txt
+[0.900s] writing manifest file 'nav_to_goal.egg-info/SOURCES.txt'
+[0.917s] reading manifest file 'nav_to_goal.egg-info/SOURCES.txt'
+[0.917s] writing manifest file 'nav_to_goal.egg-info/SOURCES.txt'
+[0.926s] running build_ext
+[0.926s] Creating /home/rokey/Documents/Codex/lab_ws/install/nav_to_goal/lib/python3.12/site-packages/nav-to-goal.egg-link (link to .)
+[0.927s] Installing nav_through_pose script to /home/rokey/Documents/Codex/lab_ws/install/nav_to_goal/lib/nav_to_goal
+[0.927s] Installing nav_to_pose script to /home/rokey/Documents/Codex/lab_ws/install/nav_to_goal/lib/nav_to_goal
+[0.927s] 
+[0.927s] Installed /home/rokey/Documents/Codex/lab_ws/build/nav_to_goal
+[0.927s] running symlink_data
+[0.927s] creating /home/rokey/Documents/Codex/lab_ws/install/nav_to_goal/share/ament_index
+[0.927s] creating /home/rokey/Documents/Codex/lab_ws/install/nav_to_goal/share/ament_index/resource_index
+[0.927s] creating /home/rokey/Documents/Codex/lab_ws/install/nav_to_goal/share/ament_index/resource_index/packages
+[0.927s] symbolically linking /home/rokey/Documents/Codex/lab_ws/build/nav_to_goal/resource/nav_to_goal -> /home/rokey/Documents/Codex/lab_ws/install/nav_to_goal/share/ament_index/resource_index/packages
+[0.927s] symbolically linking /home/rokey/Documents/Codex/lab_ws/build/nav_to_goal/package.xml -> /home/rokey/Documents/Codex/lab_ws/install/nav_to_goal/share/nav_to_goal
+[0.947s] Invoked command in '/home/rokey/Documents/Codex/lab_ws/build/nav_to_goal' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/rokey/Documents/Codex/lab_ws/build/nav_to_goal/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rokey/Documents/Codex/lab_ws/install/nav_to_goal/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rokey/Documents/Codex/lab_ws/build/nav_to_goal/build --no-deps symlink_data

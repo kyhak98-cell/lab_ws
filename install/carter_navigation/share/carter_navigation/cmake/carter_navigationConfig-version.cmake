@@ -1,0 +1,1 @@
+/home/rokey/Documents/Codex/lab_ws/build/carter_navigation/ament_cmake_core/carter_navigationConfig-version.cmake
