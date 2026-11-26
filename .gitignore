@@ -22,3 +22,18 @@ venv/
 # Environment and credentials
 .env
 .env.*
+
+# lab_ws 실행 결과 및 원본 압축
+/build/
+/install/
+/log/
+/patrol_photos/
+/.kit/
+/.cache/
+/.env
+.env.local
+*.py[cod]
+*.log
+.collect.mapping.json
+/isaacpjt/M0609.zip
+Collected_*/
