@@ -1,7 +1,4 @@
 # ROS2 build files
-build/
-install/
-log/
 
 # Python
 __pycache__/
