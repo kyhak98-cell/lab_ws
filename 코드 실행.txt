@@ -1,0 +1,32 @@
+cd /home/rokey/Documents/Codex/lab_ws
+
+
+# 실험실 맵을 탑뷰로 열기
+~/isaacsim/python.sh isaacpjt/specimen_lab/open_specimen_lab.py
+
+# 두 팔 인계 → AMR 선반 적재
+~/isaacsim/python.sh isaacpjt/specimen_lab/run_specimen_handoff.py
+
+# 바닥 랙을 들어 옆으로 옮기기
+~/isaacsim/python.sh isaacpjt/specimen_lab/m0609_2fg14_l_tip.py
+
+# 1번 팔 책상 끝 테스트 · 성공한 위치
+~/isaacsim/python.sh isaacpjt/specimen_lab/test_specimen_table_ends.py --arm 1 --pick-x-mm 620
+
+# 2번 팔 책상 끝 테스트 · 가장 먼 모서리
+~/isaacsim/python.sh isaacpjt/specimen_lab/test_specimen_table_ends.py --arm 2
+
+# L8 큐브 집기·놓기 / L9 타겟 추종
+~/isaacsim/python.sh isaacpjt/M0609/basic/L8_pick_place_ik.py
+~/isaacsim/python.sh isaacpjt/M0609/basic/L9_follow_target.py
+
+
+cd /home/rokey/Documents/Codex/lab_ws
+source /opt/ros/jazzy/setup.bash
+source install/setup.bash
+
+# Nova Carter Nav2 + RViz2
+ros2 launch carter_navigation carter_navigation.launch.py
+
+# 별도 ROS 터미널에서도 위의 두 setup 파일을 소싱한 뒤 실행
+ros2 run nav_to_goal nav_through_pose
