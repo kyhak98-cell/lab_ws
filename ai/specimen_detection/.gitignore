@@ -13,12 +13,14 @@ dataset/
 
 # Training results
 runs/
-weights/
+/weights/*
 
 # Model weights
 *.pt
 *.onnx
 *.engine
+!/weights/rack_best.pt
+!/weights/tube_best.pt
 
 # Temporary files
 *.log

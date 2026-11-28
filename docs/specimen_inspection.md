@@ -17,9 +17,9 @@ Isaac Sim의 고정 CCTV로 랙과 빨강·파랑 검체를 탐지한다. 랙마
 ## 실행 준비
 
 - 검증 환경은 Isaac Sim 5.1, ROS 2 Jazzy, Python 3.12이다. 추론 환경에는 PyTorch, Ultralytics, NumPy, OpenCV가 필요하다. 아래 명령은 검증 환경의 `~/.venvs/specimen_yolo`를 사용한다.
-- 팀 공유본의 `rack_best.pt`와 `tube_best.pt`를 저장소의 `ai/specimen_detection/weights/`에 둔다.
+- 실시간 검수에 사용하는 `rack_best.pt`와 `tube_best.pt`는 저장소의 `ai/specimen_detection/weights/`에 포함되어 있다.
 - 임시 테스트 랙 도구에는 `rack_one_12_seed42.usda`가 필요하다. 기본 경로는 `~/specimen_ai_ws/ai/specimen_detection/dataset_raw/rack_one_12_seed42.usda`이며 복제 위치가 다르면 도구의 `SOURCE`를 수정한다. Isaac Sim을 정지한 상태에서 Stage의 기존 테이블 랙 두 개를 선택하고 Script Editor에서 실행한다. 도구는 세션 레이어에 테스트 랙 네 개를 배치하고 선택한 랙을 숨긴다.
-- 데이터셋, 모델 가중치, USD 자산, 원본 CCTV 영상과 진단 로그는 팀 공유본에서 관리한다. 커밋 전에 `dataset/`, `dataset_raw/`, `weights/`, `runs/`, `live_debug/`, `build/`, `install/`, `log/`가 스테이징되지 않았는지 확인한다.
+- 데이터셋, 추가 학습 가중치, USD 자산, 원본 CCTV 영상과 진단 로그는 팀 공유본에서 관리한다. 커밋 전에는 `dataset/`, `dataset_raw/`, `runs/`, `live_debug/`, `build/`, `install/`, `log/`와 추가 학습 가중치가 스테이징됐는지 확인한다.
 
 ## 실시간 검수
 
