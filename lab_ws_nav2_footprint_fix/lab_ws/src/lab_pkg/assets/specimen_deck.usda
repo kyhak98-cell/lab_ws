@@ -1,0 +1,360 @@
+#usda 1.0
+(
+    defaultPrim = "SpecimenDeck"
+    metersPerUnit = 1
+    kilogramsPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "SpecimenDeck"
+{
+    custom double deckHeightMeters = 0.75
+    custom double mountingHeightMeters = 0.26
+    custom double nominalMassKg = 4.323
+    def Scope "Materials"
+    {
+        def Material "Metal" ( prepend apiSchemas = ["PhysicsMaterialAPI"] )
+        {
+            float physics:staticFriction = 0.4
+            float physics:dynamicFriction = 0.3
+            float physics:restitution = 0
+            token outputs:surface.connect = </SpecimenDeck/Materials/Metal/Shader.outputs:surface>
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.55, 0.61, 0.67)
+                float inputs:metallic = 0.75
+                float inputs:roughness = 0.48
+                token outputs:surface
+            }
+        }
+        def Material "Dark" ( prepend apiSchemas = ["PhysicsMaterialAPI"] )
+        {
+            float physics:staticFriction = 0.5
+            float physics:dynamicFriction = 0.4
+            float physics:restitution = 0
+            token outputs:surface.connect = </SpecimenDeck/Materials/Dark/Shader.outputs:surface>
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.16, 0.19, 0.22)
+                float inputs:metallic = 0.1
+                float inputs:roughness = 0.48
+                token outputs:surface
+            }
+        }
+        def Material "Rubber" ( prepend apiSchemas = ["PhysicsMaterialAPI"] )
+        {
+            float physics:staticFriction = 0.7
+            float physics:dynamicFriction = 0.5
+            float physics:restitution = 0
+            token outputs:surface.connect = </SpecimenDeck/Materials/Rubber/Shader.outputs:surface>
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.045, 0.055, 0.065)
+                float inputs:metallic = 0
+                float inputs:roughness = 0.48
+                token outputs:surface
+            }
+        }
+    }
+    def Cube "DeckPlate" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 2.47784769
+        rel material:binding = </SpecimenDeck/Materials/Metal>
+        rel material:binding:physics = </SpecimenDeck/Materials/Metal> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (0, 0, 0.735)
+        double size = 1
+        double3 xformOp:scale = (0.45, 0.35, 0.02)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "AntiSlipPad" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.249815993
+        rel material:binding = </SpecimenDeck/Materials/Rubber>
+        rel material:binding:physics = </SpecimenDeck/Materials/Rubber> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (0, 0, 0.7475)
+        double size = 1
+        double3 xformOp:scale = (0.448, 0.348, 0.005)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Foot_0_0" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.0217484232
+        rel material:binding = </SpecimenDeck/Materials/Dark>
+        rel material:binding:physics = </SpecimenDeck/Materials/Dark> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (-0.155, -0.13, 0.266)
+        double size = 1
+        double3 xformOp:scale = (0.048, 0.048, 0.012)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Post_0_0" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.240884554
+        rel material:binding = </SpecimenDeck/Materials/Metal>
+        rel material:binding:physics = </SpecimenDeck/Materials/Metal> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (-0.155, -0.13, 0.4985)
+        double size = 1
+        double3 xformOp:scale = (0.026, 0.026, 0.453)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Foot_0_1" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.0217484232
+        rel material:binding = </SpecimenDeck/Materials/Dark>
+        rel material:binding:physics = </SpecimenDeck/Materials/Dark> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (-0.155, 0.13, 0.266)
+        double size = 1
+        double3 xformOp:scale = (0.048, 0.048, 0.012)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Post_0_1" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.240884554
+        rel material:binding = </SpecimenDeck/Materials/Metal>
+        rel material:binding:physics = </SpecimenDeck/Materials/Metal> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (-0.155, 0.13, 0.4985)
+        double size = 1
+        double3 xformOp:scale = (0.026, 0.026, 0.453)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Foot_1_0" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.0217484232
+        rel material:binding = </SpecimenDeck/Materials/Dark>
+        rel material:binding:physics = </SpecimenDeck/Materials/Dark> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (0.155, -0.13, 0.266)
+        double size = 1
+        double3 xformOp:scale = (0.048, 0.048, 0.012)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Post_1_0" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.240884554
+        rel material:binding = </SpecimenDeck/Materials/Metal>
+        rel material:binding:physics = </SpecimenDeck/Materials/Metal> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (0.155, -0.13, 0.4985)
+        double size = 1
+        double3 xformOp:scale = (0.026, 0.026, 0.453)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Foot_1_1" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.0217484232
+        rel material:binding = </SpecimenDeck/Materials/Dark>
+        rel material:binding:physics = </SpecimenDeck/Materials/Dark> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (0.155, 0.13, 0.266)
+        double size = 1
+        double3 xformOp:scale = (0.048, 0.048, 0.012)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Post_1_1" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.240884554
+        rel material:binding = </SpecimenDeck/Materials/Metal>
+        rel material:binding:physics = </SpecimenDeck/Materials/Metal> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (0.155, 0.13, 0.4985)
+        double size = 1
+        double3 xformOp:scale = (0.026, 0.026, 0.453)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "CrossBrace_0_0" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.0542633489
+        rel material:binding = </SpecimenDeck/Materials/Metal>
+        rel material:binding:physics = </SpecimenDeck/Materials/Metal> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (0, -0.122, 0.4985)
+        double size = 1
+        double3 xformOp:scale = (0.014, 0.01, 0.492736238)
+        double xformOp:rotateY = 38.9866903
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY", "xformOp:scale"]
+    }
+    def Cube "CrossBrace_0_1" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.0542633489
+        rel material:binding = </SpecimenDeck/Materials/Metal>
+        rel material:binding:physics = </SpecimenDeck/Materials/Metal> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (0, -0.138, 0.4985)
+        double size = 1
+        double3 xformOp:scale = (0.014, 0.01, 0.492736238)
+        double xformOp:rotateY = -38.9866903
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY", "xformOp:scale"]
+    }
+    def Cube "CrossBrace_1_0" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.0542633489
+        rel material:binding = </SpecimenDeck/Materials/Metal>
+        rel material:binding:physics = </SpecimenDeck/Materials/Metal> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (0, 0.138, 0.4985)
+        double size = 1
+        double3 xformOp:scale = (0.014, 0.01, 0.492736238)
+        double xformOp:rotateY = 38.9866903
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY", "xformOp:scale"]
+    }
+    def Cube "CrossBrace_1_1" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.0542633489
+        rel material:binding = </SpecimenDeck/Materials/Metal>
+        rel material:binding:physics = </SpecimenDeck/Materials/Metal> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (0, 0.122, 0.4985)
+        double size = 1
+        double3 xformOp:scale = (0.014, 0.01, 0.492736238)
+        double xformOp:rotateY = -38.9866903
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY", "xformOp:scale"]
+    }
+    def Cube "LongLip_0" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.0509728669
+        rel material:binding = </SpecimenDeck/Materials/Dark>
+        rel material:binding:physics = </SpecimenDeck/Materials/Dark> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (0, -0.169, 0.756)
+        double size = 1
+        double3 xformOp:scale = (0.45, 0.012, 0.012)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LongLip_1" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.0509728669
+        rel material:binding = </SpecimenDeck/Materials/Dark>
+        rel material:binding:physics = </SpecimenDeck/Materials/Dark> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (0, 0.169, 0.756)
+        double size = 1
+        double3 xformOp:scale = (0.45, 0.012, 0.012)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "ShortLip_0" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.0369270102
+        rel material:binding = </SpecimenDeck/Materials/Dark>
+        rel material:binding:physics = </SpecimenDeck/Materials/Dark> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (-0.219, 0, 0.756)
+        double size = 1
+        double3 xformOp:scale = (0.012, 0.326, 0.012)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "ShortLip_1" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.0369270102
+        rel material:binding = </SpecimenDeck/Materials/Dark>
+        rel material:binding:physics = </SpecimenDeck/Materials/Dark> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (0.219, 0, 0.756)
+        double size = 1
+        double3 xformOp:scale = (0.012, 0.326, 0.012)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cylinder "LongRail_0" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.0389664228
+        rel material:binding = </SpecimenDeck/Materials/Metal>
+        rel material:binding:physics = </SpecimenDeck/Materials/Metal> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (0, -0.169, 0.789)
+        uniform token axis = "X"
+        double radius = 0.006
+        double height = 0.438
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Cylinder "LongRail_1" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.0389664228
+        rel material:binding = </SpecimenDeck/Materials/Metal>
+        rel material:binding:physics = </SpecimenDeck/Materials/Metal> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (0, 0.169, 0.789)
+        uniform token axis = "X"
+        double radius = 0.006
+        double height = 0.438
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Cylinder "ShortRail_0" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.0300699792
+        rel material:binding = </SpecimenDeck/Materials/Metal>
+        rel material:binding:physics = </SpecimenDeck/Materials/Metal> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (-0.219, 0, 0.789)
+        uniform token axis = "Y"
+        double radius = 0.006
+        double height = 0.338
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Cylinder "ShortRail_1" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.0300699792
+        rel material:binding = </SpecimenDeck/Materials/Metal>
+        rel material:binding:physics = </SpecimenDeck/Materials/Metal> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (0.219, 0, 0.789)
+        uniform token axis = "Y"
+        double radius = 0.006
+        double height = 0.338
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Cylinder "GuidePost_0_0" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.00346961299
+        rel material:binding = </SpecimenDeck/Materials/Metal>
+        rel material:binding:physics = </SpecimenDeck/Materials/Metal> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (-0.219, -0.169, 0.7695)
+        uniform token axis = "Z"
+        double radius = 0.006
+        double height = 0.039
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Cylinder "GuidePost_0_1" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.00346961299
+        rel material:binding = </SpecimenDeck/Materials/Metal>
+        rel material:binding:physics = </SpecimenDeck/Materials/Metal> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (-0.219, 0.169, 0.7695)
+        uniform token axis = "Z"
+        double radius = 0.006
+        double height = 0.039
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Cylinder "GuidePost_1_0" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.00346961299
+        rel material:binding = </SpecimenDeck/Materials/Metal>
+        rel material:binding:physics = </SpecimenDeck/Materials/Metal> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (0.219, -0.169, 0.7695)
+        uniform token axis = "Z"
+        double radius = 0.006
+        double height = 0.039
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Cylinder "GuidePost_1_1" ( prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"] )
+    {
+        bool physics:collisionEnabled = true
+        float physics:mass = 0.00346961299
+        rel material:binding = </SpecimenDeck/Materials/Metal>
+        rel material:binding:physics = </SpecimenDeck/Materials/Metal> ( bindMaterialAs = "strongerThanDescendants" )
+        double3 xformOp:translate = (0.219, 0.169, 0.7695)
+        uniform token axis = "Z"
+        double radius = 0.006
+        double height = 0.039
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+}

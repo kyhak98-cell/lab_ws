@@ -1,6 +1,6 @@
-# Hospital Specimen Transport Project
+# lab_ws
 
-M0609 검체 접수·검수 시뮬레이션과 Nova Carter ROS 2 작업공간입니다. Ubuntu 24.04, ROS 2 Jazzy, NVIDIA Isaac Sim 5.1을 기준으로 합니다.
+M0609 검체 접수·검수 시뮬레이션과 Nova Carter ROS 2 작업공간입니다. Isaac Sim 5.1과 ROS 2 Jazzy를 기준으로 합니다.
 
 | 경로 | 내용 |
 |---|---|
@@ -56,4 +56,4 @@ ros2 run nav_to_goal nav_through_pose
 
 ## GitHub 공유
 
-이 저장소에는 공유 당시 PC의 `build/`, `install/`, `log/` 파일도 포함되어 있습니다. 설치 파일과 심볼릭 링크에 원본 PC의 절대 경로가 들어 있으므로 다른 PC에서는 빌드를 새로 수행하세요.
+대상 원격은 [kyhak98-cell/lab_ws](https://github.com/kyhak98-cell/lab_ws)입니다. 이 로컬 작업공간은 원격 접근이 확인되기 전에 구성했습니다. 원격을 읽을 수 있게 되면 기존 기본 브랜치와 디렉터리 구조를 비교한 뒤 통합하세요. `build/`, `install/`, `log/`, 실행 중 촬영한 사진과 원본 ZIP은 Git 추적에서 제외합니다.

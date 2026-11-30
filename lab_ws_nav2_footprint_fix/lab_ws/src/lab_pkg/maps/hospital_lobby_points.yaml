@@ -1,0 +1,16 @@
+# Generated with the occupancy map from the hospital USD markers.
+amcl:
+  ros__parameters:
+    initial_pose:
+      x: 2.968877
+      y: 3.301303
+      z: 0.0
+      yaw: -0.2096398459
+send_goal:
+  ros__parameters:
+    base_offset_x: 0.234
+    base_offset_y: 0.0
+    stops:
+      Collection: [2.740000, 3.350000, -12.011478]
+      LabB: [9.280000, 1.180000, 163.770788]
+      LabA: [9.280000, 4.780000, 170.145545]

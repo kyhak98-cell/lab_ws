@@ -1,29 +1,3 @@
-# ROS2 build files
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.egg-info/
-.pytest_cache/
-
-# Virtual Environment
-venv/
-.venv/
-
-# IDE
-.vscode/
-.idea/
-
-# Temporary files
-*.swp
-*.tmp
-
-# Environment and credentials
-.env
-.env.*
-
-# lab_ws 실행 결과 및 원본 압축
 /build/
 /install/
 /log/
@@ -32,6 +6,7 @@ venv/
 /.cache/
 /.env
 .env.local
+__pycache__/
 *.py[cod]
 *.log
 .collect.mapping.json

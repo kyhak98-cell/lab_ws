@@ -1,0 +1,31 @@
+running develop
+running egg_info
+creating lab_pkg.egg-info
+writing lab_pkg.egg-info/PKG-INFO
+writing dependency_links to lab_pkg.egg-info/dependency_links.txt
+writing entry points to lab_pkg.egg-info/entry_points.txt
+writing requirements to lab_pkg.egg-info/requires.txt
+writing top-level names to lab_pkg.egg-info/top_level.txt
+writing manifest file 'lab_pkg.egg-info/SOURCES.txt'
+reading manifest file 'lab_pkg.egg-info/SOURCES.txt'
+writing manifest file 'lab_pkg.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/install/lab_pkg/lib/python3.12/site-packages/lab-pkg.egg-link (link to .)
+Installing send_goal script to /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/install/lab_pkg/lib/lab_pkg
+Installing sign_goal_listener script to /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/install/lab_pkg/lib/lab_pkg
+
+Installed /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/build/lab_pkg
+running symlink_data
+creating /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/install/lab_pkg/share/ament_index
+creating /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/install/lab_pkg/share/ament_index/resource_index
+creating /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/install/lab_pkg/share/ament_index/resource_index/packages
+symbolically linking /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/build/lab_pkg/resource/lab_pkg -> /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/install/lab_pkg/share/ament_index/resource_index/packages
+symbolically linking /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/build/lab_pkg/package.xml -> /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/install/lab_pkg/share/lab_pkg
+creating /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/install/lab_pkg/share/lab_pkg/launch
+symbolically linking /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/build/lab_pkg/launch/nav_lobby.launch.py -> /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/install/lab_pkg/share/lab_pkg/launch
+creating /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/install/lab_pkg/share/lab_pkg/config
+symbolically linking /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/build/lab_pkg/config/nav2_params.yaml -> /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/install/lab_pkg/share/lab_pkg/config
+creating /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/install/lab_pkg/share/lab_pkg/maps
+symbolically linking /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/build/lab_pkg/maps/hospital_lobby.yaml -> /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/install/lab_pkg/share/lab_pkg/maps
+symbolically linking /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/build/lab_pkg/maps/hospital_lobby_points.yaml -> /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/install/lab_pkg/share/lab_pkg/maps
+symbolically linking /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/build/lab_pkg/maps/hospital_lobby.png -> /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/install/lab_pkg/share/lab_pkg/maps

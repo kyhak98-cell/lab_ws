@@ -1,0 +1,3 @@
+[console_scripts]
+send_goal = lab_pkg.send_goal:main
+sign_goal_listener = lab_pkg.sign_goal_listener:main

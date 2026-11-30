@@ -1,0 +1,18 @@
+[0.561s] Invoking command in '/home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/build/lab_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/build/lab_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/install/lab_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/build/lab_pkg/build --no-deps symlink_data
+[0.727s] running develop
+[0.818s] running egg_info
+[0.827s] writing lab_pkg.egg-info/PKG-INFO
+[0.827s] writing dependency_links to lab_pkg.egg-info/dependency_links.txt
+[0.827s] writing entry points to lab_pkg.egg-info/entry_points.txt
+[0.827s] writing requirements to lab_pkg.egg-info/requires.txt
+[0.827s] writing top-level names to lab_pkg.egg-info/top_level.txt
+[0.846s] reading manifest file 'lab_pkg.egg-info/SOURCES.txt'
+[0.846s] writing manifest file 'lab_pkg.egg-info/SOURCES.txt'
+[0.856s] running build_ext
+[0.856s] Creating /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/install/lab_pkg/lib/python3.12/site-packages/lab-pkg.egg-link (link to .)
+[0.856s] Installing send_goal script to /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/install/lab_pkg/lib/lab_pkg
+[0.856s] Installing sign_goal_listener script to /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/install/lab_pkg/lib/lab_pkg
+[0.856s] 
+[0.856s] Installed /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/build/lab_pkg
+[0.856s] running symlink_data
+[0.875s] Invoked command in '/home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/build/lab_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/build/lab_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/install/lab_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rokey/Documents/Codex/lab_ws/lab_ws_nav2_footprint_fix/lab_ws/build/lab_pkg/build --no-deps symlink_data
