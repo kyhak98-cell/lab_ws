@@ -1,0 +1,8 @@
+{
+  "inspection_id": "live-no-rack-002",
+  "camera_id": "camera_a",
+  "frame_id": "world",
+  "rack_count": 0,
+  "processing_ms": 19.532,
+  "racks": []
+}

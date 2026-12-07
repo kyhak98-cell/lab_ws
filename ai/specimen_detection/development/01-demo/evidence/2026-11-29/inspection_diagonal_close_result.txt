@@ -1,0 +1,32 @@
+{
+  "state": "DIAGONAL_CLOSE_PASS",
+  "motion_started": true,
+  "inspection_id": "pickup-diagonal-001",
+  "pickup_xy_offset_m": [
+    -0.0070710678118654745,
+    -0.007071067811865476
+  ],
+  "orientation_error_deg": 0.0821512634858345,
+  "orientation_matrix_error": 0.00202771342002359,
+  "expected_yaw_adjustment_deg": -45.0,
+  "tcp_world": [
+    1.4835959644269547,
+    3.1141444759675365,
+    0.821251164565264
+  ],
+  "tcp_error_mm": 0.6998601425778181,
+  "jaw_positions_m": [
+    0.014399535022675991,
+    0.014777603559195995
+  ],
+  "joints_rad": [
+    2.02744197845459,
+    0.8644229769706726,
+    1.6688189506530762,
+    0.00011225555499549955,
+    -5.673725128173828,
+    4.382878303527832
+  ],
+  "rack_displacement_mm": 0.0,
+  "jaw_target_m": 0.0144
+}

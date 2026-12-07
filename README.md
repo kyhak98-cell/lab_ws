@@ -1,5 +1,7 @@
 # Hospital Specimen Transport Project
 
+**[객체탐지 개발 기록과 소스](ai/specimen_detection/development/README.md)** · 초기 데모부터 최종 통합까지의 코드, 학습 설정과 검증 자료
+
 M0609 검체 접수·검수 시뮬레이션과 Nova Carter ROS 2 작업공간입니다. Ubuntu 24.04, ROS 2 Jazzy, NVIDIA Isaac Sim 5.1을 기준으로 합니다.
 
 | 경로 | 내용 |

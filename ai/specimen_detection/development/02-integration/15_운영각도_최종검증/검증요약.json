@@ -1,0 +1,548 @@
+{
+  "0": [
+    {
+      "camera": "CollectionTable",
+      "image": "unseen_empty_yaw0.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.4296875000000533,
+      "counts": [
+        0,
+        0,
+        12,
+        0
+      ],
+      "result": "EMPTY"
+    },
+    {
+      "camera": "CollectionTable",
+      "image": "unseen_full_red_yaw0.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.4296875000000533,
+      "counts": [
+        12,
+        0,
+        0,
+        0
+      ],
+      "result": "OK"
+    },
+    {
+      "camera": "CollectionTable",
+      "image": "unseen_mixed_yaw0.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.4296875000000533,
+      "counts": [
+        1,
+        1,
+        10,
+        0
+      ],
+      "result": "NO"
+    },
+    {
+      "camera": "CollectionTable",
+      "image": "unseen_partial_blue_yaw0.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.2148437500002487,
+      "counts": [
+        0,
+        2,
+        10,
+        0
+      ],
+      "result": "OK"
+    },
+    {
+      "camera": "ConveyorPickup",
+      "image": "unseen_empty_yaw0.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.8304801416197658,
+      "counts": [
+        0,
+        0,
+        12,
+        0
+      ],
+      "result": "EMPTY"
+    },
+    {
+      "camera": "ConveyorPickup",
+      "image": "unseen_full_red_yaw0.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.8304801416197658,
+      "counts": [
+        12,
+        0,
+        0,
+        0
+      ],
+      "result": "OK"
+    },
+    {
+      "camera": "ConveyorPickup",
+      "image": "unseen_mixed_yaw0.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.8304801416197658,
+      "counts": [
+        1,
+        1,
+        10,
+        0
+      ],
+      "result": "NO"
+    },
+    {
+      "camera": "ConveyorPickup",
+      "image": "unseen_partial_blue_yaw0.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.8304801416197658,
+      "counts": [
+        0,
+        2,
+        10,
+        0
+      ],
+      "result": "OK"
+    },
+    {
+      "camera": "LabATable",
+      "image": "unseen_empty_yaw0.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.6793955910514632,
+      "counts": [
+        0,
+        0,
+        12,
+        0
+      ],
+      "result": "EMPTY"
+    },
+    {
+      "camera": "LabATable",
+      "image": "unseen_full_red_yaw0.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.4296875000004974,
+      "counts": [
+        12,
+        0,
+        0,
+        0
+      ],
+      "result": "OK"
+    },
+    {
+      "camera": "LabATable",
+      "image": "unseen_mixed_yaw0.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.2148437499993605,
+      "counts": [
+        1,
+        1,
+        10,
+        0
+      ],
+      "result": "NO"
+    },
+    {
+      "camera": "LabATable",
+      "image": "unseen_partial_blue_yaw0.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.4296875000004974,
+      "counts": [
+        0,
+        2,
+        10,
+        0
+      ],
+      "result": "OK"
+    }
+  ],
+  "45": [
+    {
+      "camera": "CollectionTable",
+      "image": "unseen_empty_yaw45.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.2148437500002487,
+      "counts": [
+        0,
+        0,
+        12,
+        0
+      ],
+      "result": "EMPTY"
+    },
+    {
+      "camera": "CollectionTable",
+      "image": "unseen_full_red_yaw45.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.4296875000000533,
+      "counts": [
+        12,
+        0,
+        0,
+        0
+      ],
+      "result": "OK"
+    },
+    {
+      "camera": "CollectionTable",
+      "image": "unseen_mixed_yaw45.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.7746301568378777,
+      "counts": [
+        1,
+        1,
+        10,
+        0
+      ],
+      "result": "NO"
+    },
+    {
+      "camera": "CollectionTable",
+      "image": "unseen_partial_blue_yaw45.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.7746301568378777,
+      "counts": [
+        0,
+        2,
+        10,
+        0
+      ],
+      "result": "OK"
+    },
+    {
+      "camera": "ConveyorPickup",
+      "image": "unseen_empty_yaw45.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.4373999999999967,
+      "xy": 0.7202769107259779,
+      "counts": [
+        0,
+        0,
+        12,
+        0
+      ],
+      "result": "EMPTY"
+    },
+    {
+      "camera": "ConveyorPickup",
+      "image": "unseen_full_red_yaw45.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.43080000000000496,
+      "xy": 0.7202769107259779,
+      "counts": [
+        12,
+        0,
+        0,
+        0
+      ],
+      "result": "OK"
+    },
+    {
+      "camera": "ConveyorPickup",
+      "image": "unseen_mixed_yaw45.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.43080000000000496,
+      "xy": 0.7202769107259779,
+      "counts": [
+        1,
+        1,
+        10,
+        0
+      ],
+      "result": "NO"
+    },
+    {
+      "camera": "ConveyorPickup",
+      "image": "unseen_partial_blue_yaw45.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.43080000000000496,
+      "xy": 0.7202769107259779,
+      "counts": [
+        0,
+        2,
+        10,
+        0
+      ],
+      "result": "OK"
+    },
+    {
+      "camera": "LabATable",
+      "image": "unseen_empty_yaw45.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.2148437499993605,
+      "counts": [
+        0,
+        0,
+        12,
+        0
+      ],
+      "result": "EMPTY"
+    },
+    {
+      "camera": "LabATable",
+      "image": "unseen_full_red_yaw45.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.4296875000004974,
+      "counts": [
+        12,
+        0,
+        0,
+        0
+      ],
+      "result": "OK"
+    },
+    {
+      "camera": "LabATable",
+      "image": "unseen_mixed_yaw45.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.4296875000004974,
+      "counts": [
+        1,
+        1,
+        10,
+        0
+      ],
+      "result": "NO"
+    },
+    {
+      "camera": "LabATable",
+      "image": "unseen_partial_blue_yaw45.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.4296875000004974,
+      "counts": [
+        0,
+        2,
+        10,
+        0
+      ],
+      "result": "OK"
+    }
+  ],
+  "90": [
+    {
+      "camera": "CollectionTable",
+      "image": "unseen_empty_yaw90.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 1.07421875,
+      "counts": [
+        0,
+        0,
+        12,
+        0
+      ],
+      "result": "EMPTY"
+    },
+    {
+      "camera": "CollectionTable",
+      "image": "unseen_full_red_yaw90.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.8593750000001066,
+      "counts": [
+        12,
+        0,
+        0,
+        0
+      ],
+      "result": "OK"
+    },
+    {
+      "camera": "CollectionTable",
+      "image": "unseen_mixed_yaw90.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.6793955910517441,
+      "counts": [
+        1,
+        1,
+        10,
+        0
+      ],
+      "result": "NO"
+    },
+    {
+      "camera": "CollectionTable",
+      "image": "unseen_partial_blue_yaw90.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.6793955910517441,
+      "counts": [
+        0,
+        2,
+        10,
+        0
+      ],
+      "result": "OK"
+    },
+    {
+      "camera": "ConveyorPickup",
+      "image": "unseen_empty_yaw90.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.46875000000001776,
+      "counts": [
+        0,
+        0,
+        12,
+        0
+      ],
+      "result": "EMPTY"
+    },
+    {
+      "camera": "ConveyorPickup",
+      "image": "unseen_full_red_yaw90.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.7202769107259779,
+      "counts": [
+        12,
+        0,
+        0,
+        0
+      ],
+      "result": "OK"
+    },
+    {
+      "camera": "ConveyorPickup",
+      "image": "unseen_mixed_yaw90.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.46875000000001776,
+      "counts": [
+        1,
+        1,
+        10,
+        0
+      ],
+      "result": "NO"
+    },
+    {
+      "camera": "ConveyorPickup",
+      "image": "unseen_partial_blue_yaw90.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.46875000000001776,
+      "counts": [
+        0,
+        2,
+        10,
+        0
+      ],
+      "result": "OK"
+    },
+    {
+      "camera": "LabATable",
+      "image": "unseen_empty_yaw90.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 1.07421875,
+      "counts": [
+        0,
+        0,
+        12,
+        0
+      ],
+      "result": "EMPTY"
+    },
+    {
+      "camera": "LabATable",
+      "image": "unseen_full_red_yaw90.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 0.8593750000001066,
+      "counts": [
+        12,
+        0,
+        0,
+        0
+      ],
+      "result": "OK"
+    },
+    {
+      "camera": "LabATable",
+      "image": "unseen_mixed_yaw90.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 1.07421875,
+      "counts": [
+        1,
+        1,
+        10,
+        0
+      ],
+      "result": "NO"
+    },
+    {
+      "camera": "LabATable",
+      "image": "unseen_partial_blue_yaw90.png",
+      "correct": true,
+      "valid": true,
+      "yaw": 0.0,
+      "xy": 1.07421875,
+      "counts": [
+        0,
+        2,
+        10,
+        0
+      ],
+      "result": "OK"
+    }
+  ]
+}

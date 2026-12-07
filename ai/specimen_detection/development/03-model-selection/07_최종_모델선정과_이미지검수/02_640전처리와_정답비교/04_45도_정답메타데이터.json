@@ -1,0 +1,87 @@
+{
+  "image": "partial_mixed_yaw45.png",
+  "camera": "/Presentation/WorkCCTV/ConveyorPickup",
+  "resolution": [
+    1280,
+    720
+  ],
+  "camera_world_transform": [
+    [
+      0.0,
+      -1.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      1.6,
+      3.0,
+      3.6,
+      1.0
+    ]
+  ],
+  "render_readback_ms": 143.07473600001686,
+  "activation_to_first_rgb_ms": null,
+  "aperture": [
+    14.0,
+    7.875
+  ],
+  "rack_world_transform": [
+    [
+      0.7071067811865475,
+      0.7071067811865476,
+      0.0,
+      0.0
+    ],
+    [
+      -0.7071067811865476,
+      0.7071067811865475,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      1.585857864376269,
+      2.9292893218813454,
+      0.75,
+      1.0
+    ]
+  ],
+  "rack_center_xy_m": [
+    1.6,
+    3.0
+  ],
+  "rack_base_z_m": 0.75,
+  "position_name": "center",
+  "yaw_deg": 45,
+  "slots_by_asset_name": {
+    "Tube_1_1": "red",
+    "Tube_1_2": "empty",
+    "Tube_1_3": "empty",
+    "Tube_1_4": "empty",
+    "Tube_2_1": "empty",
+    "Tube_2_2": "empty",
+    "Tube_2_3": "empty",
+    "Tube_2_4": "empty",
+    "Tube_3_1": "empty",
+    "Tube_3_2": "empty",
+    "Tube_3_3": "empty",
+    "Tube_3_4": "blue"
+  }
+}

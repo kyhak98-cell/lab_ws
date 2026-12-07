@@ -1,0 +1,310 @@
+{
+  "state": "DIAGONAL_SEAT_PASS",
+  "motion_started": true,
+  "inspection_id": "pickup-diagonal-001",
+  "pickup_xy_offset_m": [
+    -0.0070710678118654745,
+    -0.007071067811865476
+  ],
+  "ltip_contact_samples": {
+    "/Hospital/Furniture/Collection/StandLower/ArmMount/M0609_2FG14/fg14_right_finger": {
+      "first": {
+        "step": 26,
+        "colliders": [
+          "/Hospital/Furniture/Collection/StandLower/ArmMount/M0609_2FG14/fg14_right_finger/LTip",
+          "/Hospital/SpecimenRacks/TargetA/Rack/UpperPlate/Sector108"
+        ],
+        "points": [
+          {
+            "world_position_m": [
+              1.527121901512146,
+              3.100830078125,
+              0.8179959654808044
+            ],
+            "initial_rack_local_position_m": [
+              0.07269396653714866,
+              0.0001956699575929033,
+              0.06779596548080447
+            ],
+            "world_normal": [
+              8.138640259858221e-05,
+              0.00013331619265954942,
+              -0.9999997615814209
+            ]
+          },
+          {
+            "world_position_m": [
+              1.5240755081176758,
+              3.1038646697998047,
+              0.8179961442947388
+            ],
+            "initial_rack_local_position_m": [
+              0.07268562146114332,
+              0.004495575736371382,
+              0.06779614429473879
+            ],
+            "world_normal": [
+              8.138640259858221e-05,
+              0.00013331619265954942,
+              -0.9999997615814209
+            ]
+          },
+          {
+            "world_position_m": [
+              1.528367280960083,
+              3.1020803451538086,
+              0.8179962635040283
+            ],
+            "initial_rack_local_position_m": [
+              0.07445865508429961,
+              0.00019912599917071283,
+              0.06779626350402834
+            ],
+            "world_normal": [
+              8.138640259858221e-05,
+              0.00013331619265954942,
+              -0.9999997615814209
+            ]
+          },
+          {
+            "world_position_m": [
+              1.524989366531372,
+              3.105454683303833,
+              0.8179964423179626
+            ],
+            "initial_rack_local_position_m": [
+              0.07445612627338871,
+              0.004973689585878738,
+              0.06779644231796267
+            ],
+            "world_normal": [
+              8.138640259858221e-05,
+              0.00013331619265954942,
+              -0.9999997615814209
+            ]
+          }
+        ]
+      },
+      "latest": {
+        "step": 67,
+        "colliders": [
+          "/Hospital/Furniture/Collection/StandLower/ArmMount/M0609_2FG14/fg14_right_finger/LTip",
+          "/Hospital/SpecimenRacks/TargetA/Rack/UpperPlate/Sector059"
+        ],
+        "points": [
+          {
+            "world_position_m": [
+              1.5064254999160767,
+              3.086181879043579,
+              0.823284387588501
+            ],
+            "initial_rack_local_position_m": [
+              0.04770155971976431,
+              0.004472394969690097,
+              0.073084387588501
+            ],
+            "world_normal": [
+              0.002896956168115139,
+              0.0021981443278491497,
+              -0.999993085861206
+            ]
+          },
+          {
+            "world_position_m": [
+              1.5094717741012573,
+              3.0831470489501953,
+              0.8232858777046204
+            ],
+            "initial_rack_local_position_m": [
+              0.047709651914678464,
+              0.00017240489721492835,
+              0.07308587770462038
+            ],
+            "world_normal": [
+              0.002896956168115139,
+              0.0021981443278491497,
+              -0.999993085861206
+            ]
+          },
+          {
+            "world_position_m": [
+              1.5033595561981201,
+              3.077011823654175,
+              0.8232654333114624
+            ],
+            "initial_rack_local_position_m": [
+              0.03904940177635696,
+              0.00015613621368948394,
+              0.07306543331146242
+            ],
+            "world_normal": [
+              0.002896956168115139,
+              0.0021981443278491497,
+              -0.999993085861206
+            ]
+          },
+          {
+            "world_position_m": [
+              1.5039026737213135,
+              3.084718942642212,
+              0.823277473449707
+            ],
+            "initial_rack_local_position_m": [
+              0.04488319995984069,
+              0.0052218502299110625,
+              0.07307747344970705
+            ],
+            "world_normal": [
+              0.002896956168115139,
+              0.0021981443278491497,
+              -0.999993085861206
+            ]
+          }
+        ]
+      }
+    },
+    "/Hospital/Furniture/Collection/StandLower/ArmMount/M0609_2FG14/fg14_left_finger": {
+      "first": {
+        "step": 26,
+        "colliders": [
+          "/Hospital/Furniture/Collection/StandLower/ArmMount/M0609_2FG14/fg14_left_finger/LTip",
+          "/Hospital/SpecimenRacks/TargetA/Rack/UpperPlate/Sector134"
+        ],
+        "points": [
+          {
+            "world_position_m": [
+              1.4681349992752075,
+              3.147853374481201,
+              0.8179974555969238
+            ],
+            "initial_rack_local_position_m": [
+              0.06423441969143573,
+              0.0751562002577344,
+              0.06779745559692385
+            ],
+            "world_normal": [
+              0.0010595547500997782,
+              0.0009049049112945795,
+              -0.9999988079071045
+            ]
+          }
+        ]
+      },
+      "latest": {
+        "step": 67,
+        "colliders": [
+          "/Hospital/Furniture/Collection/StandLower/ArmMount/M0609_2FG14/fg14_left_finger/LTip",
+          "/Hospital/SpecimenRacks/TargetA/Rack/UpperPlate/Sector035"
+        ],
+        "points": [
+          {
+            "world_position_m": [
+              1.4412649869918823,
+              3.1280336380004883,
+              0.8232194185256958
+            ],
+            "initial_rack_local_position_m": [
+              0.03121978172848827,
+              0.080141498086997,
+              0.07301941852569582
+            ],
+            "world_normal": [
+              0.00289826444350183,
+              0.00223398394882679,
+              -0.9999930262565613
+            ]
+          },
+          {
+            "world_position_m": [
+              1.4407074451446533,
+              3.127474069595337,
+              0.8232175707817078
+            ],
+            "initial_rack_local_position_m": [
+              0.030429865493697417,
+              0.08014006509414773,
+              0.07301757078170779
+            ],
+            "world_normal": [
+              0.00289826444350183,
+              0.00223398394882679,
+              -0.9999930262565613
+            ]
+          },
+          {
+            "world_position_m": [
+              1.4416778087615967,
+              3.126504421234131,
+              0.823218047618866
+            ],
+            "initial_rack_local_position_m": [
+              0.030430371255878885,
+              0.07876826946881499,
+              0.07301804761886599
+            ],
+            "world_normal": [
+              0.00289826444350183,
+              0.00223398394882679,
+              -0.9999930262565613
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "lift_trace": [
+    {
+      "step": 1,
+      "tcp_rise_mm": -0.14,
+      "rack_rise_mm": -0.203
+    },
+    {
+      "step": 10,
+      "tcp_rise_mm": 0.876,
+      "rack_rise_mm": -0.209
+    },
+    {
+      "step": 20,
+      "tcp_rise_mm": 2.365,
+      "rack_rise_mm": -0.209
+    },
+    {
+      "step": 30,
+      "tcp_rise_mm": 3.791,
+      "rack_rise_mm": -0.214
+    },
+    {
+      "step": 40,
+      "tcp_rise_mm": 5.333,
+      "rack_rise_mm": 0.795
+    },
+    {
+      "step": 50,
+      "tcp_rise_mm": 6.825,
+      "rack_rise_mm": 2.329
+    },
+    {
+      "step": 60,
+      "tcp_rise_mm": 8.317,
+      "rack_rise_mm": 3.814
+    },
+    {
+      "step": 67,
+      "tcp_rise_mm": 9.361,
+      "rack_rise_mm": 4.829
+    }
+  ],
+  "lift_step": 67,
+  "tcp_rise_mm": 9.511,
+  "rack_usd_rise_mm": 4.993,
+  "rack_rise_mm": 4.993,
+  "recent_ltip_contacts": [
+    "/Hospital/Furniture/Collection/StandLower/ArmMount/M0609_2FG14/fg14_left_finger",
+    "/Hospital/Furniture/Collection/StandLower/ArmMount/M0609_2FG14/fg14_right_finger"
+  ],
+  "recent_vertical_ltip_contacts": [
+    "/Hospital/Furniture/Collection/StandLower/ArmMount/M0609_2FG14/fg14_left_finger",
+    "/Hospital/Furniture/Collection/StandLower/ArmMount/M0609_2FG14/fg14_right_finger"
+  ],
+  "rack_rise_beyond_six_mm": 4.198
+}

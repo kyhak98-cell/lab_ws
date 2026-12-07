@@ -1,0 +1,5 @@
+cd ~/specimen_remote_cpu
+source /opt/ros/jazzy/setup.bash
+
+.venv/bin/python belt_watch/watch_belt_on_thinkbook.py \
+  belt_watch/rack_new_map.pt

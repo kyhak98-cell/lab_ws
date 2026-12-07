@@ -1,0 +1,169 @@
+{
+  "combined/CollectionTable": {
+    "frames": 16,
+    "correct": 15,
+    "unknown_slots": 9,
+    "valid_poses": 16,
+    "failures": [
+      [
+        "offset_empty_yaw55.png",
+        [
+          [
+            0,
+            0,
+            3,
+            9,
+            "UNKNOWN"
+          ]
+        ]
+      ]
+    ]
+  },
+  "combined/ConveyorPickup": {
+    "frames": 18,
+    "correct": 16,
+    "unknown_slots": 8,
+    "valid_poses": 18,
+    "failures": [
+      [
+        "y300_empty_yaw90.png",
+        [
+          [
+            0,
+            0,
+            5,
+            7,
+            "UNKNOWN"
+          ]
+        ]
+      ],
+      [
+        "y335_empty_yaw90.png",
+        [
+          [
+            0,
+            0,
+            11,
+            1,
+            "UNKNOWN"
+          ]
+        ]
+      ]
+    ]
+  },
+  "combined/LabATable": {
+    "frames": 16,
+    "correct": 13,
+    "unknown_slots": 11,
+    "valid_poses": 16,
+    "failures": [
+      [
+        "center_partial_mixed_yaw55.png",
+        [
+          [
+            1,
+            1,
+            9,
+            1,
+            "NO"
+          ]
+        ]
+      ],
+      [
+        "offset_empty_yaw55.png",
+        [
+          [
+            3,
+            0,
+            0,
+            9,
+            "UNKNOWN"
+          ]
+        ]
+      ],
+      [
+        "offset_partial_mixed_yaw55.png",
+        [
+          [
+            1,
+            1,
+            9,
+            1,
+            "NO"
+          ]
+        ]
+      ]
+    ]
+  },
+  "reference/CollectionTable": {
+    "frames": 16,
+    "correct": 15,
+    "unknown_slots": 9,
+    "valid_poses": 16,
+    "failures": [
+      [
+        "offset_empty_yaw55.png",
+        [
+          [
+            0,
+            0,
+            3,
+            9,
+            "UNKNOWN"
+          ]
+        ]
+      ]
+    ]
+  },
+  "reference/ConveyorPickup": {
+    "frames": 18,
+    "correct": 18,
+    "unknown_slots": 0,
+    "valid_poses": 18,
+    "failures": []
+  },
+  "reference/LabATable": {
+    "frames": 16,
+    "correct": 13,
+    "unknown_slots": 11,
+    "valid_poses": 16,
+    "failures": [
+      [
+        "center_partial_mixed_yaw55.png",
+        [
+          [
+            1,
+            1,
+            9,
+            1,
+            "NO"
+          ]
+        ]
+      ],
+      [
+        "offset_empty_yaw55.png",
+        [
+          [
+            3,
+            0,
+            0,
+            9,
+            "UNKNOWN"
+          ]
+        ]
+      ],
+      [
+        "offset_partial_mixed_yaw55.png",
+        [
+          [
+            1,
+            1,
+            9,
+            1,
+            "NO"
+          ]
+        ]
+      ]
+    ]
+  }
+}

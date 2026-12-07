@@ -1,0 +1,13 @@
+{
+  "state": "DIAGONAL_IK_PASS",
+  "inspection_id": "pickup-diagonal-001",
+  "detected_yaw_deg": 45.0,
+  "jaw_rotation_from_90_deg": -45.0,
+  "rack_xy_error_mm": 0.928,
+  "max_position_error_mm": 0.00978565293318217,
+  "pickup_robot_base": [
+    -0.2291019999999997,
+    0.4597659999999999,
+    -0.12829999999999997
+  ]
+}

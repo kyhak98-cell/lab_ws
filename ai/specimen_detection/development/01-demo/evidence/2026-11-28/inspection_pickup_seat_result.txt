@@ -1,0 +1,10 @@
+{
+  "state": "SEAT_UNCONFIRMED",
+  "motion_started": true,
+  "inspection_id": "pickup-preview-001",
+  "rack_rise_mm": 0.0,
+  "recent_ltip_contacts": [
+    "/Hospital/Furniture/Collection/StandLower/ArmMount/M0609_2FG14/fg14_left_finger",
+    "/Hospital/Furniture/Collection/StandLower/ArmMount/M0609_2FG14/fg14_right_finger"
+  ]
+}

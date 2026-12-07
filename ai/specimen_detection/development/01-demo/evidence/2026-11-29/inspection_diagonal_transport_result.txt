@@ -1,0 +1,23 @@
+{
+  "state": "DIAGONAL_TRANSPORT_PASS",
+  "motion_started": true,
+  "inspection_id": "pickup-diagonal-001",
+  "max_tube_offset_mm": 0.0071700341421668595,
+  "drop_tcp_world_m": [
+    1.59441854160626,
+    2.864433206419133,
+    0.8253411827605719
+  ],
+  "target_rack_center_xy_m": [
+    1.6,
+    2.87
+  ],
+  "phase": "retreat",
+  "full_lift_mm": 89.17862176895142,
+  "final_rack_center_m": [
+    1.6001425253521762,
+    2.870624275678273,
+    0.7499999416556864
+  ],
+  "drop_xy_error_mm": 0.6403386592233209
+}

@@ -1,0 +1,14 @@
+{
+  "state": "DIAGONAL_DESCENT_PASS",
+  "motion_started": true,
+  "inspection_id": "pickup-diagonal-001",
+  "detected_yaw_deg": 45.0,
+  "pickup_xy_offset_m": [
+    -0.0070710678118654745,
+    -0.007071067811865476
+  ],
+  "jaw_rotation_from_90_deg": -45.0,
+  "phase": "descent",
+  "approach_error_mm": 0.7398716523968708,
+  "descent_error_mm": 0.6998601425778007
+}

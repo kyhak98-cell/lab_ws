@@ -1,0 +1,36 @@
+{
+  "letterbox": {
+    "frames": 144,
+    "rack_1": 144,
+    "pose": 144,
+    "xy_error_mm": {
+      "mean": 0.6673098575544104,
+      "p95": 0.7463141029861664
+    },
+    "yaw_error_deg": {
+      "mean": 0.03599277356361213,
+      "p95": 0.11483749216480846
+    },
+    "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+    "p50_ms": 4.720515999906638,
+    "p95_ms": 5.648563200566059,
+    "torch_peak_allocated_mib": 132.03857421875
+  },
+  "roi": {
+    "frames": 144,
+    "rack_1": 144,
+    "pose": 144,
+    "xy_error_mm": {
+      "mean": 0.6665154426493173,
+      "p95": 0.7462693596213851
+    },
+    "yaw_error_deg": {
+      "mean": 0.03548658844590749,
+      "p95": 0.11483749216480846
+    },
+    "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+    "p50_ms": 4.723553000076208,
+    "p95_ms": 5.983929599733528,
+    "torch_peak_allocated_mib": 157.703125
+  }
+}

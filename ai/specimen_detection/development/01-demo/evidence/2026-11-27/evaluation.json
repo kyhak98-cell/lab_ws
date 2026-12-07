@@ -1,0 +1,25 @@
+{
+  "metrics": {
+    "images": 30,
+    "predicted_racks": 51,
+    "truth_racks": 51,
+    "matched_racks": 51,
+    "correct_results": 43,
+    "unknown_slots": 36,
+    "mixed_truth": 22,
+    "mixed_detected": 22,
+    "correct_color_counts": 51,
+    "correct_slots": 576,
+    "scored_slots": 612,
+    "missed_racks": 0,
+    "extra_racks": 0,
+    "truth_slots": 612,
+    "unscored_slots": 0
+  },
+  "slot_confusion": {
+    "BLUE -> BLUE": 142,
+    "EMPTY -> EMPTY": 285,
+    "RED -> RED": 149,
+    "EMPTY -> UNKNOWN": 36
+  }
+}

@@ -1,5 +1,7 @@
 # Specimen Detection
 
+**[객체탐지 개발 기록과 소스 모음](development/README.md)** · 1차 데모, 2차 전방향 학습, 3차 모델 비교, 최종 적용 코드와 검증 자료
+
 검체 랙 내 검체 종류 혼합 여부 자동 검수 시스템
 
 ## Environment

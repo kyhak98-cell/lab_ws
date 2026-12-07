@@ -1,0 +1,5 @@
+# PC1 vision environment. Use bash run-pc1.sh setup [cpu].
+torch==2.8.0
+torchvision==0.23.0
+ultralytics==8.4.220
+opencv-python==5.1.0.95
