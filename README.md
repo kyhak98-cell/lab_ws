@@ -4,6 +4,12 @@ Isaac Sim의 병원 환경에서 검체 튜브 분류, AMR 이송, 검사실 모
 
 [PC1 상세 실행 가이드](smartlab-final/README.md) · [PC2 상세 실행 가이드](smartlab-final/pc2/README.md) · [객체탐지 코드와 개발 기록](ai/specimen_detection/README.md)
 
+## 최종 통합 시연 영상
+
+[![Smart Lab 시연 영상 보기 · AMR에 검체 랙을 적재하는 장면](docs/media/smart-lab-final-demo-preview.jpg)](docs/media/smart-lab-final-demo.mp4)
+
+썸네일을 누르면 1분 분량의 최종 시연 영상(MP4)이 열립니다. 검체 인식, 로봇팔 분류, AMR 이송, 검사실 작업과 웹 관제를 영상에서 확인할 수 있습니다.
+
 ## 1. 주요 기능
 
 | 파트 | 구현 내용 |
