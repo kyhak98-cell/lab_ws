@@ -1,0 +1,52 @@
+header:
+  stamp:
+    sec: 1796180060
+    nanosec: 492334896
+  frame_id: world
+inspection_id: evidence-gray45-replay-001
+camera_id: camera_a
+rack_id: '1'
+rack_class_id: 4
+rack_class: PARTIAL_MIXED
+slot_states:
+- 0
+- 0
+- 1
+- 0
+- 0
+- 0
+- 0
+- 2
+- 0
+- 1
+- 0
+- 0
+slot_numbering: WORLD_YAW_MOD_180
+rack_pose:
+  position:
+    x: 2.58064453125
+    y: 2.82017578125
+    z: 0.75
+  orientation:
+    x: 0.0
+    y: 0.0
+    z: 0.3826834307956733
+    w: 0.9238795331613604
+pose_valid: true
+yaw_valid: true
+yaw_deg: 45.0
+yaw_rad: 0.7853981852531433
+yaw_period_deg: 180
+red_count: 2
+blue_count: 1
+total_count: 3
+empty_count: 9
+unknown_count: 0
+capacity: 12
+fill_state: PARTIAL
+color_state: MIXED
+fill_ratio: 0.25
+fill_ratio_valid: true
+result: 'NO'
+reason: ''
+---

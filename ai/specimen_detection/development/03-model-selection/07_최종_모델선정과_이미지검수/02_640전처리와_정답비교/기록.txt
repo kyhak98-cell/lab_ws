@@ -1,0 +1,2 @@
+20261203_101935_858806. 빈 랙·빨강 2개·파랑 2개·혼합 × 0/45/90도, 1280×720 RGB 12장. AABB/OBB 좌표는 랙 120×80 mm 형상과 촬영 USD 행렬의 투영으로 생성했다. 비교 이미지는 45° 혼합 장면이며 모델 예측은 포함하지 않았다. 기존 설치 Ultralytics LetterBox를 실제로 호출해 640×360 RGB 및 상하 140 px 패딩을 검증했다. 증강된 학습 배치 화면은 학습 시작 시 별도 저장한다.
+출처: https://docs.ultralytics.com/guides/preprocessing-annotated-data 및 https://docs.ultralytics.com/tasks/obb

@@ -1,0 +1,6 @@
+path: "/home/rokey/Documents/Codex/2026-11-27/https-chatgpt-com-share-6b094871-1198/outputs/\uac1d\uccb4\ud0d0\uc9c0/06_\ucee8\ubca0\uc774\uc5b4_YOLO_\ub77c\ubca8_\uac00\uacf5/dataset/20261130_150718_027812"
+train: images/train
+val: images/val
+names:
+  0: red
+  1: blue

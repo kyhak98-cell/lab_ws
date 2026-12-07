@@ -1,0 +1,26 @@
+{
+  "state": "ALREADY_AT_APPROACH",
+  "motion_started": false,
+  "inspection_id": "pickup-preview-001",
+  "current_tcp_world": [
+    1.4906234923839503,
+    3.1206305509035865,
+    0.9194892225825743
+  ],
+  "park_error_mm": 357.34572195662133,
+  "tcp_world": [
+    1.4906234923839503,
+    3.1206305509035865,
+    0.9194892225825743
+  ],
+  "target_world": [
+    1.490234,
+    3.120313,
+    0.92
+  ],
+  "endpoint_error_mm": 0.7165448092590346,
+  "jaw_positions_m": [
+    0.024999989196658134,
+    0.02500000037252903
+  ]
+}

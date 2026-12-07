@@ -1,0 +1,11 @@
+{
+  "roi_xyxy_exclusive": [
+    320,
+    40,
+    960,
+    680
+  ],
+  "boxes_contained": 720,
+  "total": 720,
+  "source": "/home/rokey/Documents/Codex/2026-11-27/https-chatgpt-com-share-6b094871-1198/outputs/객체탐지_3차_모델비교/02_데이터_전처리/captures/20261203_101935_858806/partial_mixed_yaw45.png"
+}

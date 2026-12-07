@@ -1,0 +1,59 @@
+{
+  "2\ucc28_\uae30\uc900\uc120": {
+    "frames": 48,
+    "exactly_one_rack": 48,
+    "valid_pose": 48,
+    "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+    "p50_ms": 4.351925500031939,
+    "p95_ms": 6.127290149970577,
+    "torch_peak_allocated_mib": 75.42578125,
+    "xy_error_mm": {
+      "mean": 0.6823475941174953,
+      "p95": 0.7816386306570141,
+      "max": 0.8515643065268778
+    },
+    "yaw_error_deg": {
+      "mean": 0.04594995155907178,
+      "p95": 0.1189126920364913,
+      "max": 0.14967976414074258
+    }
+  },
+  "05-1_yolo26s_letterbox640": {
+    "frames": 48,
+    "exactly_one_rack": 48,
+    "valid_pose": 48,
+    "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+    "p50_ms": 4.746715500459686,
+    "p95_ms": 6.430652350218224,
+    "torch_peak_allocated_mib": 130.7109375,
+    "xy_error_mm": {
+      "mean": 0.6828608394270873,
+      "p95": 0.7816386306570141,
+      "max": 0.8515643065268778
+    },
+    "yaw_error_deg": {
+      "mean": 0.044737480211463954,
+      "p95": 0.1189126920364913,
+      "max": 0.14967976414074258
+    }
+  },
+  "06-1_yolo26m_letterbox640": {
+    "frames": 48,
+    "exactly_one_rack": 48,
+    "valid_pose": 36,
+    "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+    "p50_ms": 7.149699500132556,
+    "p95_ms": 7.57340649975049,
+    "torch_peak_allocated_mib": 191.30029296875,
+    "xy_error_mm": {
+      "mean": 0.6773910028065944,
+      "p95": 0.7788028635398706,
+      "max": 0.8245102027605595
+    },
+    "yaw_error_deg": {
+      "mean": 0.05284913768627635,
+      "p95": 0.1254965421774834,
+      "max": 0.14967976414074258
+    }
+  }
+}

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# Generated datasets
+dataset_raw/
+dataset/
+
+# Training results
+runs/
+/weights/*
+
+# Model weights
+*.pt
+*.onnx
+*.engine
+!/weights/rack_best.pt
+!/weights/tube_best.pt
+
+# Temporary files
+*.log
+*.tmp
+.cache/

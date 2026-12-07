@@ -2,7 +2,7 @@
 
 Isaac Sim의 병원 환경에서 검체 튜브 분류, AMR 이송, 검사실 모의 검사와 보관을 연결한 팀 프로젝트입니다. 최종 시연 범위는 **빨강 튜브의 검사실 A 경로**입니다.
 
-[PC1 상세 실행 가이드](smartlab-final/README.md) · [PC2 상세 실행 가이드](smartlab-final/pc2/README.md)
+[PC1 상세 실행 가이드](smartlab-final/README.md) · [PC2 상세 실행 가이드](smartlab-final/pc2/README.md) · [객체탐지 코드와 개발 기록](ai/specimen_detection/README.md)
 
 ## 1. 주요 기능
 

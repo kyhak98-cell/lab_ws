@@ -1,0 +1,6 @@
+path: "/home/rokey/Documents/Codex/2026-11-27/https-chatgpt-com-share-6b094871-1198/outputs/객체탐지/12_새맵_랙검체_학습/datasets/tube"
+train: images/train
+val: images/val
+names:
+  0: red
+  1: blue

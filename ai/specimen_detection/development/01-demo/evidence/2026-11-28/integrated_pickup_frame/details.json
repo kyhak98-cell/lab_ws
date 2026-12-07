@@ -1,0 +1,431 @@
+{
+  "inspection_id": "target-a-6c22a29f6b94",
+  "camera_id": "camera_a",
+  "frame_id": "world",
+  "rack_count": 2,
+  "processing_ms": 1695.125,
+  "racks": [
+    {
+      "rack_class": "UNKNOWN",
+      "rack_class_id": 5,
+      "fill_state": "UNKNOWN",
+      "color_state": "UNKNOWN",
+      "result": "UNKNOWN",
+      "red_count": 0,
+      "blue_count": 0,
+      "empty_count": 0,
+      "unknown_count": 12,
+      "total_count": 0,
+      "capacity": 12,
+      "fill_ratio": null,
+      "fill_ratio_valid": false,
+      "is_full": null,
+      "is_empty": null,
+      "is_mixed": null,
+      "slots": {
+        "1-1": "UNKNOWN",
+        "1-2": "UNKNOWN",
+        "1-3": "UNKNOWN",
+        "1-4": "UNKNOWN",
+        "2-1": "UNKNOWN",
+        "2-2": "UNKNOWN",
+        "2-3": "UNKNOWN",
+        "2-4": "UNKNOWN",
+        "3-1": "UNKNOWN",
+        "3-2": "UNKNOWN",
+        "3-3": "UNKNOWN",
+        "3-4": "UNKNOWN"
+      },
+      "slot_states": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "rack_id": 1,
+      "bbox": [
+        392,
+        376,
+        495,
+        445
+      ],
+      "world_position": {
+        "x": 1.49082,
+        "y": 3.580273,
+        "z": 0.752
+      },
+      "pose_valid": true,
+      "yaw_valid": true,
+      "yaw_deg": 90.0,
+      "yaw_rad": 1.57079633,
+      "yaw_period_deg": 180,
+      "slot_numbering": "WORLD_YAW_MOD_180",
+      "slot_details": [
+        {
+          "slot_id": "1-1",
+          "pixel_center": [
+            475.688,
+            389.75
+          ],
+          "state": "UNKNOWN",
+          "class_id": 3,
+          "visual_state": "UNKNOWN",
+          "yolo_states": []
+        },
+        {
+          "slot_id": "1-2",
+          "pixel_center": [
+            454.229,
+            389.75
+          ],
+          "state": "UNKNOWN",
+          "class_id": 3,
+          "visual_state": "UNKNOWN",
+          "yolo_states": []
+        },
+        {
+          "slot_id": "1-3",
+          "pixel_center": [
+            432.771,
+            389.75
+          ],
+          "state": "UNKNOWN",
+          "class_id": 3,
+          "visual_state": "UNKNOWN",
+          "yolo_states": []
+        },
+        {
+          "slot_id": "1-4",
+          "pixel_center": [
+            411.312,
+            389.75
+          ],
+          "state": "UNKNOWN",
+          "class_id": 3,
+          "visual_state": "UNKNOWN",
+          "yolo_states": []
+        },
+        {
+          "slot_id": "2-1",
+          "pixel_center": [
+            475.688,
+            411.0
+          ],
+          "state": "UNKNOWN",
+          "class_id": 3,
+          "visual_state": "UNKNOWN",
+          "yolo_states": []
+        },
+        {
+          "slot_id": "2-2",
+          "pixel_center": [
+            454.229,
+            411.0
+          ],
+          "state": "UNKNOWN",
+          "class_id": 3,
+          "visual_state": "UNKNOWN",
+          "yolo_states": []
+        },
+        {
+          "slot_id": "2-3",
+          "pixel_center": [
+            432.771,
+            411.0
+          ],
+          "state": "UNKNOWN",
+          "class_id": 3,
+          "visual_state": "UNKNOWN",
+          "yolo_states": []
+        },
+        {
+          "slot_id": "2-4",
+          "pixel_center": [
+            411.312,
+            411.0
+          ],
+          "state": "UNKNOWN",
+          "class_id": 3,
+          "visual_state": "UNKNOWN",
+          "yolo_states": []
+        },
+        {
+          "slot_id": "3-1",
+          "pixel_center": [
+            475.688,
+            432.25
+          ],
+          "state": "UNKNOWN",
+          "class_id": 3,
+          "visual_state": "UNKNOWN",
+          "yolo_states": []
+        },
+        {
+          "slot_id": "3-2",
+          "pixel_center": [
+            454.229,
+            432.25
+          ],
+          "state": "UNKNOWN",
+          "class_id": 3,
+          "visual_state": "UNKNOWN",
+          "yolo_states": []
+        },
+        {
+          "slot_id": "3-3",
+          "pixel_center": [
+            432.771,
+            432.25
+          ],
+          "state": "UNKNOWN",
+          "class_id": 3,
+          "visual_state": "UNKNOWN",
+          "yolo_states": []
+        },
+        {
+          "slot_id": "3-4",
+          "pixel_center": [
+            411.312,
+            432.25
+          ],
+          "state": "UNKNOWN",
+          "class_id": 3,
+          "visual_state": "UNKNOWN",
+          "yolo_states": []
+        }
+      ],
+      "ambiguous_tube_match": false
+    },
+    {
+      "rack_class": "FULL_SINGLE",
+      "rack_class_id": 1,
+      "fill_state": "FULL",
+      "color_state": "RED_ONLY",
+      "result": "OK",
+      "red_count": 12,
+      "blue_count": 0,
+      "empty_count": 0,
+      "unknown_count": 0,
+      "total_count": 12,
+      "capacity": 12,
+      "fill_ratio": 1.0,
+      "fill_ratio_valid": true,
+      "is_full": true,
+      "is_empty": false,
+      "is_mixed": false,
+      "slots": {
+        "1-1": "RED",
+        "1-2": "RED",
+        "1-3": "RED",
+        "1-4": "RED",
+        "2-1": "RED",
+        "2-2": "RED",
+        "2-3": "RED",
+        "2-4": "RED",
+        "3-1": "RED",
+        "3-2": "RED",
+        "3-3": "RED",
+        "3-4": "RED"
+      },
+      "slot_states": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rack_id": 2,
+      "bbox": [
+        784,
+        376,
+        888,
+        446
+      ],
+      "world_position": {
+        "x": 1.490234,
+        "y": 3.120313,
+        "z": 0.752
+      },
+      "pose_valid": true,
+      "yaw_valid": true,
+      "yaw_deg": 90.0,
+      "yaw_rad": 1.57079633,
+      "yaw_period_deg": 180,
+      "slot_numbering": "WORLD_YAW_MOD_180",
+      "slot_details": [
+        {
+          "slot_id": "1-1",
+          "pixel_center": [
+            867.875,
+            389.75
+          ],
+          "state": "RED",
+          "class_id": 1,
+          "visual_state": "RED",
+          "yolo_states": [
+            "RED"
+          ]
+        },
+        {
+          "slot_id": "1-2",
+          "pixel_center": [
+            846.625,
+            389.75
+          ],
+          "state": "RED",
+          "class_id": 1,
+          "visual_state": "RED",
+          "yolo_states": [
+            "RED"
+          ]
+        },
+        {
+          "slot_id": "1-3",
+          "pixel_center": [
+            825.375,
+            389.75
+          ],
+          "state": "RED",
+          "class_id": 1,
+          "visual_state": "RED",
+          "yolo_states": [
+            "RED"
+          ]
+        },
+        {
+          "slot_id": "1-4",
+          "pixel_center": [
+            804.125,
+            389.75
+          ],
+          "state": "RED",
+          "class_id": 1,
+          "visual_state": "RED",
+          "yolo_states": [
+            "RED"
+          ]
+        },
+        {
+          "slot_id": "2-1",
+          "pixel_center": [
+            867.875,
+            411.0
+          ],
+          "state": "RED",
+          "class_id": 1,
+          "visual_state": "RED",
+          "yolo_states": [
+            "RED"
+          ]
+        },
+        {
+          "slot_id": "2-2",
+          "pixel_center": [
+            846.625,
+            411.0
+          ],
+          "state": "RED",
+          "class_id": 1,
+          "visual_state": "RED",
+          "yolo_states": [
+            "RED"
+          ]
+        },
+        {
+          "slot_id": "2-3",
+          "pixel_center": [
+            825.375,
+            411.0
+          ],
+          "state": "RED",
+          "class_id": 1,
+          "visual_state": "RED",
+          "yolo_states": [
+            "RED"
+          ]
+        },
+        {
+          "slot_id": "2-4",
+          "pixel_center": [
+            804.125,
+            411.0
+          ],
+          "state": "RED",
+          "class_id": 1,
+          "visual_state": "RED",
+          "yolo_states": [
+            "RED"
+          ]
+        },
+        {
+          "slot_id": "3-1",
+          "pixel_center": [
+            867.875,
+            432.25
+          ],
+          "state": "RED",
+          "class_id": 1,
+          "visual_state": "RED",
+          "yolo_states": [
+            "RED"
+          ]
+        },
+        {
+          "slot_id": "3-2",
+          "pixel_center": [
+            846.625,
+            432.25
+          ],
+          "state": "RED",
+          "class_id": 1,
+          "visual_state": "RED",
+          "yolo_states": [
+            "RED"
+          ]
+        },
+        {
+          "slot_id": "3-3",
+          "pixel_center": [
+            825.375,
+            432.25
+          ],
+          "state": "RED",
+          "class_id": 1,
+          "visual_state": "RED",
+          "yolo_states": [
+            "RED"
+          ]
+        },
+        {
+          "slot_id": "3-4",
+          "pixel_center": [
+            804.125,
+            432.25
+          ],
+          "state": "RED",
+          "class_id": 1,
+          "visual_state": "RED",
+          "yolo_states": [
+            "RED"
+          ]
+        }
+      ],
+      "ambiguous_tube_match": false
+    }
+  ]
+}

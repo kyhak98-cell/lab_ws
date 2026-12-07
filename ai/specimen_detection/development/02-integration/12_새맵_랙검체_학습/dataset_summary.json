@@ -1,0 +1,12 @@
+{
+  "train": {
+    "images": 108,
+    "tube_boxes": 558,
+    "empty_crops": 18
+  },
+  "val": {
+    "images": 50,
+    "tube_boxes": 204,
+    "empty_crops": 14
+  }
+}

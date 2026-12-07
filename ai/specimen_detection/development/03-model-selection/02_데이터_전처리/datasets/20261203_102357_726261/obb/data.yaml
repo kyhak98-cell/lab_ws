@@ -1,0 +1,6 @@
+path: "/home/rokey/Documents/Codex/2026-11-27/https-chatgpt-com-share-6b094871-1198/outputs/객체탐지_3차_모델비교/02_데이터_전처리/datasets/20261203_102357_726261/obb"
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: rack

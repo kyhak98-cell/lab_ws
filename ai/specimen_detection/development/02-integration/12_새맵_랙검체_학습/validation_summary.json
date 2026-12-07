@@ -1,0 +1,83 @@
+{
+  "CollectionTable": {
+    "images": 16,
+    "rack_matches": 16,
+    "valid_poses": 16,
+    "correct_results": 15,
+    "unknown_slots": 12,
+    "max_xy_mm": 1.641,
+    "max_yaw_deg": 0.069,
+    "failures": [
+      [
+        "offset_empty_yaw55.png",
+        "UNKNOWN",
+        0,
+        0,
+        0,
+        12
+      ]
+    ]
+  },
+  "ConveyorPickup": {
+    "images": 18,
+    "rack_matches": 18,
+    "valid_poses": 18,
+    "correct_results": 16,
+    "unknown_slots": 15,
+    "max_xy_mm": 1.641,
+    "max_yaw_deg": 0.507,
+    "failures": [
+      [
+        "y300_empty_yaw90.png",
+        "UNKNOWN",
+        0,
+        0,
+        5,
+        7
+      ],
+      [
+        "y335_empty_yaw90.png",
+        "UNKNOWN",
+        0,
+        0,
+        4,
+        8
+      ]
+    ]
+  },
+  "LabATable": {
+    "images": 16,
+    "rack_matches": 16,
+    "valid_poses": 16,
+    "correct_results": 13,
+    "unknown_slots": 11,
+    "max_xy_mm": 1.641,
+    "max_yaw_deg": 0.125,
+    "failures": [
+      [
+        "center_partial_mixed_yaw55.png",
+        "NO",
+        1,
+        1,
+        9,
+        1
+      ],
+      [
+        "offset_empty_yaw55.png",
+        "UNKNOWN",
+        3,
+        0,
+        0,
+        9
+      ],
+      [
+        "offset_partial_mixed_yaw55.png",
+        "NO",
+        1,
+        1,
+        9,
+        1
+      ]
+    ]
+  }
+}

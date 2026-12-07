@@ -1,0 +1,12 @@
+{
+  "state": "CLOSE_POSITION_PASS",
+  "motion_started": true,
+  "inspection_id": "pickup-preview-001",
+  "tcp_error_mm": 0.675278684416737,
+  "rack_displacement_mm": 0.0,
+  "jaw_positions_m": [
+    0.01509420108050108,
+    0.01448913849890232
+  ],
+  "jaw_target_m": 0.0144
+}

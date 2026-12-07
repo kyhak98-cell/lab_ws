@@ -1,0 +1,5 @@
+path: "/home/rokey/Documents/Codex/2026-11-27/https-chatgpt-com-share-6b094871-1198/outputs/객체탐지/21_전방향_랙검체_학습/experiments/20261130_184507_561868/datasets/rack"
+train: images/train
+val: images/val
+names:
+  0: rack
