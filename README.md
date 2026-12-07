@@ -1,67 +1,58 @@
-# Hospital Specimen Transport Project
+# Smart Lab | 검체 분류·이송 자동화
 
-## Smart Lab 최종 통합본
+Smart Lab은 검체 튜브의 분류, AMR 이송, 모의 검사, 보관을 연결한 **Isaac Sim 기반 팀 프로젝트**입니다. 카메라로 구한 랙 위치와 방향, 슬롯별 튜브 상태를 로봇 제어에 활용하고, 웹 대시보드에서 공정 상태와 검사 기록을 확인합니다.
 
-- [PC1 실행 가이드](smartlab-final/README.md) · Isaac Sim 병원 씬, 로봇팔 제어, AMR/Nav2, 객체탐지
-- [PC2 실행 가이드](smartlab-final/pc2/README.md) · ROS 2 수신과 웹 관제
-- [시스템 구성도](smartlab-final/docs/architecture/system_overview.png) · [공정 흐름도](smartlab-final/docs/architecture/functional_flowchart.png)
+**실행 가이드** · [PC1 시뮬레이션·로봇 제어](smartlab-final/README.md) · [PC2 웹 관제](smartlab-final/pc2/README.md)
 
-두 PC를 같은 LAN에 연결하고 ROS 2 도메인 152를 사용합니다. 설치 조건과 실행 순서는 각 가이드에 있습니다.
+## 공정 흐름
 
-M0609 검체 접수·검수 시뮬레이션과 Nova Carter ROS 2 작업공간입니다. Ubuntu 24.04, ROS 2 Jazzy, NVIDIA Isaac Sim 5.1을 기준으로 합니다.
+**컨베이어 검수 → 로봇팔 튜브 분류 → AMR 이송 → 검사실 A 모의 검사 → 튜브 보관**
+
+1. 상부 카메라가 픽업 구역에 도착한 랙을 감지하고 벨트 정지를 요청합니다. 정지 후 새 영상에서 랙 위치·방향과 12개 슬롯을 다시 검사합니다.
+2. 분류실 로봇팔이 슬롯별 검수 결과를 받아 빨강·파랑 튜브를 분류합니다.
+3. AMR이 분류된 랙을 검사실로 옮깁니다. 최종 시연은 **빨강 튜브의 검사실 A 경로**를 다룹니다.
+4. 검사실에서는 튜브별 모의 검사 결과를 라벨 ID와 연결하고, 검사를 마친 튜브를 보관 랙에 배치합니다.
+
+[상세 공정 흐름도](smartlab-final/docs/architecture/functional_flowchart.png)
+
+## 시스템 구성
+
+![PC1 시뮬레이션·제어와 PC2 웹 관제를 연결한 시스템 구성도](smartlab-final/docs/architecture/system_overview.png)
+
+| 환경 | 담당 기능 |
+|---|---|
+| **PC1 · 시뮬레이션 및 제어** | Isaac Sim 병원 씬, 카메라 비전, 로봇팔 제어, AMR·Nav2, ROS 2 결과 발행 |
+| **PC2 · 웹 관제** | ROS 2 검수·검사 결과 수신, 공정 상태와 AMR 위치·경로 표시, 검체 기록 조회 |
+
+두 PC는 같은 LAN에서 **ROS 2 Jazzy, Fast DDS, `ROS_DOMAIN_ID=152`**를 사용합니다. PC1의 기준 시뮬레이터는 **Isaac Sim 5.1**입니다.
+
+## 실행하기
+
+1. **PC1**에서 [PC1 실행 가이드](smartlab-final/README.md)에 따라 Isaac Sim, ROS 2, Nova Carter 자산을 준비합니다. `smartlab-final/`에서 `bash run-pc1.sh setup`을 실행하고, 가이드 순서대로 시뮬레이터와 노드를 시작합니다.
+2. **PC2**에 `smartlab-final/pc2/`를 복사합니다. [PC2 실행 가이드](smartlab-final/pc2/README.md)에 따라 수신기·모니터·웹 서버를 실행한 후 PC2의 브라우저에서 대시보드를 엽니다.
+
+최종 랙·튜브 모델 가중치는 패키지에 포함되어 있어 시연 실행에 재학습이 필요 없습니다.
+
+## 주요 구현과 검증
+
+| 파트 | 주요 구현 |
+|---|---|
+| **객체탐지** | YOLO11n으로 랙과 튜브를 2단계 검출합니다. OpenCV로 랙 회전각을 구하고 튜브 중심을 3×4 슬롯에 대응시켜 색상·빈자리·혼입 여부를 판정합니다. |
+| **로봇팔** | 슬롯별 검수 결과로 집을 튜브를 선택하고, 분류·랙 인계·검사 후 보관 작업을 수행합니다. |
+| **AMR** | Nova Carter와 Nav2를 사용해 분류실과 검사실 사이에서 랙을 이송합니다. |
+| **웹 관제** | ROS 2로 받은 검체 사진, 색상별 수량, AMR 위치·경로, 검사 결과를 대시보드에 표시합니다. |
+
+비전 방식은 공통 검증 이미지 144장으로 비교했습니다. 랙 회전각 오차의 95백분위는 **YOLO11n AABB + OpenCV 0.10°**, 비교한 **YOLO OBB 후보 중 최저 2.85°**로, AABB + OpenCV 방식을 최종 적용했습니다. 최종 맵의 45° 혼입 랙 실시간 검수에서는 빨강 2개·파랑 2개·빈 슬롯 8개를 판정했습니다.
+
+## 저장소 구성
 
 | 경로 | 내용 |
 |---|---|
-| `isaacpjt/specimen_lab/` | 실험실 USD, 바닥 랙 운반, 책상 끝 테스트, 두 팔 인계 및 AMR 적재 |
-| `isaacpjt/M0609/` | L8·L9 실습, R1 클록, ROS 2 색상 분류, RG2 랙 운반 실습과 자산 |
-| `src/` | `m0609`, `nav_to_goal`, `carter_navigation` ROS 2 패키지와 창고 지도 |
-| `docs/design/` | 실험실 탑뷰, 접수실 평면도, 높이별 랙 인양 비교표 |
+| [`smartlab-final/`](smartlab-final/) | 최종 통합본과 PC1 실행 가이드 |
+| [`smartlab-final/pc2/`](smartlab-final/pc2/) | 웹 관제 소스와 PC2 실행 가이드 |
+| [`smartlab-final/models/`](smartlab-final/models/) | 최종 랙·튜브 모델 가중치 |
+| [`smartlab-final/training/`](smartlab-final/training/) | 학습·데이터 처리 코드와 학습 지표 |
+| [`smartlab-final/docs/architecture/`](smartlab-final/docs/architecture/) | 시스템 구성도와 공정 흐름도 |
+| [`isaacpjt/`](isaacpjt/), [`src/`](src/), [`docs/design/`](docs/design/) | 초기 실험, 개별 기능 개발 자료와 설계 기록 |
 
-## Isaac Sim
-
-아래 명령은 저장소 루트에서 실행합니다. 다른 위치에 Isaac Sim을 설치했다면 `ISAAC_SIM_ROOT`를 해당 폴더로 설정하세요.
-
-```bash
-export ISAAC_SIM_ROOT="${ISAAC_SIM_ROOT:-$HOME/isaacsim}"
-
-# 실험실 USD를 탑뷰로 열기
-"$ISAAC_SIM_ROOT/python.sh" isaacpjt/specimen_lab/open_specimen_lab.py
-
-# 두 팔로 검체 랙 인계 후 AMR 선반에 적재
-"$ISAAC_SIM_ROOT/python.sh" isaacpjt/specimen_lab/run_specimen_handoff.py
-
-# 바닥 랙 들어서 옆으로 옮기기
-"$ISAAC_SIM_ROOT/python.sh" isaacpjt/specimen_lab/m0609_2fg14_l_tip.py
-
-# 2번 팔이 검수 책상 끝에서 반대쪽으로 랙 이동
-"$ISAAC_SIM_ROOT/python.sh" isaacpjt/specimen_lab/test_specimen_table_ends.py --arm 2
-```
-
-동작 스크립트에 `--headless`를 붙이면 화면 없이 실행합니다. 두 팔 인계, 책상 끝 테스트, 바닥 랙 운반은 Pause → Play로 재개하고 Stop → Play로 처음부터 시작합니다. 실험실의 AMR은 적재 시험용 정적 모델입니다.
-
-RG2의 `isaacpjt/M0609/specimen_transfer/specimen_pick_place.py`는 티칭 자세 JSON을 별도로 사용합니다. 보유한 자세 파일을 `--poses 경로`로 넘기세요.
-
-## ROS 2 Jazzy
-
-```bash
-source /opt/ros/jazzy/setup.bash
-rosdep install --from-paths src --ignore-src -r -y
-colcon build --symlink-install
-source install/setup.bash
-```
-
-Isaac Sim과 ROS 2 터미널은 같은 `ROS_DOMAIN_ID`를 사용합니다. 필요에 따라 팀에서 쓰는 DDS 프로필을 각 PC에서 지정하세요. 색상 분류 스크립트는 Isaac Sim ROS 2 Bridge를 사용하는 Isaac Sim 터미널에서 실행하세요.
-
-```bash
-# 창고 지도 기반 Nova Carter Nav2와 RViz2
-ros2 launch carter_navigation carter_navigation.launch.py
-
-# 기존 경유지에서 사진과 도착 시각 저장
-ros2 run nav_to_goal nav_through_pose
-```
-
-사진은 노드를 실행한 디렉터리의 `patrol_photos/` 아래에 저장합니다. 다른 저장 위치는 `--ros-args -p photo_dir:=경로`로 지정합니다. 창고 지도는 기존 Nova Carter 예제용이고, 검체 실험실 USD에는 Nav2 지도와 주행용 AMR이 연결되어 있지 않습니다.
-
-## GitHub 공유
-
-이 저장소에는 공유 당시 PC의 `build/`, `install/`, `log/` 파일도 포함되어 있습니다. 설치 파일과 심볼릭 링크에 원본 PC의 절대 경로가 들어 있으므로 다른 PC에서는 빌드를 새로 수행하세요.
+초기 실험실과 창고 예제의 실행 명령은 [이전 README](https://github.com/kyhak98-cell/lab_ws/blob/205944d8f5d2d43d1ec0de2a5a1a616560c1a9f6/README.md#isaac-sim)에서 확인할 수 있습니다.
