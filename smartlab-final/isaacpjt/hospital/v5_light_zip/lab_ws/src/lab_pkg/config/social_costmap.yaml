@@ -1,0 +1,28 @@
+social_costmap:
+  ros__parameters:
+    use_sim_time: true
+    corridor_bounds: [5.5, 0.0, 10.0, 6.0]
+    detection_range: 8.0
+    static_clearance: 0.12
+    cluster_gap: 0.20
+    cluster_min_points: 3
+    cluster_max_extent: 0.85
+    max_tracks: 6
+    track_timeout: 1.5
+    coast_time: 0.25
+    match_distance: 0.55
+    measurement_sigma: 0.08
+    acceleration_sigma: 1.2
+    direction_window: 0.45
+    direction_confirm: 2
+    still_speed: 0.10
+    route_doorway_width: 1.5
+    sigma_side: 0.30
+    sigma_front: 0.45
+    sigma_rear: 0.30
+    sigma_still: 0.35
+    speed_gain: 0.30
+    min_speed: 0.12
+    peak: 92
+    cutoff: 5
+    global_social_scale: 0.90

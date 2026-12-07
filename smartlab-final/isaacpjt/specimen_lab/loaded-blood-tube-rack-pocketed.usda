@@ -1,0 +1,2323 @@
+#usda 1.0
+(
+    defaultPrim = "LoadedTubeRack"
+    doc = "3x4 rack; 3 mm deep tapered blind pockets above the original 8 mm seat plane."
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "LoadedTubeRack" (
+    prepend references = @./loaded-blood-tube-rack.usda@</LoadedTubeRack>
+)
+{
+    over "Rack"
+    {
+        def Xform "LowerPocketPlate"
+        {
+            def Mesh "Sector000" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0306, 0.015, 0.008), (0.035, 0.015, 0.008), (0.035, 0.022216879, 0.008), (0.029514806, 0.01905, 0.008), (0.032, 0.015, 0.011), (0.035, 0.015, 0.011), (0.035, 0.022216879, 0.011), (0.030727241, 0.01975, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector001" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.029514806, 0.01905, 0.008), (0.035, 0.022216879, 0.008), (0.035, 0.0275, 0.008), (0.028227566, 0.020727566, 0.008), (0.030727241, 0.01975, 0.011), (0.035, 0.022216879, 0.011), (0.035, 0.0275, 0.011), (0.029217515, 0.021717515, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector002" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.028227566, 0.020727566, 0.008), (0.035, 0.0275, 0.008), (0.029716877, 0.0275, 0.008), (0.02655, 0.022014806, 0.008), (0.029217515, 0.021717515, 0.011), (0.035, 0.0275, 0.011), (0.029716877, 0.0275, 0.011), (0.027250001, 0.02322724, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector003" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.02655, 0.022014806, 0.008), (0.029716877, 0.0275, 0.008), (0.0225, 0.0275, 0.008), (0.0225, 0.0231, 0.008), (0.027250001, 0.02322724, 0.011), (0.029716877, 0.0275, 0.011), (0.0225, 0.0275, 0.011), (0.0225, 0.0245, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector004" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0225, 0.0231, 0.008), (0.0225, 0.0275, 0.008), (0.015283122, 0.0275, 0.008), (0.01845, 0.022014806, 0.008), (0.0225, 0.0245, 0.011), (0.0225, 0.0275, 0.011), (0.015283122, 0.0275, 0.011), (0.017749999, 0.02322724, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector005" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.01845, 0.022014806, 0.008), (0.015283122, 0.0275, 0.008), (0.000849365, 0.0275, 0.008), (0.0154851945, 0.01905, 0.008), (0.017749999, 0.02322724, 0.011), (0.015283122, 0.0275, 0.011), (0.000849365, 0.0275, 0.011), (0.014272759, 0.01975, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector006" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0154851945, 0.01905, 0.008), (0.000849365, 0.0275, 0.008), (0, 0.0275, 0.008), (0.015419326, 0.018933708, 0.008), (0.014272759, 0.01975, 0.011), (0.000849365, 0.0275, 0.011), (0, 0.0275, 0.011), (0.0141955055, 0.019613607, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector007" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.015419326, 0.018933708, 0.008), (0, 0.0275, 0.008), (0, 0.015, 0.008), (0.0144, 0.015, 0.008), (0.0141955055, 0.019613607, 0.011), (0, 0.0275, 0.011), (0, 0.015, 0.011), (0.013, 0.015, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector008" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0144, 0.015, 0.008), (0, 0.015, 0.008), (0, 0.002009619, 0.008), (0.0154851945, 0.01095, 0.008), (0.013, 0.015, 0.011), (0, 0.015, 0.011), (0, 0.002009619, 0.011), (0.014272759, 0.01025, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector009" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0154851945, 0.01095, 0.008), (0, 0.002009619, 0.008), (0, 0, 0.008), (0.015760392, 0.010506928, 0.008), (0.014272759, 0.01025, 0.011), (0, 0.002009619, 0.011), (0, 0, 0.011), (0.014595523, 0.009730348, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector010" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.015760392, 0.010506928, 0.008), (0, 0, 0.008), (0.013839746, 0, 0.008), (0.01845, 0.007985194, 0.008), (0.014595523, 0.009730348, 0.011), (0, 0, 0.011), (0.013839746, 0, 0.011), (0.01775, 0.006772759, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector011" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.01845, 0.007985194, 0.008), (0.013839746, 0, 0.008), (0.0225, 0, 0.008), (0.0225, 0.0069, 0.008), (0.01775, 0.006772759, 0.011), (0.013839746, 0, 0.011), (0.0225, 0, 0.011), (0.0225, 0.0055, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector012" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0225, 0.0069, 0.008), (0.0225, 0, 0.008), (0.031160254, 0, 0.008), (0.02655, 0.007985194, 0.008), (0.0225, 0.0055, 0.011), (0.0225, 0, 0.011), (0.031160254, 0, 0.011), (0.02725, 0.006772759, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector013" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.02655, 0.007985194, 0.008), (0.031160254, 0, 0.008), (0.035, 0, 0.008), (0.027685493, 0.008777408, 0.008), (0.02725, 0.006772759, 0.011), (0.031160254, 0, 0.011), (0.035, 0, 0.011), (0.028581752, 0.007701898, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector014" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.027685493, 0.008777408, 0.008), (0.035, 0, 0.008), (0.035, 0.007783122, 0.008), (0.029514806, 0.01095, 0.008), (0.028581752, 0.007701898, 0.011), (0.035, 0, 0.011), (0.035, 0.007783122, 0.011), (0.030727241, 0.01025, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector015" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.029514806, 0.01095, 0.008), (0.035, 0.007783122, 0.008), (0.035, 0.015, 0.008), (0.0306, 0.015, 0.008), (0.030727241, 0.01025, 0.011), (0.035, 0.007783122, 0.011), (0.035, 0.015, 0.011), (0.032, 0.015, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector016" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0306, 0.04, 0.008), (0.035, 0.04, 0.008), (0.035, 0.047216877, 0.008), (0.029514806, 0.04405, 0.008), (0.032, 0.04, 0.011), (0.035, 0.04, 0.011), (0.035, 0.047216877, 0.011), (0.030727241, 0.04475, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector017" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.029514806, 0.04405, 0.008), (0.035, 0.047216877, 0.008), (0.035, 0.0525, 0.008), (0.028227566, 0.045727566, 0.008), (0.030727241, 0.04475, 0.011), (0.035, 0.047216877, 0.011), (0.035, 0.0525, 0.011), (0.029217515, 0.046717513, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector018" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.028227566, 0.045727566, 0.008), (0.035, 0.0525, 0.008), (0.029716877, 0.0525, 0.008), (0.026549999, 0.047014806, 0.008), (0.029217515, 0.046717513, 0.011), (0.035, 0.0525, 0.011), (0.029716877, 0.0525, 0.011), (0.02725, 0.048227243, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector019" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.026549999, 0.047014806, 0.008), (0.029716877, 0.0525, 0.008), (0.0225, 0.0525, 0.008), (0.0225, 0.0481, 0.008), (0.02725, 0.048227243, 0.011), (0.029716877, 0.0525, 0.011), (0.0225, 0.0525, 0.011), (0.0225, 0.0495, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector020" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0225, 0.0481, 0.008), (0.0225, 0.0525, 0.008), (0.015283122, 0.0525, 0.008), (0.018450001, 0.047014806, 0.008), (0.0225, 0.0495, 0.011), (0.0225, 0.0525, 0.011), (0.015283122, 0.0525, 0.011), (0.01775, 0.048227243, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector021" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.018450001, 0.047014806, 0.008), (0.015283122, 0.0525, 0.008), (0.000849365, 0.0525, 0.008), (0.0154851945, 0.04405, 0.008), (0.01775, 0.048227243, 0.011), (0.015283122, 0.0525, 0.011), (0.000849365, 0.0525, 0.011), (0.014272759, 0.04475, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector022" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0154851945, 0.04405, 0.008), (0.000849365, 0.0525, 0.008), (0, 0.0525, 0.008), (0.015419326, 0.04393371, 0.008), (0.014272759, 0.04475, 0.011), (0.000849365, 0.0525, 0.011), (0, 0.0525, 0.011), (0.014195505, 0.044613607, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector023" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.015419326, 0.04393371, 0.008), (0, 0.0525, 0.008), (0, 0.04, 0.008), (0.0144, 0.04, 0.008), (0.014195505, 0.044613607, 0.011), (0, 0.0525, 0.011), (0, 0.04, 0.011), (0.013, 0.04, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector024" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0144, 0.04, 0.008), (0, 0.04, 0.008), (0, 0.0275, 0.008), (0.015419326, 0.036066294, 0.008), (0.013, 0.04, 0.011), (0, 0.04, 0.011), (0, 0.0275, 0.011), (0.0141955055, 0.03538639, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector025" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.015419326, 0.036066294, 0.008), (0, 0.0275, 0.008), (0.000849365, 0.0275, 0.008), (0.015485194, 0.03595, 0.008), (0.0141955055, 0.03538639, 0.011), (0, 0.0275, 0.011), (0.000849365, 0.0275, 0.011), (0.014272758, 0.03525, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector026" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.015485194, 0.03595, 0.008), (0.000849365, 0.0275, 0.008), (0.015283122, 0.0275, 0.008), (0.01845, 0.032985196, 0.008), (0.014272758, 0.03525, 0.011), (0.000849365, 0.0275, 0.011), (0.015283122, 0.0275, 0.011), (0.017749999, 0.03177276, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector027" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.01845, 0.032985196, 0.008), (0.015283122, 0.0275, 0.008), (0.0225, 0.0275, 0.008), (0.0225, 0.0319, 0.008), (0.017749999, 0.03177276, 0.011), (0.015283122, 0.0275, 0.011), (0.0225, 0.0275, 0.011), (0.0225, 0.0305, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector028" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0225, 0.0319, 0.008), (0.0225, 0.0275, 0.008), (0.029716877, 0.0275, 0.008), (0.02655, 0.032985196, 0.008), (0.0225, 0.0305, 0.011), (0.0225, 0.0275, 0.011), (0.029716877, 0.0275, 0.011), (0.027250001, 0.03177276, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector029" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.02655, 0.032985196, 0.008), (0.029716877, 0.0275, 0.008), (0.035, 0.0275, 0.008), (0.028227566, 0.034272436, 0.008), (0.027250001, 0.03177276, 0.011), (0.029716877, 0.0275, 0.011), (0.035, 0.0275, 0.011), (0.029217515, 0.033282485, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector030" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.028227566, 0.034272436, 0.008), (0.035, 0.0275, 0.008), (0.035, 0.03278312, 0.008), (0.029514806, 0.03595, 0.008), (0.029217515, 0.033282485, 0.011), (0.035, 0.0275, 0.011), (0.035, 0.03278312, 0.011), (0.030727241, 0.03525, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector031" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.029514806, 0.03595, 0.008), (0.035, 0.03278312, 0.008), (0.035, 0.04, 0.008), (0.0306, 0.04, 0.008), (0.030727241, 0.03525, 0.011), (0.035, 0.03278312, 0.011), (0.035, 0.04, 0.011), (0.032, 0.04, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector032" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0306, 0.065, 0.008), (0.035, 0.065, 0.008), (0.035, 0.072216876, 0.008), (0.029514804, 0.06905, 0.008), (0.032, 0.065, 0.011), (0.035, 0.065, 0.011), (0.035, 0.072216876, 0.011), (0.03072724, 0.06975, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector033" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.029514804, 0.06905, 0.008), (0.035, 0.072216876, 0.008), (0.035, 0.08, 0.008), (0.027685495, 0.07122259, 0.008), (0.03072724, 0.06975, 0.011), (0.035, 0.072216876, 0.011), (0.035, 0.08, 0.011), (0.028581753, 0.0722981, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector034" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.027685495, 0.07122259, 0.008), (0.035, 0.08, 0.008), (0.031160254, 0.08, 0.008), (0.02655, 0.07201481, 0.008), (0.028581753, 0.0722981, 0.011), (0.035, 0.08, 0.011), (0.031160254, 0.08, 0.011), (0.02725, 0.07322724, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector035" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.02655, 0.07201481, 0.008), (0.031160254, 0.08, 0.008), (0.0225, 0.08, 0.008), (0.0225, 0.0731, 0.008), (0.02725, 0.07322724, 0.011), (0.031160254, 0.08, 0.011), (0.0225, 0.08, 0.011), (0.0225, 0.0745, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector036" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0225, 0.0731, 0.008), (0.0225, 0.08, 0.008), (0.013839746, 0.08, 0.008), (0.01845, 0.07201481, 0.008), (0.0225, 0.0745, 0.011), (0.0225, 0.08, 0.011), (0.013839746, 0.08, 0.011), (0.01775, 0.07322724, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector037" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.01845, 0.07201481, 0.008), (0.013839746, 0.08, 0.008), (0, 0.08, 0.008), (0.01576039, 0.06949307, 0.008), (0.01775, 0.07322724, 0.011), (0.013839746, 0.08, 0.011), (0, 0.08, 0.011), (0.014595521, 0.07026965, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector038" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.01576039, 0.06949307, 0.008), (0, 0.08, 0.008), (0, 0.07799038, 0.008), (0.015485195, 0.06905, 0.008), (0.014595521, 0.07026965, 0.011), (0, 0.08, 0.011), (0, 0.07799038, 0.011), (0.01427276, 0.06975, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector039" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.015485195, 0.06905, 0.008), (0, 0.07799038, 0.008), (0, 0.065, 0.008), (0.0144, 0.065, 0.008), (0.01427276, 0.06975, 0.011), (0, 0.07799038, 0.011), (0, 0.065, 0.011), (0.013, 0.065, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector040" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0144, 0.065, 0.008), (0, 0.065, 0.008), (0, 0.0525, 0.008), (0.015419327, 0.061066292, 0.008), (0.013, 0.065, 0.011), (0, 0.065, 0.011), (0, 0.0525, 0.011), (0.014195506, 0.06038639, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector041" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.015419327, 0.061066292, 0.008), (0, 0.0525, 0.008), (0.000849365, 0.0525, 0.008), (0.0154851945, 0.06095, 0.008), (0.014195506, 0.06038639, 0.011), (0, 0.0525, 0.011), (0.000849365, 0.0525, 0.011), (0.014272759, 0.06025, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector042" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0154851945, 0.06095, 0.008), (0.000849365, 0.0525, 0.008), (0.015283122, 0.0525, 0.008), (0.01845, 0.057985194, 0.008), (0.014272759, 0.06025, 0.011), (0.000849365, 0.0525, 0.011), (0.015283122, 0.0525, 0.011), (0.01775, 0.056772757, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector043" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.01845, 0.057985194, 0.008), (0.015283122, 0.0525, 0.008), (0.0225, 0.0525, 0.008), (0.0225, 0.0569, 0.008), (0.01775, 0.056772757, 0.011), (0.015283122, 0.0525, 0.011), (0.0225, 0.0525, 0.011), (0.0225, 0.0555, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector044" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0225, 0.0569, 0.008), (0.0225, 0.0525, 0.008), (0.029716877, 0.0525, 0.008), (0.02655, 0.057985194, 0.008), (0.0225, 0.0555, 0.011), (0.0225, 0.0525, 0.011), (0.029716877, 0.0525, 0.011), (0.02725, 0.056772757, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector045" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.02655, 0.057985194, 0.008), (0.029716877, 0.0525, 0.008), (0.035, 0.0525, 0.008), (0.028227566, 0.059272435, 0.008), (0.02725, 0.056772757, 0.011), (0.029716877, 0.0525, 0.011), (0.035, 0.0525, 0.011), (0.029217515, 0.058282487, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector046" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.028227566, 0.059272435, 0.008), (0.035, 0.0525, 0.008), (0.035, 0.057783123, 0.008), (0.029514806, 0.06095, 0.008), (0.029217515, 0.058282487, 0.011), (0.035, 0.0525, 0.011), (0.035, 0.057783123, 0.011), (0.030727241, 0.06025, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector047" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.029514806, 0.06095, 0.008), (0.035, 0.057783123, 0.008), (0.035, 0.065, 0.008), (0.0306, 0.065, 0.008), (0.030727241, 0.06025, 0.011), (0.035, 0.057783123, 0.011), (0.035, 0.065, 0.011), (0.032, 0.065, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector048" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0556, 0.015, 0.008), (0.06, 0.015, 0.008), (0.06, 0.022216879, 0.008), (0.054514807, 0.019049998, 0.008), (0.057, 0.015, 0.011), (0.06, 0.015, 0.011), (0.06, 0.022216879, 0.011), (0.055727243, 0.019749999, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector049" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.054514807, 0.019049998, 0.008), (0.06, 0.022216879, 0.008), (0.06, 0.0275, 0.008), (0.053227566, 0.020727566, 0.008), (0.055727243, 0.019749999, 0.011), (0.06, 0.022216879, 0.011), (0.06, 0.0275, 0.011), (0.054217514, 0.021717515, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector050" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.053227566, 0.020727566, 0.008), (0.06, 0.0275, 0.008), (0.054716878, 0.0275, 0.008), (0.05155, 0.022014806, 0.008), (0.054217514, 0.021717515, 0.011), (0.06, 0.0275, 0.011), (0.054716878, 0.0275, 0.011), (0.05225, 0.02322724, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector051" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.05155, 0.022014806, 0.008), (0.054716878, 0.0275, 0.008), (0.0475, 0.0275, 0.008), (0.0475, 0.0231, 0.008), (0.05225, 0.02322724, 0.011), (0.054716878, 0.0275, 0.011), (0.0475, 0.0275, 0.011), (0.0475, 0.0245, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector052" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0475, 0.0231, 0.008), (0.0475, 0.0275, 0.008), (0.04028312, 0.0275, 0.008), (0.043449998, 0.022014804, 0.008), (0.0475, 0.0245, 0.011), (0.0475, 0.0275, 0.011), (0.04028312, 0.0275, 0.011), (0.042749997, 0.02322724, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector053" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.043449998, 0.022014804, 0.008), (0.04028312, 0.0275, 0.008), (0.035, 0.0275, 0.008), (0.041772436, 0.020727566, 0.008), (0.042749997, 0.02322724, 0.011), (0.04028312, 0.0275, 0.011), (0.035, 0.0275, 0.011), (0.040782485, 0.021717515, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector054" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.041772436, 0.020727566, 0.008), (0.035, 0.0275, 0.008), (0.035, 0.022216879, 0.008), (0.040485196, 0.01905, 0.008), (0.040782485, 0.021717515, 0.011), (0.035, 0.0275, 0.011), (0.035, 0.022216879, 0.011), (0.03927276, 0.01975, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector055" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.040485196, 0.01905, 0.008), (0.035, 0.022216879, 0.008), (0.035, 0.015, 0.008), (0.0394, 0.015, 0.008), (0.03927276, 0.01975, 0.011), (0.035, 0.022216879, 0.011), (0.035, 0.015, 0.011), (0.038, 0.015, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector056" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0394, 0.015, 0.008), (0.035, 0.015, 0.008), (0.035, 0.007783122, 0.008), (0.040485196, 0.01095, 0.008), (0.038, 0.015, 0.011), (0.035, 0.015, 0.011), (0.035, 0.007783122, 0.011), (0.03927276, 0.01025, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector057" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.040485196, 0.01095, 0.008), (0.035, 0.007783122, 0.008), (0.035, 0, 0.008), (0.042314507, 0.008777407, 0.008), (0.03927276, 0.01025, 0.011), (0.035, 0.007783122, 0.011), (0.035, 0, 0.011), (0.04141825, 0.0077018966, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector058" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.042314507, 0.008777407, 0.008), (0.035, 0, 0.008), (0.038839746, 0, 0.008), (0.043449998, 0.007985195, 0.008), (0.04141825, 0.0077018966, 0.011), (0.035, 0, 0.011), (0.038839746, 0, 0.011), (0.042749997, 0.0067727594, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector059" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.043449998, 0.007985195, 0.008), (0.038839746, 0, 0.008), (0.0475, 0, 0.008), (0.0475, 0.0069, 0.008), (0.042749997, 0.0067727594, 0.011), (0.038839746, 0, 0.011), (0.0475, 0, 0.011), (0.0475, 0.0055, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector060" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0475, 0.0069, 0.008), (0.0475, 0, 0.008), (0.056160253, 0, 0.008), (0.05155, 0.007985194, 0.008), (0.0475, 0.0055, 0.011), (0.0475, 0, 0.011), (0.056160253, 0, 0.011), (0.05225, 0.006772759, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector061" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.05155, 0.007985194, 0.008), (0.056160253, 0, 0.008), (0.06, -0, 0.008), (0.052685495, 0.008777408, 0.008), (0.05225, 0.006772759, 0.011), (0.056160253, 0, 0.011), (0.06, -0, 0.011), (0.053581752, 0.007701898, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector062" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.052685495, 0.008777408, 0.008), (0.06, -0, 0.008), (0.06, 0.007783122, 0.008), (0.054514807, 0.010950001, 0.008), (0.053581752, 0.007701898, 0.011), (0.06, -0, 0.011), (0.06, 0.007783122, 0.011), (0.055727243, 0.010250001, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector063" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.054514807, 0.010950001, 0.008), (0.06, 0.007783122, 0.008), (0.06, 0.015, 0.008), (0.0556, 0.015, 0.008), (0.055727243, 0.010250001, 0.011), (0.06, 0.007783122, 0.011), (0.06, 0.015, 0.011), (0.057, 0.015, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector064" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0556, 0.04, 0.008), (0.06, 0.04, 0.008), (0.06, 0.047216877, 0.008), (0.054514807, 0.04405, 0.008), (0.057, 0.04, 0.011), (0.06, 0.04, 0.011), (0.06, 0.047216877, 0.011), (0.055727243, 0.044749998, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector065" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.054514807, 0.04405, 0.008), (0.06, 0.047216877, 0.008), (0.06, 0.0525, 0.008), (0.053227566, 0.045727566, 0.008), (0.055727243, 0.044749998, 0.011), (0.06, 0.047216877, 0.011), (0.06, 0.0525, 0.011), (0.054217514, 0.046717513, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector066" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.053227566, 0.045727566, 0.008), (0.06, 0.0525, 0.008), (0.054716878, 0.0525, 0.008), (0.05155, 0.047014806, 0.008), (0.054217514, 0.046717513, 0.011), (0.06, 0.0525, 0.011), (0.054716878, 0.0525, 0.011), (0.05225, 0.048227243, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector067" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.05155, 0.047014806, 0.008), (0.054716878, 0.0525, 0.008), (0.0475, 0.0525, 0.008), (0.0475, 0.0481, 0.008), (0.05225, 0.048227243, 0.011), (0.054716878, 0.0525, 0.011), (0.0475, 0.0525, 0.011), (0.0475, 0.0495, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector068" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0475, 0.0481, 0.008), (0.0475, 0.0525, 0.008), (0.04028312, 0.0525, 0.008), (0.043449998, 0.047014806, 0.008), (0.0475, 0.0495, 0.011), (0.0475, 0.0525, 0.011), (0.04028312, 0.0525, 0.011), (0.04275, 0.04822724, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector069" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.043449998, 0.047014806, 0.008), (0.04028312, 0.0525, 0.008), (0.035, 0.0525, 0.008), (0.041772436, 0.045727566, 0.008), (0.04275, 0.04822724, 0.011), (0.04028312, 0.0525, 0.011), (0.035, 0.0525, 0.011), (0.040782485, 0.046717517, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector070" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.041772436, 0.045727566, 0.008), (0.035, 0.0525, 0.008), (0.035, 0.047216877, 0.008), (0.040485196, 0.04405, 0.008), (0.040782485, 0.046717517, 0.011), (0.035, 0.0525, 0.011), (0.035, 0.047216877, 0.011), (0.03927276, 0.04475, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector071" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.040485196, 0.04405, 0.008), (0.035, 0.047216877, 0.008), (0.035, 0.04, 0.008), (0.0394, 0.04, 0.008), (0.03927276, 0.04475, 0.011), (0.035, 0.047216877, 0.011), (0.035, 0.04, 0.011), (0.038, 0.04, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector072" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0394, 0.04, 0.008), (0.035, 0.04, 0.008), (0.035, 0.03278312, 0.008), (0.040485192, 0.03595, 0.008), (0.038, 0.04, 0.011), (0.035, 0.04, 0.011), (0.035, 0.03278312, 0.011), (0.03927276, 0.03525, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector073" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.040485192, 0.03595, 0.008), (0.035, 0.03278312, 0.008), (0.035, 0.0275, 0.008), (0.041772436, 0.034272436, 0.008), (0.03927276, 0.03525, 0.011), (0.035, 0.03278312, 0.011), (0.035, 0.0275, 0.011), (0.040782485, 0.033282485, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector074" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.041772436, 0.034272436, 0.008), (0.035, 0.0275, 0.008), (0.04028312, 0.0275, 0.008), (0.043449998, 0.032985196, 0.008), (0.040782485, 0.033282485, 0.011), (0.035, 0.0275, 0.011), (0.04028312, 0.0275, 0.011), (0.042749997, 0.03177276, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector075" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.043449998, 0.032985196, 0.008), (0.04028312, 0.0275, 0.008), (0.0475, 0.0275, 0.008), (0.0475, 0.0319, 0.008), (0.042749997, 0.03177276, 0.011), (0.04028312, 0.0275, 0.011), (0.0475, 0.0275, 0.011), (0.0475, 0.0305, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector076" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0475, 0.0319, 0.008), (0.0475, 0.0275, 0.008), (0.054716878, 0.0275, 0.008), (0.05155, 0.032985196, 0.008), (0.0475, 0.0305, 0.011), (0.0475, 0.0275, 0.011), (0.054716878, 0.0275, 0.011), (0.05225, 0.03177276, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector077" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.05155, 0.032985196, 0.008), (0.054716878, 0.0275, 0.008), (0.06, 0.0275, 0.008), (0.053227566, 0.034272436, 0.008), (0.05225, 0.03177276, 0.011), (0.054716878, 0.0275, 0.011), (0.06, 0.0275, 0.011), (0.054217517, 0.03328249, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector078" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.053227566, 0.034272436, 0.008), (0.06, 0.0275, 0.008), (0.06, 0.03278312, 0.008), (0.054514807, 0.03595, 0.008), (0.054217517, 0.03328249, 0.011), (0.06, 0.0275, 0.011), (0.06, 0.03278312, 0.011), (0.055727243, 0.03525, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector079" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.054514807, 0.03595, 0.008), (0.06, 0.03278312, 0.008), (0.06, 0.04, 0.008), (0.0556, 0.04, 0.008), (0.055727243, 0.03525, 0.011), (0.06, 0.03278312, 0.011), (0.06, 0.04, 0.011), (0.057, 0.04, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector080" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0556, 0.065, 0.008), (0.06, 0.065, 0.008), (0.06, 0.072216876, 0.008), (0.054514807, 0.06905, 0.008), (0.057, 0.065, 0.011), (0.06, 0.065, 0.011), (0.06, 0.072216876, 0.011), (0.05572724, 0.06975, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector081" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.054514807, 0.06905, 0.008), (0.06, 0.072216876, 0.008), (0.06, 0.08, 0.008), (0.052685495, 0.07122259, 0.008), (0.05572724, 0.06975, 0.011), (0.06, 0.072216876, 0.011), (0.06, 0.08, 0.011), (0.053581752, 0.0722981, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector082" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.052685495, 0.07122259, 0.008), (0.06, 0.08, 0.008), (0.056160253, 0.08, 0.008), (0.05155, 0.07201481, 0.008), (0.053581752, 0.0722981, 0.011), (0.06, 0.08, 0.011), (0.056160253, 0.08, 0.011), (0.05225, 0.07322724, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector083" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.05155, 0.07201481, 0.008), (0.056160253, 0.08, 0.008), (0.0475, 0.08, 0.008), (0.0475, 0.0731, 0.008), (0.05225, 0.07322724, 0.011), (0.056160253, 0.08, 0.011), (0.0475, 0.08, 0.011), (0.0475, 0.0745, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector084" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0475, 0.0731, 0.008), (0.0475, 0.08, 0.008), (0.038839746, 0.08, 0.008), (0.043449998, 0.07201481, 0.008), (0.0475, 0.0745, 0.011), (0.0475, 0.08, 0.011), (0.038839746, 0.08, 0.011), (0.042749997, 0.07322724, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector085" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.043449998, 0.07201481, 0.008), (0.038839746, 0.08, 0.008), (0.035, 0.08, 0.008), (0.042314507, 0.071222596, 0.008), (0.042749997, 0.07322724, 0.011), (0.038839746, 0.08, 0.011), (0.035, 0.08, 0.011), (0.04141825, 0.0722981, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector086" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.042314507, 0.071222596, 0.008), (0.035, 0.08, 0.008), (0.035, 0.072216876, 0.008), (0.040485196, 0.06905, 0.008), (0.04141825, 0.0722981, 0.011), (0.035, 0.08, 0.011), (0.035, 0.072216876, 0.011), (0.03927276, 0.06975, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector087" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.040485196, 0.06905, 0.008), (0.035, 0.072216876, 0.008), (0.035, 0.065, 0.008), (0.0394, 0.065, 0.008), (0.03927276, 0.06975, 0.011), (0.035, 0.072216876, 0.011), (0.035, 0.065, 0.011), (0.038, 0.065, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector088" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0394, 0.065, 0.008), (0.035, 0.065, 0.008), (0.035, 0.057783123, 0.008), (0.040485196, 0.06095, 0.008), (0.038, 0.065, 0.011), (0.035, 0.065, 0.011), (0.035, 0.057783123, 0.011), (0.03927276, 0.06025, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector089" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.040485196, 0.06095, 0.008), (0.035, 0.057783123, 0.008), (0.035, 0.0525, 0.008), (0.041772436, 0.059272435, 0.008), (0.03927276, 0.06025, 0.011), (0.035, 0.057783123, 0.011), (0.035, 0.0525, 0.011), (0.040782485, 0.058282483, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector090" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.041772436, 0.059272435, 0.008), (0.035, 0.0525, 0.008), (0.04028312, 0.0525, 0.008), (0.043449998, 0.057985194, 0.008), (0.040782485, 0.058282483, 0.011), (0.035, 0.0525, 0.011), (0.04028312, 0.0525, 0.011), (0.042749997, 0.05677276, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector091" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.043449998, 0.057985194, 0.008), (0.04028312, 0.0525, 0.008), (0.0475, 0.0525, 0.008), (0.0475, 0.0569, 0.008), (0.042749997, 0.05677276, 0.011), (0.04028312, 0.0525, 0.011), (0.0475, 0.0525, 0.011), (0.0475, 0.0555, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector092" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0475, 0.0569, 0.008), (0.0475, 0.0525, 0.008), (0.054716878, 0.0525, 0.008), (0.05155, 0.057985194, 0.008), (0.0475, 0.0555, 0.011), (0.0475, 0.0525, 0.011), (0.054716878, 0.0525, 0.011), (0.05225, 0.056772757, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector093" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.05155, 0.057985194, 0.008), (0.054716878, 0.0525, 0.008), (0.06, 0.0525, 0.008), (0.053227566, 0.059272435, 0.008), (0.05225, 0.056772757, 0.011), (0.054716878, 0.0525, 0.011), (0.06, 0.0525, 0.011), (0.054217514, 0.058282487, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector094" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.053227566, 0.059272435, 0.008), (0.06, 0.0525, 0.008), (0.06, 0.057783123, 0.008), (0.054514807, 0.06095, 0.008), (0.054217514, 0.058282487, 0.011), (0.06, 0.0525, 0.011), (0.06, 0.057783123, 0.011), (0.055727243, 0.06025, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector095" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.054514807, 0.06095, 0.008), (0.06, 0.057783123, 0.008), (0.06, 0.065, 0.008), (0.0556, 0.065, 0.008), (0.055727243, 0.06025, 0.011), (0.06, 0.057783123, 0.011), (0.06, 0.065, 0.011), (0.057, 0.065, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector096" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0806, 0.015, 0.008), (0.085, 0.015, 0.008), (0.085, 0.022216879, 0.008), (0.07951481, 0.01905, 0.008), (0.082, 0.015, 0.011), (0.085, 0.015, 0.011), (0.085, 0.022216879, 0.011), (0.08072724, 0.019749999, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector097" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.07951481, 0.01905, 0.008), (0.085, 0.022216879, 0.008), (0.085, 0.0275, 0.008), (0.078227565, 0.020727564, 0.008), (0.08072724, 0.019749999, 0.011), (0.085, 0.022216879, 0.011), (0.085, 0.0275, 0.011), (0.079217516, 0.021717513, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector098" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.078227565, 0.020727564, 0.008), (0.085, 0.0275, 0.008), (0.079716876, 0.0275, 0.008), (0.07655, 0.022014804, 0.008), (0.079217516, 0.021717513, 0.011), (0.085, 0.0275, 0.011), (0.079716876, 0.0275, 0.011), (0.077250004, 0.023227239, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector099" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.07655, 0.022014804, 0.008), (0.079716876, 0.0275, 0.008), (0.0725, 0.0275, 0.008), (0.0725, 0.0231, 0.008), (0.077250004, 0.023227239, 0.011), (0.079716876, 0.0275, 0.011), (0.0725, 0.0275, 0.011), (0.0725, 0.0245, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector100" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0725, 0.0231, 0.008), (0.0725, 0.0275, 0.008), (0.06528312, 0.0275, 0.008), (0.06845, 0.022014806, 0.008), (0.0725, 0.0245, 0.011), (0.0725, 0.0275, 0.011), (0.06528312, 0.0275, 0.011), (0.06775, 0.02322724, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector101" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.06845, 0.022014806, 0.008), (0.06528312, 0.0275, 0.008), (0.06, 0.0275, 0.008), (0.06677244, 0.020727566, 0.008), (0.06775, 0.02322724, 0.011), (0.06528312, 0.0275, 0.011), (0.06, 0.0275, 0.011), (0.06578249, 0.021717515, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector102" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.06677244, 0.020727566, 0.008), (0.06, 0.0275, 0.008), (0.06, 0.022216879, 0.008), (0.065485194, 0.01905, 0.008), (0.06578249, 0.021717515, 0.011), (0.06, 0.0275, 0.011), (0.06, 0.022216879, 0.011), (0.06427276, 0.01975, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector103" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.065485194, 0.01905, 0.008), (0.06, 0.022216879, 0.008), (0.06, 0.015, 0.008), (0.0644, 0.015, 0.008), (0.06427276, 0.01975, 0.011), (0.06, 0.022216879, 0.011), (0.06, 0.015, 0.011), (0.063, 0.015, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector104" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0644, 0.015, 0.008), (0.06, 0.015, 0.008), (0.06, 0.007783122, 0.008), (0.065485194, 0.010949999, 0.008), (0.063, 0.015, 0.011), (0.06, 0.015, 0.011), (0.06, 0.007783122, 0.011), (0.06427276, 0.010249998, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector105" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.065485194, 0.010949999, 0.008), (0.06, 0.007783122, 0.008), (0.06, 0, 0.008), (0.067314506, 0.008777406, 0.008), (0.06427276, 0.010249998, 0.011), (0.06, 0.007783122, 0.011), (0.06, 0, 0.011), (0.06641825, 0.0077018957, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector106" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.067314506, 0.008777406, 0.008), (0.06, 0, 0.008), (0.06383975, 0, 0.008), (0.068450004, 0.007985194, 0.008), (0.06641825, 0.0077018957, 0.011), (0.06, 0, 0.011), (0.06383975, 0, 0.011), (0.06775, 0.0067727584, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector107" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.068450004, 0.007985194, 0.008), (0.06383975, 0, 0.008), (0.0725, 0, 0.008), (0.0725, 0.0069, 0.008), (0.06775, 0.0067727584, 0.011), (0.06383975, 0, 0.011), (0.0725, 0, 0.011), (0.0725, 0.0055, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector108" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0725, 0.0069, 0.008), (0.0725, 0, 0.008), (0.081160255, 0, 0.008), (0.07655, 0.007985195, 0.008), (0.0725, 0.0055, 0.011), (0.0725, 0, 0.011), (0.081160255, 0, 0.011), (0.077250004, 0.00677276, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector109" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.07655, 0.007985195, 0.008), (0.081160255, 0, 0.008), (0.085, -0, 0.008), (0.07768549, 0.008777407, 0.008), (0.077250004, 0.00677276, 0.011), (0.081160255, 0, 0.011), (0.085, -0, 0.011), (0.07858175, 0.0077018975, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector110" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.07768549, 0.008777407, 0.008), (0.085, -0, 0.008), (0.085, 0.007783122, 0.008), (0.07951481, 0.01095, 0.008), (0.07858175, 0.0077018975, 0.011), (0.085, -0, 0.011), (0.085, 0.007783122, 0.011), (0.08072724, 0.01025, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector111" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.07951481, 0.01095, 0.008), (0.085, 0.007783122, 0.008), (0.085, 0.015, 0.008), (0.0806, 0.015, 0.008), (0.08072724, 0.01025, 0.011), (0.085, 0.007783122, 0.011), (0.085, 0.015, 0.011), (0.082, 0.015, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector112" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0806, 0.04, 0.008), (0.085, 0.04, 0.008), (0.085, 0.047216877, 0.008), (0.07951481, 0.04405, 0.008), (0.082, 0.04, 0.011), (0.085, 0.04, 0.011), (0.085, 0.047216877, 0.011), (0.08072724, 0.04475, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector113" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.07951481, 0.04405, 0.008), (0.085, 0.047216877, 0.008), (0.085, 0.0525, 0.008), (0.078227565, 0.045727562, 0.008), (0.08072724, 0.04475, 0.011), (0.085, 0.047216877, 0.011), (0.085, 0.0525, 0.011), (0.079217516, 0.046717513, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector114" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.078227565, 0.045727562, 0.008), (0.085, 0.0525, 0.008), (0.079716876, 0.0525, 0.008), (0.07655, 0.047014806, 0.008), (0.079217516, 0.046717513, 0.011), (0.085, 0.0525, 0.011), (0.079716876, 0.0525, 0.011), (0.077250004, 0.04822724, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector115" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.07655, 0.047014806, 0.008), (0.079716876, 0.0525, 0.008), (0.0725, 0.0525, 0.008), (0.0725, 0.0481, 0.008), (0.077250004, 0.04822724, 0.011), (0.079716876, 0.0525, 0.011), (0.0725, 0.0525, 0.011), (0.0725, 0.0495, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector116" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0725, 0.0481, 0.008), (0.0725, 0.0525, 0.008), (0.06528312, 0.0525, 0.008), (0.068450004, 0.047014806, 0.008), (0.0725, 0.0495, 0.011), (0.0725, 0.0525, 0.011), (0.06528312, 0.0525, 0.011), (0.06775, 0.048227243, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector117" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.068450004, 0.047014806, 0.008), (0.06528312, 0.0525, 0.008), (0.06, 0.0525, 0.008), (0.06677244, 0.045727566, 0.008), (0.06775, 0.048227243, 0.011), (0.06528312, 0.0525, 0.011), (0.06, 0.0525, 0.011), (0.06578249, 0.046717513, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector118" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.06677244, 0.045727566, 0.008), (0.06, 0.0525, 0.008), (0.06, 0.047216877, 0.008), (0.065485194, 0.04405, 0.008), (0.06578249, 0.046717513, 0.011), (0.06, 0.0525, 0.011), (0.06, 0.047216877, 0.011), (0.06427276, 0.04475, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector119" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.065485194, 0.04405, 0.008), (0.06, 0.047216877, 0.008), (0.06, 0.04, 0.008), (0.0644, 0.04, 0.008), (0.06427276, 0.04475, 0.011), (0.06, 0.047216877, 0.011), (0.06, 0.04, 0.011), (0.063, 0.04, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector120" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0644, 0.04, 0.008), (0.06, 0.04, 0.008), (0.06, 0.03278312, 0.008), (0.065485194, 0.03595, 0.008), (0.063, 0.04, 0.011), (0.06, 0.04, 0.011), (0.06, 0.03278312, 0.011), (0.06427276, 0.03525, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector121" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.065485194, 0.03595, 0.008), (0.06, 0.03278312, 0.008), (0.06, 0.0275, 0.008), (0.06677243, 0.034272436, 0.008), (0.06427276, 0.03525, 0.011), (0.06, 0.03278312, 0.011), (0.06, 0.0275, 0.011), (0.06578249, 0.033282485, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector122" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.06677243, 0.034272436, 0.008), (0.06, 0.0275, 0.008), (0.06528312, 0.0275, 0.008), (0.068450004, 0.032985196, 0.008), (0.06578249, 0.033282485, 0.011), (0.06, 0.0275, 0.011), (0.06528312, 0.0275, 0.011), (0.06775, 0.03177276, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector123" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.068450004, 0.032985196, 0.008), (0.06528312, 0.0275, 0.008), (0.0725, 0.0275, 0.008), (0.0725, 0.0319, 0.008), (0.06775, 0.03177276, 0.011), (0.06528312, 0.0275, 0.011), (0.0725, 0.0275, 0.011), (0.0725, 0.0305, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector124" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0725, 0.0319, 0.008), (0.0725, 0.0275, 0.008), (0.079716876, 0.0275, 0.008), (0.07655, 0.032985196, 0.008), (0.0725, 0.0305, 0.011), (0.0725, 0.0275, 0.011), (0.079716876, 0.0275, 0.011), (0.077250004, 0.03177276, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector125" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.07655, 0.032985196, 0.008), (0.079716876, 0.0275, 0.008), (0.085, 0.0275, 0.008), (0.078227565, 0.034272436, 0.008), (0.077250004, 0.03177276, 0.011), (0.079716876, 0.0275, 0.011), (0.085, 0.0275, 0.011), (0.079217516, 0.03328249, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector126" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.078227565, 0.034272436, 0.008), (0.085, 0.0275, 0.008), (0.085, 0.03278312, 0.008), (0.07951481, 0.03595, 0.008), (0.079217516, 0.03328249, 0.011), (0.085, 0.0275, 0.011), (0.085, 0.03278312, 0.011), (0.08072724, 0.03525, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector127" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.07951481, 0.03595, 0.008), (0.085, 0.03278312, 0.008), (0.085, 0.04, 0.008), (0.0806, 0.04, 0.008), (0.08072724, 0.03525, 0.011), (0.085, 0.03278312, 0.011), (0.085, 0.04, 0.011), (0.082, 0.04, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector128" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0806, 0.065, 0.008), (0.085, 0.065, 0.008), (0.085, 0.072216876, 0.008), (0.0795148, 0.06905, 0.008), (0.082, 0.065, 0.011), (0.085, 0.065, 0.011), (0.085, 0.072216876, 0.011), (0.08072724, 0.06975, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector129" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0795148, 0.06905, 0.008), (0.085, 0.072216876, 0.008), (0.085, 0.08, 0.008), (0.07768549, 0.071222596, 0.008), (0.08072724, 0.06975, 0.011), (0.085, 0.072216876, 0.011), (0.085, 0.08, 0.011), (0.07858175, 0.0722981, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector130" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.07768549, 0.071222596, 0.008), (0.085, 0.08, 0.008), (0.081160255, 0.08, 0.008), (0.07655, 0.0720148, 0.008), (0.07858175, 0.0722981, 0.011), (0.085, 0.08, 0.011), (0.081160255, 0.08, 0.011), (0.077250004, 0.07322724, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector131" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.07655, 0.0720148, 0.008), (0.081160255, 0.08, 0.008), (0.0725, 0.08, 0.008), (0.0725, 0.0731, 0.008), (0.077250004, 0.07322724, 0.011), (0.081160255, 0.08, 0.011), (0.0725, 0.08, 0.011), (0.0725, 0.0745, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector132" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0725, 0.0731, 0.008), (0.0725, 0.08, 0.008), (0.06383975, 0.08, 0.008), (0.068450004, 0.07201481, 0.008), (0.0725, 0.0745, 0.011), (0.0725, 0.08, 0.011), (0.06383975, 0.08, 0.011), (0.06775, 0.07322724, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector133" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.068450004, 0.07201481, 0.008), (0.06383975, 0.08, 0.008), (0.06, 0.08, 0.008), (0.067314506, 0.071222596, 0.008), (0.06775, 0.07322724, 0.011), (0.06383975, 0.08, 0.011), (0.06, 0.08, 0.011), (0.06641825, 0.0722981, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector134" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.067314506, 0.071222596, 0.008), (0.06, 0.08, 0.008), (0.06, 0.072216876, 0.008), (0.065485194, 0.06905001, 0.008), (0.06641825, 0.0722981, 0.011), (0.06, 0.08, 0.011), (0.06, 0.072216876, 0.011), (0.06427276, 0.06975, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector135" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.065485194, 0.06905001, 0.008), (0.06, 0.072216876, 0.008), (0.06, 0.065, 0.008), (0.0644, 0.065, 0.008), (0.06427276, 0.06975, 0.011), (0.06, 0.072216876, 0.011), (0.06, 0.065, 0.011), (0.063, 0.065, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector136" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0644, 0.065, 0.008), (0.06, 0.065, 0.008), (0.06, 0.057783123, 0.008), (0.065485194, 0.06095, 0.008), (0.063, 0.065, 0.011), (0.06, 0.065, 0.011), (0.06, 0.057783123, 0.011), (0.06427276, 0.06025, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector137" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.065485194, 0.06095, 0.008), (0.06, 0.057783123, 0.008), (0.06, 0.0525, 0.008), (0.06677244, 0.059272435, 0.008), (0.06427276, 0.06025, 0.011), (0.06, 0.057783123, 0.011), (0.06, 0.0525, 0.011), (0.06578249, 0.058282487, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector138" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.06677244, 0.059272435, 0.008), (0.06, 0.0525, 0.008), (0.06528312, 0.0525, 0.008), (0.068450004, 0.057985194, 0.008), (0.06578249, 0.058282487, 0.011), (0.06, 0.0525, 0.011), (0.06528312, 0.0525, 0.011), (0.06775, 0.056772757, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector139" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.068450004, 0.057985194, 0.008), (0.06528312, 0.0525, 0.008), (0.0725, 0.0525, 0.008), (0.0725, 0.0569, 0.008), (0.06775, 0.056772757, 0.011), (0.06528312, 0.0525, 0.011), (0.0725, 0.0525, 0.011), (0.0725, 0.0555, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector140" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0725, 0.0569, 0.008), (0.0725, 0.0525, 0.008), (0.079716876, 0.0525, 0.008), (0.07655, 0.057985194, 0.008), (0.0725, 0.0555, 0.011), (0.0725, 0.0525, 0.011), (0.079716876, 0.0525, 0.011), (0.077250004, 0.05677276, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector141" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.07655, 0.057985194, 0.008), (0.079716876, 0.0525, 0.008), (0.085, 0.0525, 0.008), (0.078227565, 0.05927244, 0.008), (0.077250004, 0.05677276, 0.011), (0.079716876, 0.0525, 0.011), (0.085, 0.0525, 0.011), (0.079217516, 0.058282487, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector142" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.078227565, 0.05927244, 0.008), (0.085, 0.0525, 0.008), (0.085, 0.057783123, 0.008), (0.07951481, 0.06095, 0.008), (0.079217516, 0.058282487, 0.011), (0.085, 0.0525, 0.011), (0.085, 0.057783123, 0.011), (0.08072724, 0.06025, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector143" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.07951481, 0.06095, 0.008), (0.085, 0.057783123, 0.008), (0.085, 0.065, 0.008), (0.0806, 0.065, 0.008), (0.08072724, 0.06025, 0.011), (0.085, 0.057783123, 0.011), (0.085, 0.065, 0.011), (0.082, 0.065, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector144" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.1056, 0.015, 0.008), (0.12, 0.015, 0.008), (0.12, 0.0275, 0.008), (0.10458067, 0.01893371, 0.008), (0.107, 0.015, 0.011), (0.12, 0.015, 0.011), (0.12, 0.0275, 0.011), (0.105804496, 0.019613609, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector145" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.10458067, 0.01893371, 0.008), (0.12, 0.0275, 0.008), (0.11915064, 0.0275, 0.008), (0.10451481, 0.01905, 0.008), (0.105804496, 0.019613609, 0.011), (0.12, 0.0275, 0.011), (0.11915064, 0.0275, 0.011), (0.10572724, 0.01975, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector146" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.10451481, 0.01905, 0.008), (0.11915064, 0.0275, 0.008), (0.104716875, 0.0275, 0.008), (0.10155, 0.022014804, 0.008), (0.10572724, 0.01975, 0.011), (0.11915064, 0.0275, 0.011), (0.104716875, 0.0275, 0.011), (0.10225, 0.02322724, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector147" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.10155, 0.022014804, 0.008), (0.104716875, 0.0275, 0.008), (0.0975, 0.0275, 0.008), (0.0975, 0.0231, 0.008), (0.10225, 0.02322724, 0.011), (0.104716875, 0.0275, 0.011), (0.0975, 0.0275, 0.011), (0.0975, 0.0245, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector148" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0975, 0.0231, 0.008), (0.0975, 0.0275, 0.008), (0.090283126, 0.0275, 0.008), (0.09345, 0.022014806, 0.008), (0.0975, 0.0245, 0.011), (0.0975, 0.0275, 0.011), (0.090283126, 0.0275, 0.011), (0.09275, 0.02322724, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector149" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.09345, 0.022014806, 0.008), (0.090283126, 0.0275, 0.008), (0.085, 0.0275, 0.008), (0.09177244, 0.020727564, 0.008), (0.09275, 0.02322724, 0.011), (0.090283126, 0.0275, 0.011), (0.085, 0.0275, 0.011), (0.090782486, 0.021717513, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector150" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.09177244, 0.020727564, 0.008), (0.085, 0.0275, 0.008), (0.085, 0.022216879, 0.008), (0.09048519, 0.01905, 0.008), (0.090782486, 0.021717513, 0.011), (0.085, 0.0275, 0.011), (0.085, 0.022216879, 0.011), (0.08927276, 0.01975, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector151" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.09048519, 0.01905, 0.008), (0.085, 0.022216879, 0.008), (0.085, 0.015, 0.008), (0.0894, 0.015, 0.008), (0.08927276, 0.01975, 0.011), (0.085, 0.022216879, 0.011), (0.085, 0.015, 0.011), (0.088, 0.015, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector152" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0894, 0.015, 0.008), (0.085, 0.015, 0.008), (0.085, 0.007783122, 0.008), (0.09048519, 0.01095, 0.008), (0.088, 0.015, 0.011), (0.085, 0.015, 0.011), (0.085, 0.007783122, 0.011), (0.08927276, 0.010249999, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector153" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.09048519, 0.01095, 0.008), (0.085, 0.007783122, 0.008), (0.085, 0, 0.008), (0.09231451, 0.008777406, 0.008), (0.08927276, 0.010249999, 0.011), (0.085, 0.007783122, 0.011), (0.085, 0, 0.011), (0.09141825, 0.0077018966, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector154" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.09231451, 0.008777406, 0.008), (0.085, 0, 0.008), (0.08883975, 0, 0.008), (0.09345, 0.007985194, 0.008), (0.09141825, 0.0077018966, 0.011), (0.085, 0, 0.011), (0.08883975, 0, 0.011), (0.09275, 0.0067727594, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector155" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.09345, 0.007985194, 0.008), (0.08883975, 0, 0.008), (0.0975, 0, 0.008), (0.0975, 0.0069, 0.008), (0.09275, 0.0067727594, 0.011), (0.08883975, 0, 0.011), (0.0975, 0, 0.011), (0.0975, 0.0055, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector156" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0975, 0.0069, 0.008), (0.0975, 0, 0.008), (0.10616025, 0, 0.008), (0.10155, 0.007985195, 0.008), (0.0975, 0.0055, 0.011), (0.0975, 0, 0.011), (0.10616025, 0, 0.011), (0.10225, 0.0067727594, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector157" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.10155, 0.007985195, 0.008), (0.10616025, 0, 0.008), (0.12, 0, 0.008), (0.104239605, 0.010506929, 0.008), (0.10225, 0.0067727594, 0.011), (0.10616025, 0, 0.011), (0.12, 0, 0.011), (0.10540448, 0.009730349, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector158" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.104239605, 0.010506929, 0.008), (0.12, 0, 0.008), (0.12, 0.002009619, 0.008), (0.10451481, 0.01095, 0.008), (0.10540448, 0.009730349, 0.011), (0.12, 0, 0.011), (0.12, 0.002009619, 0.011), (0.10572724, 0.010249999, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector159" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.10451481, 0.01095, 0.008), (0.12, 0.002009619, 0.008), (0.12, 0.015, 0.008), (0.1056, 0.015, 0.008), (0.10572724, 0.010249999, 0.011), (0.12, 0.002009619, 0.011), (0.12, 0.015, 0.011), (0.107, 0.015, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector160" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.1056, 0.04, 0.008), (0.12, 0.04, 0.008), (0.12, 0.0525, 0.008), (0.10458067, 0.04393371, 0.008), (0.107, 0.04, 0.011), (0.12, 0.04, 0.011), (0.12, 0.0525, 0.011), (0.105804496, 0.044613607, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector161" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.10458067, 0.04393371, 0.008), (0.12, 0.0525, 0.008), (0.11915064, 0.0525, 0.008), (0.10451481, 0.04405, 0.008), (0.105804496, 0.044613607, 0.011), (0.12, 0.0525, 0.011), (0.11915064, 0.0525, 0.011), (0.10572724, 0.04475, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector162" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.10451481, 0.04405, 0.008), (0.11915064, 0.0525, 0.008), (0.104716875, 0.0525, 0.008), (0.10155, 0.047014806, 0.008), (0.10572724, 0.04475, 0.011), (0.11915064, 0.0525, 0.011), (0.104716875, 0.0525, 0.011), (0.10225, 0.04822724, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector163" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.10155, 0.047014806, 0.008), (0.104716875, 0.0525, 0.008), (0.0975, 0.0525, 0.008), (0.0975, 0.0481, 0.008), (0.10225, 0.04822724, 0.011), (0.104716875, 0.0525, 0.011), (0.0975, 0.0525, 0.011), (0.0975, 0.0495, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector164" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0975, 0.0481, 0.008), (0.0975, 0.0525, 0.008), (0.090283126, 0.0525, 0.008), (0.09345, 0.047014806, 0.008), (0.0975, 0.0495, 0.011), (0.0975, 0.0525, 0.011), (0.090283126, 0.0525, 0.011), (0.09275, 0.048227243, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector165" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.09345, 0.047014806, 0.008), (0.090283126, 0.0525, 0.008), (0.085, 0.0525, 0.008), (0.09177244, 0.045727566, 0.008), (0.09275, 0.048227243, 0.011), (0.090283126, 0.0525, 0.011), (0.085, 0.0525, 0.011), (0.090782486, 0.046717513, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector166" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.09177244, 0.045727566, 0.008), (0.085, 0.0525, 0.008), (0.085, 0.047216877, 0.008), (0.09048519, 0.04405, 0.008), (0.090782486, 0.046717513, 0.011), (0.085, 0.0525, 0.011), (0.085, 0.047216877, 0.011), (0.08927276, 0.04475, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector167" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.09048519, 0.04405, 0.008), (0.085, 0.047216877, 0.008), (0.085, 0.04, 0.008), (0.0894, 0.04, 0.008), (0.08927276, 0.04475, 0.011), (0.085, 0.047216877, 0.011), (0.085, 0.04, 0.011), (0.088, 0.04, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector168" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0894, 0.04, 0.008), (0.085, 0.04, 0.008), (0.085, 0.03278312, 0.008), (0.09048519, 0.03595, 0.008), (0.088, 0.04, 0.011), (0.085, 0.04, 0.011), (0.085, 0.03278312, 0.011), (0.08927276, 0.03525, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector169" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.09048519, 0.03595, 0.008), (0.085, 0.03278312, 0.008), (0.085, 0.0275, 0.008), (0.09177244, 0.034272436, 0.008), (0.08927276, 0.03525, 0.011), (0.085, 0.03278312, 0.011), (0.085, 0.0275, 0.011), (0.090782486, 0.03328249, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector170" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.09177244, 0.034272436, 0.008), (0.085, 0.0275, 0.008), (0.090283126, 0.0275, 0.008), (0.09345, 0.032985196, 0.008), (0.090782486, 0.03328249, 0.011), (0.085, 0.0275, 0.011), (0.090283126, 0.0275, 0.011), (0.09275, 0.03177276, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector171" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.09345, 0.032985196, 0.008), (0.090283126, 0.0275, 0.008), (0.0975, 0.0275, 0.008), (0.0975, 0.0319, 0.008), (0.09275, 0.03177276, 0.011), (0.090283126, 0.0275, 0.011), (0.0975, 0.0275, 0.011), (0.0975, 0.0305, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector172" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0975, 0.0319, 0.008), (0.0975, 0.0275, 0.008), (0.104716875, 0.0275, 0.008), (0.10155, 0.032985196, 0.008), (0.0975, 0.0305, 0.011), (0.0975, 0.0275, 0.011), (0.104716875, 0.0275, 0.011), (0.10225, 0.03177276, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector173" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.10155, 0.032985196, 0.008), (0.104716875, 0.0275, 0.008), (0.11915064, 0.0275, 0.008), (0.10451481, 0.03595, 0.008), (0.10225, 0.03177276, 0.011), (0.104716875, 0.0275, 0.011), (0.11915064, 0.0275, 0.011), (0.10572724, 0.03525, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector174" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.10451481, 0.03595, 0.008), (0.11915064, 0.0275, 0.008), (0.12, 0.0275, 0.008), (0.10458067, 0.03606629, 0.008), (0.10572724, 0.03525, 0.011), (0.11915064, 0.0275, 0.011), (0.12, 0.0275, 0.011), (0.105804496, 0.03538639, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector175" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.10458067, 0.03606629, 0.008), (0.12, 0.0275, 0.008), (0.12, 0.04, 0.008), (0.1056, 0.04, 0.008), (0.105804496, 0.03538639, 0.011), (0.12, 0.0275, 0.011), (0.12, 0.04, 0.011), (0.107, 0.04, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector176" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.1056, 0.065, 0.008), (0.12, 0.065, 0.008), (0.12, 0.07799038, 0.008), (0.10451481, 0.06905, 0.008), (0.107, 0.065, 0.011), (0.12, 0.065, 0.011), (0.12, 0.07799038, 0.011), (0.10572724, 0.06975, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector177" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.10451481, 0.06905, 0.008), (0.12, 0.07799038, 0.008), (0.12, 0.08, 0.008), (0.10423961, 0.06949307, 0.008), (0.10572724, 0.06975, 0.011), (0.12, 0.07799038, 0.011), (0.12, 0.08, 0.011), (0.10540448, 0.07026965, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector178" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.10423961, 0.06949307, 0.008), (0.12, 0.08, 0.008), (0.10616025, 0.08, 0.008), (0.10155, 0.07201481, 0.008), (0.10540448, 0.07026965, 0.011), (0.12, 0.08, 0.011), (0.10616025, 0.08, 0.011), (0.10225, 0.07322724, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector179" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.10155, 0.07201481, 0.008), (0.10616025, 0.08, 0.008), (0.0975, 0.08, 0.008), (0.0975, 0.0731, 0.008), (0.10225, 0.07322724, 0.011), (0.10616025, 0.08, 0.011), (0.0975, 0.08, 0.011), (0.0975, 0.0745, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector180" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0975, 0.0731, 0.008), (0.0975, 0.08, 0.008), (0.08883975, 0.08, 0.008), (0.09345, 0.07201481, 0.008), (0.0975, 0.0745, 0.011), (0.0975, 0.08, 0.011), (0.08883975, 0.08, 0.011), (0.09275, 0.07322724, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector181" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.09345, 0.07201481, 0.008), (0.08883975, 0.08, 0.008), (0.085, 0.08, 0.008), (0.092314504, 0.071222596, 0.008), (0.09275, 0.07322724, 0.011), (0.08883975, 0.08, 0.011), (0.085, 0.08, 0.011), (0.09141825, 0.0722981, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector182" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.092314504, 0.071222596, 0.008), (0.085, 0.08, 0.008), (0.085, 0.072216876, 0.008), (0.09048519, 0.06905, 0.008), (0.09141825, 0.0722981, 0.011), (0.085, 0.08, 0.011), (0.085, 0.072216876, 0.011), (0.08927276, 0.06975, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector183" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.09048519, 0.06905, 0.008), (0.085, 0.072216876, 0.008), (0.085, 0.065, 0.008), (0.0894, 0.065, 0.008), (0.08927276, 0.06975, 0.011), (0.085, 0.072216876, 0.011), (0.085, 0.065, 0.011), (0.088, 0.065, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector184" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0894, 0.065, 0.008), (0.085, 0.065, 0.008), (0.085, 0.057783123, 0.008), (0.09048519, 0.06095, 0.008), (0.088, 0.065, 0.011), (0.085, 0.065, 0.011), (0.085, 0.057783123, 0.011), (0.08927276, 0.06025, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector185" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.09048519, 0.06095, 0.008), (0.085, 0.057783123, 0.008), (0.085, 0.0525, 0.008), (0.09177244, 0.059272435, 0.008), (0.08927276, 0.06025, 0.011), (0.085, 0.057783123, 0.011), (0.085, 0.0525, 0.011), (0.090782486, 0.058282487, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector186" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.09177244, 0.059272435, 0.008), (0.085, 0.0525, 0.008), (0.090283126, 0.0525, 0.008), (0.09345, 0.057985194, 0.008), (0.090782486, 0.058282487, 0.011), (0.085, 0.0525, 0.011), (0.090283126, 0.0525, 0.011), (0.09275, 0.056772757, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector187" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.09345, 0.057985194, 0.008), (0.090283126, 0.0525, 0.008), (0.0975, 0.0525, 0.008), (0.0975, 0.0569, 0.008), (0.09275, 0.056772757, 0.011), (0.090283126, 0.0525, 0.011), (0.0975, 0.0525, 0.011), (0.0975, 0.0555, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector188" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.0975, 0.0569, 0.008), (0.0975, 0.0525, 0.008), (0.104716875, 0.0525, 0.008), (0.10155, 0.057985194, 0.008), (0.0975, 0.0555, 0.011), (0.0975, 0.0525, 0.011), (0.104716875, 0.0525, 0.011), (0.10225, 0.056772757, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector189" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.10155, 0.057985194, 0.008), (0.104716875, 0.0525, 0.008), (0.11915064, 0.0525, 0.008), (0.10451481, 0.06095, 0.008), (0.10225, 0.056772757, 0.011), (0.104716875, 0.0525, 0.011), (0.11915064, 0.0525, 0.011), (0.10572724, 0.06025, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector190" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.10451481, 0.06095, 0.008), (0.11915064, 0.0525, 0.008), (0.12, 0.0525, 0.008), (0.10458067, 0.06106629, 0.008), (0.10572724, 0.06025, 0.011), (0.11915064, 0.0525, 0.011), (0.12, 0.0525, 0.011), (0.105804496, 0.06038639, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+
+            def Mesh "Sector191" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+                uniform token physics:approximation = "convexHull"
+                point3f[] points = [(0.10458067, 0.06106629, 0.008), (0.12, 0.0525, 0.008), (0.12, 0.065, 0.008), (0.1056, 0.065, 0.008), (0.105804496, 0.06038639, 0.011), (0.12, 0.0525, 0.011), (0.12, 0.065, 0.011), (0.107, 0.065, 0.011)]
+                color3f[] primvars:displayColor = [(0.42, 0.57, 0.66)]
+                uniform token subdivisionScheme = "none"
+            }
+        }
+    }
+}
+

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4" main_tree_to_execute="LidarYieldReplan">
+  <BehaviorTree ID="LidarYieldReplan">
+    <RecoveryNode name="NavigationWithYield" number_of_retries="6">
+      <PipelineSequence name="PlanAndFollow">
+        <ControllerSelector selected_controller="{selected_controller}" default_controller="FollowPath" topic_name="controller_selector"/>
+        <PlannerSelector selected_planner="{selected_planner}" default_planner="GridBased" topic_name="planner_selector"/>
+        <RateController hz="2.0">
+          <Fallback name="PlanUnlessNearGoal">
+            <Sequence name="NearSameGoal">
+              <Inverter>
+                <GlobalUpdatedGoal/>
+              </Inverter>
+              <GoalReached goal="{goal}" robot_base_frame="base_link"/>
+              <IsPathValid path="{path}"/>
+            </Sequence>
+            <ComputePathToPose goal="{goal}" path="{path}" planner_id="{selected_planner}" error_code_id="{compute_path_error_code}"/>
+          </Fallback>
+        </RateController>
+        <FollowPath path="{path}" controller_id="{selected_controller}" error_code_id="{follow_path_error_code}"/>
+      </PipelineSequence>
+      <ReactiveFallback name="NewGoalOrWait">
+        <GoalUpdated/>
+        <Sequence name="YieldThenBackOff">
+          <Fallback name="RecoverableFailure">
+            <WouldAPlannerRecoveryHelp error_code="{compute_path_error_code}"/>
+            <WouldAControllerRecoveryHelp error_code="{follow_path_error_code}"/>
+          </Fallback>
+          <Wait name="YieldBeforeRetry" wait_duration="3.0"/>
+          <Fallback name="BackOffIfStillBlocked">
+            <IsPathValid name="PathClearNow" path="{path}"/>
+            <Sequence name="BackOffToClear">
+              <BackUp name="BackOffForPeople" backup_dist="0.15" backup_speed="0.05" time_allowance="8.0"/>
+              <Wait name="SettleAfterBackOff" wait_duration="1.0"/>
+            </Sequence>
+            <Wait name="RearBlockedWait" wait_duration="2.0"/>
+          </Fallback>
+        </Sequence>
+      </ReactiveFallback>
+    </RecoveryNode>
+  </BehaviorTree>
+</root>

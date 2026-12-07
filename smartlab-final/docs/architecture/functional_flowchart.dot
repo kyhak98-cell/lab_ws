@@ -1,0 +1,38 @@
+digraph Flow {
+ graph [label="검체 이송·검사 기능 흐름도",labelloc=t,fontsize=27,fontname="Noto Sans CJK KR",bgcolor=white,pad=.32,nodesep=.48,ranksep=.48];
+ node [shape=box,style="rounded,filled",fillcolor="#edf4fa",color="#6e90aa",fontname="Noto Sans CJK KR",fontsize=15,margin=".19,.12"];
+ edge [color="#4b667f",fontcolor="#36516b",fontname="Noto Sans CJK KR",fontsize=11,arrowsize=.7];
+ start [label="시작 · 컨베이어 랙 감지",shape=oval];
+ sort [label="01  분류\n튜브 색과 위치 확인 → 색상별 랙에 배치"];
+ ready [label="배송용 빨강 랙에\n12개가 확인됐나요?",shape=diamond,fillcolor="#f5f0fb"];
+ wait [label="랙 준비 상태 대기",fillcolor="#f5f0fb"];
+ load [label="02  AMR 적재\n랙과 쟁반 위치를 확인해 적재"];
+ move [label="03  운반\n장애물을 피해 검사실 1로 이동"];
+ unload [label="도착·정차 확인 후\n로봇팔이 튜브 12개 인출"];
+ ret [label="AMR Room 복귀\n검사 공정과 동시에 진행",fillcolor="#e8f2f9"];
+ inspect [label="04  튜브 검사\n베이에 투입 → 캡 분리 → 검사\n슬롯별 결과 저장 → 캡 체결"];
+ scan [label="05  바코드 확인\n튜브 회전 후 QR ID와 검사 결과 결합"];
+ show [label="PC2 웹 관제\nID별 검사 결과를 DB에 저장하고 표시",fillcolor="#e6f3eb",color="#6c997e"];
+ empty [label="CCTV에서 빈 3×4 랙이\n확인됐나요?",shape=diamond,fillcolor="#f5f0fb"];
+ place [label="06  배치 완료\n빈 랙에 튜브 배치 → 로봇팔 준비 확인"];
+ stop [label="작업 중단 · 실패 사유 기록",fillcolor="#fbeee8",color="#be846e"];
+ end [label="검체 배치·로봇팔 준비·AMR 복귀 확인\n작업 완료",shape=oval,fillcolor="#e6f3eb",color="#6c997e"];
+ start -> sort -> ready;
+ ready -> wait [label="아니요"];
+ wait -> ready [label="다시 확인"];
+ ready -> load [label="예"];
+ load -> move -> unload;
+ unload -> inspect;
+ unload -> ret [label="동시 진행"];
+ inspect -> scan;
+ scan -> show [label="검체 결과 전송",color="#4c876c"];
+ scan -> empty;
+ empty -> place [label="예"];
+ empty -> stop [label="제한 시간 내 미확인",color="#a9614c"];
+ ret -> end [label="복귀 성공"];
+ place -> end;
+ {rank=same;ready;wait}
+ {rank=same;inspect;ret}
+ {rank=same;empty;show}
+ {rank=same;place;stop}
+}

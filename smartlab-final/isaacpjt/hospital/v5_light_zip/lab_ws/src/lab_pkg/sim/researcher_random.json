@@ -1,0 +1,48 @@
+{
+  "bounds": [
+    6.2,
+    0.7,
+    9.3,
+    5.3
+  ],
+  "move_seconds_min": 5.0,
+  "move_seconds_max": 8.0,
+  "wait_seconds_min": 2.0,
+  "wait_seconds_max": 3.0,
+  "min_center_separation": 0.75,
+  "initial_positions": {
+    "Researcher_02": [
+      6.2,
+      5.3
+    ],
+    "Researcher_03": [
+      9.3,
+      0.7
+    ]
+  },
+  "initial_directions": {
+    "Researcher_02": [
+      0,
+      -1
+    ],
+    "Researcher_03": [
+      0,
+      1
+    ]
+  },
+  "speed_step_mps": 0.01,
+  "speed_change_seconds": [
+    2.0,
+    4.0
+  ],
+  "speed_ranges_mps": {
+    "Researcher_02": [
+      0.6,
+      0.8
+    ],
+    "Researcher_03": [
+      0.3,
+      0.5
+    ]
+  }
+}

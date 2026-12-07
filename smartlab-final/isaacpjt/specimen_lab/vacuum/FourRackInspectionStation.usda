@@ -1,0 +1,598 @@
+#usda 1.0
+(
+    defaultPrim = "FourRackInspectionStation"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "FourRackInspectionStation" (
+    doc = "Four independent 3-by-4 inspection bays and matching numbered cap tray."
+)
+{
+    def Cube "Chassis" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        color3f[] primvars:displayColor = [(0.21, 0.25, 0.3)]
+        double size = 1
+        float3 xformOp:scale = (0.3, 0.386, 0.012)
+        double3 xformOp:translate = (0, 0, 0.006)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Xform "Bay_1" (
+        prepend references = @./TubeInspectionStation.usda@</InspectionStation>
+    )
+    {
+        custom int station:bayNumber = 1
+        double3 xformOp:translate = (-0.073, 0.096, 0.012)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+
+        over "Lid"
+        {
+            custom double station:closedAngleDeg = 0
+            custom double station:openAngleDeg = -110
+        }
+    }
+
+    def Xform "Bay_2" (
+        prepend references = @./TubeInspectionStation.usda@</InspectionStation>
+    )
+    {
+        custom int station:bayNumber = 2
+        double3 xformOp:translate = (0.073, 0.096, 0.012)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+
+        over "Lid"
+        {
+            custom double station:closedAngleDeg = 0
+            custom double station:openAngleDeg = -110
+        }
+    }
+
+    def Xform "Bay_3" (
+        prepend references = @./TubeInspectionStation.usda@</InspectionStation>
+    )
+    {
+        custom int station:bayNumber = 3
+        float xformOp:rotateZ = 180
+        double3 xformOp:translate = (-0.073, -0.096, 0.012)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ"]
+
+        over "Lid"
+        {
+            custom double station:closedAngleDeg = 0
+            custom double station:openAngleDeg = -110
+        }
+    }
+
+    def Xform "Bay_4" (
+        prepend references = @./TubeInspectionStation.usda@</InspectionStation>
+    )
+    {
+        custom int station:bayNumber = 4
+        float xformOp:rotateZ = 180
+        double3 xformOp:translate = (0.073, -0.096, 0.012)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ"]
+
+        over "Lid"
+        {
+            custom double station:closedAngleDeg = 0
+            custom double station:openAngleDeg = -110
+        }
+    }
+
+    def Xform "CapTray"
+    {
+        double3 xformOp:translate = (0, 0.45, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+
+        def Cube "Base" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            color3f[] primvars:displayColor = [(0.63, 0.35, 0.14)]
+            double size = 1
+            float3 xformOp:scale = (0.26, 0.32, 0.016)
+            double3 xformOp:translate = (0, 0, 0.008)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Xform "Rack_1"
+        {
+            custom int station:bayNumber = 1
+            double3 xformOp:translate = (-0.063, 0.075, 0.016)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+
+            def Cube "Pad"
+            {
+                color3f[] primvars:displayColor = [(0.84, 0.56, 0.24)]
+                double size = 1
+                float3 xformOp:scale = (0.11, 0.13, 0.006)
+                double3 xformOp:translate = (0, 0, 0.003)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cylinder "Seat_1_1"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (-0.025, -0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_1_2"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (-0.025, -0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_1_3"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (-0.025, 0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_1_4"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (-0.025, 0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_2_1"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0, -0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_2_2"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0, -0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_2_3"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0, 0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_2_4"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0, 0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_3_1"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0.025, -0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_3_2"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0.025, -0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_3_3"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0.025, 0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_3_4"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0.025, 0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+
+        def Xform "Rack_2"
+        {
+            custom int station:bayNumber = 2
+            double3 xformOp:translate = (0.063, 0.075, 0.016)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+
+            def Cube "Pad"
+            {
+                color3f[] primvars:displayColor = [(0.83, 0.64, 0.35)]
+                double size = 1
+                float3 xformOp:scale = (0.11, 0.13, 0.006)
+                double3 xformOp:translate = (0, 0, 0.003)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cylinder "Seat_1_1"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (-0.025, -0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_1_2"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (-0.025, -0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_1_3"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (-0.025, 0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_1_4"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (-0.025, 0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_2_1"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0, -0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_2_2"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0, -0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_2_3"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0, 0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_2_4"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0, 0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_3_1"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0.025, -0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_3_2"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0.025, -0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_3_3"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0.025, 0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_3_4"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0.025, 0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+
+        def Xform "Rack_3"
+        {
+            custom int station:bayNumber = 3
+            double3 xformOp:translate = (-0.063, -0.075, 0.016)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+
+            def Cube "Pad"
+            {
+                color3f[] primvars:displayColor = [(0.72, 0.43, 0.22)]
+                double size = 1
+                float3 xformOp:scale = (0.11, 0.13, 0.006)
+                double3 xformOp:translate = (0, 0, 0.003)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cylinder "Seat_1_1"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (-0.025, -0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_1_2"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (-0.025, -0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_1_3"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (-0.025, 0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_1_4"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (-0.025, 0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_2_1"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0, -0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_2_2"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0, -0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_2_3"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0, 0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_2_4"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0, 0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_3_1"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0.025, -0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_3_2"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0.025, -0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_3_3"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0.025, 0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_3_4"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0.025, 0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+
+        def Xform "Rack_4"
+        {
+            custom int station:bayNumber = 4
+            double3 xformOp:translate = (0.063, -0.075, 0.016)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+
+            def Cube "Pad"
+            {
+                color3f[] primvars:displayColor = [(0.86, 0.7, 0.48)]
+                double size = 1
+                float3 xformOp:scale = (0.11, 0.13, 0.006)
+                double3 xformOp:translate = (0, 0, 0.003)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cylinder "Seat_1_1"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (-0.025, -0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_1_2"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (-0.025, -0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_1_3"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (-0.025, 0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_1_4"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (-0.025, 0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_2_1"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0, -0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_2_2"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0, -0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_2_3"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0, 0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_2_4"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0, 0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_3_1"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0.025, -0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_3_2"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0.025, -0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_3_3"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0.025, 0.0125, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cylinder "Seat_3_4"
+            {
+                double height = 0.001
+                color3f[] primvars:displayColor = [(0.22, 0.14, 0.1)]
+                double radius = 0.0085
+                double3 xformOp:translate = (0.025, 0.037500000000000006, 0.0065)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+    }
+}
+

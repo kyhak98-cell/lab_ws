@@ -1,0 +1,23 @@
+# Local Python environments and ROS 2 build output
+.venv-vision/
+.venv/
+venv/
+build/
+install/
+log/
+__pycache__/
+.pytest_cache/
+
+# Runtime recordings and local dashboard data
+recordings/
+integration_v2_logs/
+ros_logs/
+instance/
+*.sqlite
+*.sqlite3
+*.db
+
+# Optional input data and local training output
+/training/captures/
+/training/runs/
+*.zip

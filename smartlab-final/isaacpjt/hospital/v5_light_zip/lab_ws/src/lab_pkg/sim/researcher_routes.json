@@ -1,0 +1,38 @@
+{
+  "Researcher_02": {
+    "speed": 0.6,
+    "wait": 3,
+    "points": [
+      [
+        6.375,
+        5.3
+      ],
+      [
+        6.375,
+        0.7
+      ]
+    ],
+    "face": [
+      null,
+      null
+    ]
+  },
+  "Researcher_03": {
+    "speed": 0.3,
+    "wait": 3,
+    "points": [
+      [
+        9.125,
+        0.7
+      ],
+      [
+        9.125,
+        5.3
+      ]
+    ],
+    "face": [
+      null,
+      null
+    ]
+  }
+}

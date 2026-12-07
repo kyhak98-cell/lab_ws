@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart Lab | 검체 이송·검사 관제</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;color:#142c44;background:#eaf2f9;font:15px/1.45 system-ui,"Noto Sans KR",sans-serif}h1,h2,h3,p{margin:0}button{font:inherit}header{height:58px;background:#fff;border-bottom:1px solid #cfdeeb;padding:0 20px;display:flex;align-items:center;gap:14px}.logo{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:#1766a9;color:white;font-size:26px;font-weight:800}.brand{font-size:19px;font-weight:850;white-space:nowrap}h1{font-size:23px;font-weight:800;border-left:1px solid #d5e1eb;padding-left:14px}.badge{margin-left:auto;background:#e5f0fc;color:#15578d;padding:6px 11px;border-radius:8px;font-weight:750;font-size:13px;white-space:nowrap}.badge[data-stale=true]{background:#fff1d6;color:#80510c}
+main{height:calc(100dvh - 58px);min-height:590px;display:grid;grid-template-rows:auto minmax(0,1fr);gap:12px;padding:12px 16px 16px}.panel{background:white;border:1px solid #cfddea;border-radius:12px;padding:13px 15px;min-width:0;min-height:0;overflow:hidden;display:flex;flex-direction:column;gap:9px}.bar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}h2{font-size:19px;font-weight:800;letter-spacing:-.4px}h3{font-size:16px;font-weight:750}.muted{color:#4b647a;font-size:13px}.tag{color:#155a91;background:#e8f2fb;border-radius:6px;padding:4px 8px;font-size:13px;font-weight:700}.stages{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;list-style:none;margin:0;padding:0}.stage{display:flex;align-items:center;justify-content:center;gap:8px;text-align:center;background:#f3f7fb;border:1px solid #d5e2ee;border-radius:8px;min-height:43px;font-size:15px;font-weight:700;color:#49637a}.stage .step-num{font-size:12px;font-weight:800;color:#56718a}.stage.done{background:#e7f4ee;color:#216646;border-color:#b6d9c7}.stage[aria-current]{background:#dceeff;color:#0d5192;border:2px solid #428ad1}.stage[aria-current] .step-num{color:#0d5192}
+.layout{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:12px;min-height:0}.left{display:grid;grid-template-rows:minmax(0,1fr) minmax(150px, .46fr);gap:12px;min-height:0}.map-panel{gap:7px}.map-wrap{flex:1;min-height:0;background:#eef3f7;border:1px solid #cfdeeb;border-radius:8px;display:flex;align-items:center;justify-content:center;overflow:hidden}.actual-map{width:100%;height:100%;display:block}.map-label{font:700 8px "Noto Sans KR",sans-serif;fill:#153e64;stroke:white;stroke-width:2px;paint-order:stroke;stroke-linejoin:round}.station{fill:#fff;stroke:#2871b2;stroke-width:1.1}#planned-path{fill:none;stroke:#1376d1;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#amr-icon rect,#amr-destination{fill:#0878e4;stroke:#fff;stroke-width:1}.map-info{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.map-info strong{font-size:14px}#coords{font:600 13px ui-monospace,monospace;color:#34536d}.amr-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.amr-choice{display:flex;gap:8px;flex:2}.amr-actions button{flex:1;min-width:0;padding:9px 12px;border:1px solid #a7bfd5;border-radius:8px;background:#edf5ff;color:#174971;font-weight:800;cursor:pointer;min-height:42px}.amr-actions button[data-action=stop]{background:#b62640;border-color:#b62640;color:white}.amr-actions button[data-action=resume]{background:#1462aa;color:white;border-color:#1462aa}.amr-actions button:disabled{opacity:.45;cursor:default}button:focus-visible{outline:3px solid #83b8ee;outline-offset:2px}.service-note{font-size:12px;line-height:1.3;color:#4b647a;overflow-wrap:anywhere;max-height:40px;overflow:auto}.error{color:#a21d36;font-size:13px;overflow-wrap:anywhere}.events-panel{gap:6px}.history{list-style:none;padding:0;margin:0;overflow:auto;flex:1;min-height:0}.history li{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid #e0e9f1;font-size:14px;line-height:1.35}.history time{font-variant-numeric:tabular-nums;white-space:nowrap;color:#506981;flex:none;font-size:13px}.history li span{overflow-wrap:anywhere}
+[hidden]{display:none!important}
+.db-panel{gap:12px;overflow:auto}.latest{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.field{padding:10px 12px;background:#f3f8fc;border:1px solid #dbe7f1;border-radius:8px;min-width:0}.field label{display:block;color:#4a637a;font-weight:650;font-size:13px;margin-bottom:3px}.field strong{display:block;overflow-wrap:anywhere;font-size:19px;font-weight:800}.field.wide strong{font-size:18px}.table-wrap{flex:1;min-height:0;overflow:auto;border:1px solid #d7e4ee;border-radius:8px}table{border-collapse:separate;border-spacing:0;width:100%;font-size:14px;text-align:left}th,td{padding:8px 8px;border-bottom:1px solid #e3ebf2;vertical-align:top}th{position:sticky;top:0;background:#edf4fa;color:#3a556e;font-size:13px;font-weight:800;z-index:1;white-space:nowrap}td{overflow-wrap:anywhere}tbody tr:nth-child(even){background:#f8fbfd}.source{display:block;font-size:11px;color:#536d84;margin-top:1px}.db-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.db-footer{font-size:12px;color:#4c647a} [hidden]{display:none!important}
+/* The selected record remains highlighted across periodic API refreshes. */
+#specimen-rows tr{cursor:pointer}#specimen-rows tr:hover{background:#eaf4ff}#specimen-rows tr.selected{background:#dceeff}#specimen-rows tr.selected td:first-child{box-shadow:inset 3px 0 #1462aa}.specimen-select{display:inline-block;text-align:left;font:inherit;font-weight:750;color:#144e83;border:0;background:transparent;padding:0;cursor:pointer;overflow-wrap:anywhere}.specimen-select:focus-visible{outline:2px solid #1462aa;outline-offset:2px;border-radius:2px}
+
+.field:nth-child(2) strong{font-size:16px;font-variant-numeric:tabular-nums}td:nth-child(2){font-variant-numeric:tabular-nums} .db-panel .table-wrap{min-height:120px}
+@media(min-width:1500px){html,body{font-size:16px}h2{font-size:21px}.field strong{font-size:23px}th,td{padding:10px 10px;font-size:15px}.history li{font-size:15px}.stage{font-size:17px;min-height:50px}}@media(max-width:1100px){.layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.field strong{font-size:17px}th,td{padding:8px 6px;font-size:12px}}@media(max-width:850px){header{height:auto;min-height:58px;flex-wrap:wrap;padding:10px 12px}h1{font-size:18px}main{height:auto;min-height:0;padding:10px}.layout{grid-template-columns:1fr}.left{grid-template-rows:390px 230px}.db-panel{min-height:490px}.stages{grid-template-columns:repeat(3,1fr)}.stage{font-size:13px}.table-wrap{max-height:320px}}@media(max-height:740px) and (min-width:851px){header{height:48px}main{height:calc(100dvh - 48px);min-height:540px;padding:8px;gap:8px}.panel{padding:9px 11px;gap:6px}.layout,.left{gap:8px}.left{grid-template-rows:minmax(0,1fr) minmax(130px,.45fr)}.stage{min-height:36px}.field{padding:7px 9px}.field strong{font-size:17px}.latest{gap:6px}h2{font-size:17px}.amr-actions button{min-height:36px;padding:5px 9px}th,td{padding:7px 6px}.history li{padding:5px 0}}
+.amr-actions button{white-space:normal;flex:1 1 82px;padding-inline:5px}.service-note{max-height:40px;min-height:15px}
+#amr-icon rect{stroke-width:1.5;fill:#0878e4}#amr-icon[data-stale=true] rect{fill:#687b90;stroke:#fff;stroke-dasharray:2 1}#amr-icon[data-stale=true]{opacity:.82}#amr-icon text{font-size:8px;font-weight:900;fill:#104b80;stroke:white;stroke-width:2px;paint-order:stroke;stroke-linejoin:round}#amr-icon[data-stale=true] text{fill:#53677b}#planned-path{stroke-width:2.4;stroke:#0667ca;paint-order:stroke;filter:drop-shadow(0 0 1px white)}
+.history>li:first-child>time,.history>li:first-child>span{color:#b62640}
+.right{display:grid;grid-template-rows:minmax(0,1fr) minmax(150px,.46fr);gap:12px;min-height:0;min-width:0}
+.right .db-panel{gap:7px}.right .latest{gap:7px}.right .field{padding:6px 10px}.right .field strong{font-size:19px}.right .field:nth-child(2) strong{font-size:16px}.right .table-wrap{min-height:90px}.right th,.right td{padding-block:6px}.right .db-footer{flex:none}
+@media(max-width:850px){.right{grid-template-rows:minmax(490px,auto) 230px}.right .db-panel{min-height:490px}}
+@media(max-height:740px) and (min-width:851px){.right{gap:8px;grid-template-rows:minmax(0,1fr) minmax(130px,.45fr)}}
+.result-ready{color:#18714d;font-weight:750}.result-pending{color:#64748b}
+/* Recognition snapshot shares the existing minimap viewport. */
+.view-switch{display:flex;gap:4px;align-items:center;padding:3px;background:#eef3f7;border:1px solid #d5e2ee;border-radius:8px}
+.view-switch button{border:0;border-radius:5px;background:transparent;color:#4b647a;font-weight:750;font-size:14px;padding:5px 12px;cursor:pointer;white-space:nowrap}
+.view-switch button[aria-pressed=true]{background:#1766a9;color:#fff}
+.photo-wrap{position:relative;background:#eef3f7;flex-direction:column;gap:6px}
+#specimen-photo{width:100%;height:100%;min-height:0;object-fit:contain;display:block}
+#photo-placeholder{text-align:center;padding:18px;color:#4b647a;font-size:14px}
+#photo-info{font-size:12px;color:#4b647a;min-height:18px}
+
+#photo-info{display:flex;align-items:center;gap:12px;flex-wrap:wrap}#photo-info[hidden]{display:none} .photo-red{color:#b62640;font-weight:800}.photo-blue{color:#185ca7;font-weight:800}
+</style>
+</head>
+<body>
+<header><span class="logo" aria-hidden="true">+</span><span class="brand">Smart Lab</span><h1>검체 이송·검사 관제</h1><span class="badge" id="connection" role="status">상태 연결 중</span></header>
+<main>
+<section class="panel" aria-labelledby="flow-heading"><div class="bar"><h2 id="flow-heading">전체 공정</h2><strong id="run-status" class="muted">작업 대기</strong></div>
+<ol class="stages">{% for label in ["분류", "AMR 적재", "운반", "튜브 검사", "최종 배치 대기", "배치 완료"] %}<li class="stage"><span class="step-num">{{ '%02d'|format(loop.index) }}</span>{{ label }}</li>{% endfor %}</ol></section>
+<div class="layout"><div class="left">
+<section class="panel map-panel" aria-labelledby="map-heading"><div class="bar"><h2 id="map-heading" hidden>미니맵 및 검체 사진</h2><div class="view-switch" role="group" aria-label="표시 화면 선택"><button type="button" id="view-map" aria-pressed="true" aria-controls="map-view">미니맵</button><button type="button" id="view-photo" aria-pressed="false" aria-controls="photo-view">검체 사진</button></div><span class="tag" id="photo-source" hidden>검체 사진 수신 대기</span><span class="tag" id="map-source">{{ '더미 위치' if demo else 'AMCL + Localization' }}</span></div>
+<div class="map-wrap" id="map-view"><svg id="map-svg" class="actual-map" viewBox="0 0 {{ facility_map.width }} {{ facility_map.height }}" role="img" aria-label="주행 지도와 AMR 위치 및 방향"><image id="map-image" width="{{ facility_map.width }}" height="{{ facility_map.height }}" href="{{ url_for('static',filename='maps/' ~ facility_map.display_image) }}"/><polyline id="planned-path" points=""/><g id="stations"></g><circle id="amr-destination" r="4" hidden/><g id="amr-icon" hidden><g id="amr-body"><rect x="-8" y="-5.5" width="16" height="11" rx="2"/><path d="M-2.5 -3.5 L5 0 L-2.5 3.5 Z" fill="white"/></g><text x="0" y="-9" text-anchor="middle">AMR</text></g></svg></div>
+<div class="map-wrap photo-wrap" id="photo-view" hidden><img id="specimen-photo" alt="컨베이어 검체 객체 인식 결과 사진" hidden><p id="photo-placeholder" role="status">객체 인식 사진 수신 대기</p></div>
+<div id="photo-info" hidden><span class="photo-red" id="photo-red">빨간색 —</span><span class="photo-blue" id="photo-blue">파란색 —</span><span id="photo-note">인식 완료 시 최신 사진 표시</span></div>
+<div class="map-info"><strong id="amr-status">위치 수신 대기</strong><span class="muted" id="amr-target"></span><span id="coords"></span></div>
+{% if demo or live %}<div class="amr-actions" aria-label="AMR 제어"><button type="button" data-action="stop" disabled>긴급정지</button>{% if demo %}<div id="amr-choice" class="amr-choice" hidden><button type="button" data-action="resume" disabled>재개</button><button type="button" data-action="call" disabled>채혈·분류실로 호출</button></div>{% else %}<button type="button" data-action="resume" disabled>재개</button><button type="button" data-action="call" disabled>채혈실 호출</button><button type="button" data-action="lab_a" disabled>검사실 A</button><button type="button" data-action="lab_b" disabled>검사실 B</button>{% endif %}</div><p class="service-note" id="service-status">{{ '더미 AMR 제어 · 실제 AMR에 전달되지 않음' if demo else 'AMR 상태 조회 대기 · 실제 정지 상태 미확인' }}</p><p class="error" id="amr-action-error" role="alert" hidden></p>{% endif %}
+</section>
+<section class="panel events-panel" aria-labelledby="event-heading"><div class="bar"><h2 id="event-heading">AMR 토픽 (이벤트)</h2><span class="muted">최근 수신 기록</span></div><ol class="history" id="amr-events"></ol></section>
+</div>
+<div class="right">
+<section class="panel db-panel" aria-labelledby="db-heading">
+<div class="bar"><h2 id="db-heading">검체 정보 DB</h2><span class="tag" id="qr-source">QR 수신 대기</span></div>
+<h3 id="specimen-heading">최근 실험 정보</h3>
+<div class="latest"><div class="field"><label>검체 ID</label><strong id="experiment-id">-</strong></div><div class="field"><label>이름</label><strong id="patient-name">-</strong></div><div class="field"><label>검사 슬롯</label><strong id="bay-slot">-</strong></div><div class="field"><label>수집 시간 (KST)</label><strong id="collected-at">-</strong></div><div class="field"><label>검사 타입</label><strong id="exam-type">-</strong></div><div class="field"><label>검사 결과</label><strong id="exam-result">-</strong></div></div>
+<div class="db-meta"><span class="muted">DB 저장 시각 <strong id="scanned-at">-</strong></span><span class="muted">SQLite 저장</span></div>
+<div class="bar"><h3>최근 저장 목록</h3><span class="muted"><span id="record-count"></span> · 클릭하여 상세 보기</span></div>
+<div class="table-wrap"><table aria-label="최근 실험 정보"><thead><tr><th>검체 ID</th><th>이름</th><th>검사 슬롯</th><th>수집 시간 (KST)</th><th>검사 타입</th><th>검사 결과</th></tr></thead><tbody id="specimen-rows"></tbody></table></div>
+<p class="db-footer">QR 초기 등록 · 검사실 결과 수신 시 동일 실험번호 갱신 · 시연 기록 분리</p>
+</section>
+<section class="panel events-panel" aria-labelledby="specimen-event-heading"><div class="bar"><h2 id="specimen-event-heading">검체 정보 이벤트</h2><span class="muted">최근 수신 기록</span></div><ol class="history" id="specimen-events"></ol></section>
+</div></div></main>
+<script>
+const $=id=>document.getElementById(id), stages=[...document.querySelectorAll('.stage')], buttons=[...document.querySelectorAll('[data-action]')];
+const mode={{ ('demo' if demo else 'live' if live else 'monitor')|tojson }};
+const bundled={width:{{ facility_map.width }},height:{{ facility_map.height }},image:{{ url_for('static',filename='maps/' ~ facility_map.display_image)|tojson }},stations:{{ facility_map.stations|tojson }},background:{{ facility_map.background_label|tojson }}};
+const format=new Intl.DateTimeFormat('ko-KR',{hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false});
+let lastMapAt=0,lastMap=null;
+let last=null,pending=false,version=0,mapSignature='',specSignature='',eventSignatures={},errorUntil=0;
+
+let selectedSpecimenId=null,latestSpecimenId=null,specimenRows=[];
+function stamp(s){const d=new Date(s);return s&&!isNaN(d)?format.format(d):'-'}
+function set(id,v){$(id).textContent=v}
+let photoSelected=false, photoGeneration=0, photoTimer=null, photoAbort=null, photoEtag='', photoUrl='';
+function clearPhoto(){if(photoUrl)URL.revokeObjectURL(photoUrl);photoUrl='';photoEtag='';$('specimen-photo').removeAttribute('src');$('specimen-photo').hidden=true;$('photo-placeholder').hidden=false;set('photo-red','빨간색 —');set('photo-blue','파란색 —');}
+function selectView(photo){
+  photoSelected=photo;photoGeneration++;clearTimeout(photoTimer);photoAbort?.abort();
+  $('view-map').setAttribute('aria-pressed',String(!photo));$('view-photo').setAttribute('aria-pressed',String(photo));
+  $('map-view').hidden=photo;$('map-source').hidden=photo;$('photo-view').hidden=!photo;$('photo-source').hidden=!photo;$('photo-info').hidden=!photo;
+  if(photo)pollPhoto(photoGeneration);
+}
+async function pollPhoto(generation){
+  if(!photoSelected||generation!==photoGeneration)return;
+  const controller=new AbortController();photoAbort=controller;
+  const timeout=setTimeout(()=>controller.abort(),5000);
+  const active=()=>photoSelected&&generation===photoGeneration;
+  try{
+    const headers=photoEtag?{'If-None-Match':photoEtag}:{};
+    const response=await fetch('/api/specimen/photo',{headers,cache:'no-store',signal:controller.signal});
+    if(!active())return;
+    if(response.status===404){clearPhoto();set('photo-placeholder','객체 인식 사진 수신 대기');set('photo-source','검체 사진 수신 대기');set('photo-note','Vision에서 인식 완료 사진을 발행하면 표시됩니다.');return;}
+    if(response.status===304){set('photo-source','최근 인식 사진');return;}
+    if(!response.ok)throw Error('photo HTTP error');
+    clearPhoto();set('photo-placeholder','새 검체 랙 사진 갱신 중');set('photo-source','사진 갱신 중');set('photo-note','새 사진과 검체 수량 갱신 중');
+    const blob=await response.blob();if(!active())return;
+    const url=URL.createObjectURL(blob);const probe=new Image();probe.src=url;
+    try{await probe.decode();}catch(e){URL.revokeObjectURL(url);throw e;}
+    if(!active()){URL.revokeObjectURL(url);return;}
+    if(photoUrl)URL.revokeObjectURL(photoUrl);photoUrl=url;photoEtag=response.headers.get('ETag')||'';
+    $('specimen-photo').src=url;$('specimen-photo').hidden=false;$('photo-placeholder').hidden=true;
+    set('photo-source','최근 인식 사진');
+    const received=new Date(response.headers.get('X-Photo-Received-At')||'');
+    set('photo-red',`빨간색 ${response.headers.get('X-Photo-Red-Count')}개`);set('photo-blue',`파란색 ${response.headers.get('X-Photo-Blue-Count')}개`);
+    set('photo-note',`${Number.isNaN(received.getTime())?'최신 수신 사진':`수신 시각 (KST) ${received.toLocaleString('ko-KR',{timeZone:'Asia/Seoul',hour12:false})}`}`);
+  }catch(e){if(active()){set('photo-source','사진 연결 지연');if(!photoUrl){set('photo-placeholder','사진 수신 연결을 확인해 주세요.');}}}
+  finally{clearTimeout(timeout);if(active())photoTimer=setTimeout(()=>pollPhoto(generation),1000);}
+}
+$('view-map').addEventListener('click',()=>selectView(false));
+$('view-photo').addEventListener('click',()=>selectView(true));
+function connection(text,stale=false){set('connection',text);$('connection').dataset.stale=String(stale)}
+function renderMap(amr){const map=amr?.map||bundled;const sig=JSON.stringify(map);if(sig!==mapSignature){mapSignature=sig;$('map-svg').setAttribute('viewBox',`0 0 ${map.width} ${map.height}`);const image=$('map-image');image.setAttribute('width',map.width);image.setAttribute('height',map.height);image.setAttribute('href',map.image);$('stations').replaceChildren();for(const station of map.stations||[]){const [x,y]=station.point;const c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('class','station');c.setAttribute('cx',x);c.setAttribute('cy',y);c.setAttribute('r',3);const t=document.createElementNS('http://www.w3.org/2000/svg','text');t.setAttribute('class','map-label');t.setAttribute('x',x);t.setAttribute('y',y-6);t.setAttribute('text-anchor','middle');t.textContent=station.name;$('stations').append(c,t)}}
+set('map-source',mode==='demo'?`${map.background||'지도'} · 더미 위치`:`${map.background||'주행 지도'} · ${amr?.pose_stale?'마지막 위치':amr?.robot?'TF 실시간':'TF 대기'}`);set('amr-status',amr?.status||'AMR 위치 수신 대기');set('amr-target',amr?.destination?'목표: '+amr.destination:'');const r=amr?.robot;set('coords',Number.isFinite(r?.x)?`X ${r.x.toFixed(2)}  Y ${r.y.toFixed(2)}  θ ${r.yaw_deg.toFixed(1)}°`:'');const icon=$('amr-icon');icon.toggleAttribute('hidden',!r?.point);icon.dataset.stale=String(!!amr?.pose_stale);if(r?.point){icon.setAttribute('transform',`translate(${r.point.join(' ')})`);$('amr-body').setAttribute('transform',`rotate(${r.heading||0})`);}const path=amr?.path||[];$('planned-path').setAttribute('points',path.map(p=>p.join(',')).join(' '));const dest=$('amr-destination');dest.toggleAttribute('hidden',!path.length);if(path.length){dest.setAttribute('cx',path.at(-1)[0]);dest.setAttribute('cy',path.at(-1)[1])}}
+// Select a stored record by its internal SQLite ID.
+function renderSpecimenDetail(){
+  const c=specimenRows.find(item=>item.record_id===selectedSpecimenId);
+  set('specimen-heading',c&&c.record_id!==latestSpecimenId?'선택한 실험 정보':'최근 실험 정보');
+  for(const [id,k] of [['experiment-id','ID'],['patient-name','name'],['bay-slot','slot'],['collected-at','date_hour_min_sec'],['exam-type','exam_type'],['exam-result','exam_result']])set(id,c?.[k]??'-');
+  set('exam-result',c?(c.exam_result??'검사 대기'):'-');
+  $('exam-result').classList.toggle('result-ready',!!c?.exam_result);
+  $('exam-result').classList.toggle('result-pending',!!c&&!c.exam_result);
+  set('qr-source',({qr:'QR 수신 기록',scanner:'회전 스캐너 수신 기록',seed:'기존 더미 검체',demo_qr:'ROS QR 더미 데이터'})[c?.source]??'QR 수신 대기');
+  set('scanned-at',stamp(c?.received_at));
+  for(const tr of $('specimen-rows').children){
+    const selected=tr.dataset.recordId===String(selectedSpecimenId);
+    tr.classList.toggle('selected',selected);
+    tr.querySelector('button')?.setAttribute('aria-pressed',String(selected));
+  }
+}
+function selectSpecimen(id){
+  if(!specimenRows.some(item=>item.record_id===id))return;
+  selectedSpecimenId=id;
+  renderSpecimenDetail();
+}
+function renderSpecimen(c,history){
+  const sig=JSON.stringify([c,history]);
+  if(sig===specSignature)return;
+  specSignature=sig;
+  specimenRows=history||[];
+  const incomingLatestId=c?.record_id??null;
+  // A genuinely different latest record takes priority; ordinary polling does not.
+  if(incomingLatestId!==latestSpecimenId||!specimenRows.some(item=>item.record_id===selectedSpecimenId))selectedSpecimenId=incomingLatestId;
+  latestSpecimenId=incomingLatestId;
+  set('record-count',`최근 ${specimenRows.length}건`);
+  const tbody=$('specimen-rows');
+  const focusedId=tbody.contains(document.activeElement)?document.activeElement.closest('tr')?.dataset.recordId:null;
+  tbody.replaceChildren();
+  for(const item of specimenRows){
+    const tr=document.createElement('tr');
+    tr.dataset.recordId=String(item.record_id);
+    tr.addEventListener('click',()=>selectSpecimen(item.record_id));
+    for(const k of ['ID','name','slot','date_hour_min_sec','exam_type','exam_result']){
+      const td=document.createElement('td');
+      if(k==='ID'){
+        const b=document.createElement('button');b.type='button';b.className='specimen-select';b.textContent=item[k];
+        b.setAttribute('aria-label',`${item[k]} · ${item.exam_type} · ${item.exam_result??'검사 대기'} 상세 보기`);
+        // Native button supports keyboard Enter/Space; prevent double handling.
+        b.addEventListener('click',e=>{e.stopPropagation();selectSpecimen(item.record_id)});
+        const small=document.createElement('small');small.className='source';small.textContent=({qr:'QR 수신',scanner:'스캐너 수신',seed:'기존 더미'})[item.source]??'더미';td.append(b,small);
+      }else {td.textContent=k==='exam_result'?(item[k]??'검사 대기'):item[k];if(k==='exam_result')td.classList.add(item[k]?'result-ready':'result-pending');}
+      tr.append(td);
+    }
+    tbody.append(tr);
+  }
+  if(!specimenRows.length){const tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=6;td.textContent='QR 데이터 수신 대기';tr.append(td);tbody.append(tr)}
+  renderSpecimenDetail();
+  if(focusedId){const row=[...tbody.children].find(tr=>tr.dataset.recordId===focusedId);row?.querySelector('button')?.focus({preventScroll:true})}
+}
+function renderEvents(id,events){const sig=JSON.stringify(events||[]);if(sig===eventSignatures[id])return;eventSignatures[id]=sig;const list=$(id);list.replaceChildren();if(!events?.length){const li=document.createElement('li');li.textContent='기록된 이벤트가 없습니다.';list.append(li);return}for(const e of events){const li=document.createElement('li'),t=document.createElement('time'),s=document.createElement('span');t.textContent=stamp(e.received_at);s.textContent=e.message;li.append(t,s);list.append(li)}list.scrollTop=0}
+function controls(amr){if(!buttons.length)return;if(mode==='demo'){$('amr-choice').hidden=amr?.controls!=='stopped';for(const b of buttons)b.disabled=pending||(b.dataset.action==='stop'?amr?.controls!=='moving':amr?.controls!=='stopped')}else{for(const b of buttons)b.disabled=pending||(b.dataset.action==='stop'?!amr?.service?.stop_ready||amr?.service?.pending==='stop':b.dataset.action==='resume'?!amr?.service?.reset_ready:b.dataset.action==='call'?!amr?.service?.call_ready:!amr?.service?.lab_ready);set('service-status',amr?.service?.message||'AMR 상태 조회 대기 · 실제 정지 상태 미확인')}if(Date.now()>errorUntil)$('amr-action-error').hidden=true}
+function apply(s){last=s;stages.forEach((el,i)=>{el.classList.toggle('done',s.run?.stage>i);if(s.run?.stage===i)el.setAttribute('aria-current','step');else el.removeAttribute('aria-current')});set('run-status',s.run?`${s.run.label} · ${s.run.location}`:'공정 토픽 수신 대기');renderMap(s.amr);renderSpecimen(s.current_specimen,s.specimen_history);renderEvents('amr-events',s.amr_events);renderEvents('specimen-events',s.specimen_events);controls(s.amr);connection(mode==='demo'?(s.run?'ROS 더미 모드':'더미 토픽 대기'):s.amr?.pose_stale?'위치 갱신 지연':s.amr?.robot?'실시간 위치 수신':'위치 데이터 대기',mode==='demo'?!s.run:!s.amr?.robot||!!s.amr?.pose_stale)}
+async function poll(){const v=version;try{const r=await fetch('/api/state',{cache:'no-store',signal:AbortSignal.timeout(3000)});if(!r.ok)throw Error();const s=await r.json();if(v===version){lastMap=s.amr;lastMapAt=Date.now();if(!pending)apply(s);else renderMap(s.amr)}}catch{if(v===version){connection('서버 연결 지연',true);if(mode!=='demo'&&lastMap&&Date.now()-lastMapAt<30000){renderMap({...lastMap,pose_stale:!!lastMap.robot,status:'서버 연결 지연 · 마지막 수신 위치',path:[],destination:null})}else{renderMap(null)}if(!pending)controls(null)}}finally{setTimeout(poll,250)}}
+async function send(action){if(pending)return;if(mode==='live'&&action!=='stop'&&!confirm('현장 안전을 확인했나요? 이 명령으로 AMR의 이동 또는 목적지가 변경될 수 있습니다.'))return;pending=true;version++;controls(last?.amr);$('amr-action-error').hidden=true;try{const r=await fetch(mode==='demo'?'/api/demo/amr':'/api/live/amr',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action}),signal:AbortSignal.timeout(6000)});const p=await r.json();if(!r.ok)throw Error(p.error||'제어 실패');if(mode==='demo')apply(p);else set('service-status',p.message)}catch(e){errorUntil=Date.now()+12000;set('amr-action-error',e.message||'요청 결과 미확인');$('amr-action-error').hidden=false}finally{pending=false;if(mode==='demo')controls(last?.amr);else{controls(null)}}}
+buttons.forEach(b=>b.addEventListener('click',()=>send(b.dataset.action)));
+apply({run:{{ state|tojson }},amr:{{ amr|tojson }},...{{ event_feeds|tojson }},current_specimen:{{ current_specimen|tojson }},specimen_history:{{ specimen_history|tojson }}});poll();
+</script></body></html>

@@ -1,5 +1,13 @@
 # Hospital Specimen Transport Project
 
+## Smart Lab 최종 통합본
+
+- [PC1 실행 가이드](smartlab-final/README.md) · Isaac Sim 병원 씬, 로봇팔 제어, AMR/Nav2, 객체탐지
+- [PC2 실행 가이드](smartlab-final/pc2/README.md) · ROS 2 수신과 웹 관제
+- [시스템 구성도](smartlab-final/docs/architecture/system_overview.png) · [공정 흐름도](smartlab-final/docs/architecture/functional_flowchart.png)
+
+두 PC를 같은 LAN에 연결하고 ROS 2 도메인 152를 사용합니다. 설치 조건과 실행 순서는 각 가이드에 있습니다.
+
 M0609 검체 접수·검수 시뮬레이션과 Nova Carter ROS 2 작업공간입니다. Ubuntu 24.04, ROS 2 Jazzy, NVIDIA Isaac Sim 5.1을 기준으로 합니다.
 
 | 경로 | 내용 |

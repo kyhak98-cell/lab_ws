@@ -1,0 +1,56 @@
+zone_geometry:
+  low_speed_threshold: 0.12
+  stop_forward: 0.40
+  stop_forward_low: 0.20
+  stop_reverse: 0.35
+  stop_reverse_low: 0.12
+  stop_side: 0.03
+  stop_side_fast: 0.10
+  slow_forward: 0.90
+  slow_reverse: 0.65
+  slow_side: 0.12
+  slow_side_fast: 0.30
+collision_monitor:
+  ros__parameters:
+    use_sim_time: true
+    base_frame_id: base_link
+    odom_frame_id: odom
+    cmd_vel_in_topic: /cmd_vel_smoothed
+    cmd_vel_out_topic: /cmd_vel
+    state_topic: /collision_monitor_state
+    transform_tolerance: 0.15
+    source_timeout: 0.8
+    base_shift_correction: true
+    stop_pub_timeout: 2.0
+    enable_stamped_cmd_vel: false
+    observation_sources: [scan]
+    scan:
+      type: scan
+      topic: /scan
+      enabled: true
+    polygons: [StopZone, SlowZone, FootprintApproach]
+    StopZone:
+      type: velocity_polygon
+      action_type: stop
+      min_points: 3
+      visualize: true
+      polygon_pub_topic: /collision_stop_zone
+      enabled: true
+      holonomic: false
+    SlowZone:
+      type: velocity_polygon
+      action_type: slowdown
+      slowdown_ratio: 0.5
+      min_points: 3
+      visualize: true
+      polygon_pub_topic: /collision_slow_zone
+      enabled: true
+      holonomic: false
+    FootprintApproach:
+      type: polygon
+      action_type: approach
+      time_before_collision: 1.5
+      simulation_time_step: 0.05
+      min_points: 3
+      visualize: false
+      enabled: true
