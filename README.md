@@ -44,7 +44,7 @@ https://github.com/user-attachments/assets/185d9cdf-2e8a-48f2-8701-3908d8ba2fe5
 | 구분 | 장비 |
 |---|---|
 | PC1 개발 장비 | Intel Core Ultra 9 275HX, NVIDIA GeForce RTX 5080 Laptop GPU, OS 인식 메모리 약 62.2 GiB |
-| PC2 웹 관제 장비 | 별도 PC 1대. 세부 하드웨어 사양은 기록되지 않았습니다. |
+| PC2 웹 관제 장비 | Intel Core Ultra 9 275HX, NVIDIA GeForce RTX 5080 Laptop GPU (PC1과 동일한 스펙의 PC 사용) |
 | Isaac Sim 가상 장비 | M0609 로봇팔과 그리퍼, Nova Carter AMR, 상부 카메라, LiDAR, 컨베이어, 검사 스테이션 및 회전 스캐너 |
 
 PC1 사양은 개발에 사용한 장비 기준입니다.
